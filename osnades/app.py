@@ -106,6 +106,47 @@ st.sidebar.caption(
 )
 
 
+# =========================================================================== accuracy notes
+# Numbers from the benchmarks against NIST ThermoML (benchmarks/REPORT.md and benchmarks/EUTECTICS.md);
+# update them when the benchmarks are regenerated.
+REPO = "https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks"
+
+
+def _has_ions(species, lib: Library) -> bool:
+    return any(lib.has(s) and lib.get(s).charge != 0 for s in species)
+
+
+def solubility_accuracy(species, lib: Library) -> None:
+    """Expected error of solubility results; ``species`` are the solvent species shown."""
+    st.caption(
+        ":material/fact_check: **Expected accuracy:** against 2305 measured solubilities the typical error is a "
+        "factor of 2.5 (95% within a factor of 10), and solubility tends to be over-predicted. Ranking solvents "
+        "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
+        f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")
+    if _has_ions(species, lib):
+        st.warning(
+            "No measured solubility in a choline chloride (or other salt-based) solvent was available to test "
+            "this, and the same model places ChCl freezing points 80–250 K too low because it makes chloride's "
+            "hydrogen bonds too strong. Use these values to compare candidates, not as absolute solubilities.",
+            title="Not validated for salt-based solvents", icon=":material/warning:")
+
+
+def eutectic_accuracy(species, lib: Library) -> None:
+    """Expected error of a phase diagram; ``species`` are all COSMO species of its components."""
+    if _has_ions(species, lib):
+        st.warning(
+            "In the benchmark the predicted liquidus of choline chloride mixtures was 80–250 K below the measured "
+            "one at 18 of 19 points, and no predicted ChCl eutectic was within 100 K. Treating ChCl as an ion pair "
+            "does not help. For freezing temperatures, read the dotted ideal-solution curve; use this prediction "
+            f"only to see that the mixture is deep. [Benchmark]({REPO}/EUTECTICS.md)",
+            title="Freezing temperatures of salt mixtures are not reliable", icon=":material/warning:")
+    else:
+        st.caption(
+            ":material/fact_check: **Expected accuracy:** within 1–2 K where both components crystallise "
+            "(e.g. 1-octanol + decanoic acid); 13–37 K too low where a drug or acid crystallises from an alcohol. "
+            f"[Benchmark]({REPO}/EUTECTICS.md)")
+
+
 # =========================================================================== pages
 def page_overview():
     st.title("OS-NADES Simulator")
@@ -634,6 +675,7 @@ def page_solubility():
     if df is not None and len(df):
         solute_, method_ = st.session_state.sol_meta
         st.subheader(f"{solute_} · {method_}")
+        solubility_accuracy({sp for sy in systems for sp in sy.species}, lib)
         if "x" not in df:
             st.error(df.to_string())
             return
@@ -730,6 +772,7 @@ def page_curves():
         return
     df = res["df"]
     st.subheader(f"{res['solute']} · {res['method']}")
+    solubility_accuracy({sp for sy in systems for sp in sy.species}, lib)
     if df["note"].fillna("").str.len().sum():
         st.warning("Some points carry solver notes – see the table.")
     figs = plotly_panels(df, res["dh"], res["tm"], res["dcp"])
@@ -831,6 +874,7 @@ def nades_solute_panel(sysm: SolventSystem, T: float, lib: Library) -> None:
             st.plotly_chart(fig, use_container_width=True)
             st.download_button("Download CSV", df.to_csv(index=False).encode(),
                                file_name=f"{solute}_in_{sysm.name}.csv".replace(" ", "_"), key="nd_dl")
+    solubility_accuracy(sysm.species, lib)
     st.caption("x counts every mixture species individually (ions separately). The ideal mole fraction depends only "
                "on the solute's fusion properties and T; x/x_ideal = 1/γ shows how much the NADES helps (>1) or hurts (<1).")
 
@@ -964,6 +1008,7 @@ def eutectic_panel(lib: Library) -> None:
         st.warning(f"No composition is fully liquid at {T_op - 273.15:.1f} °C.")
     for note in res.notes:
         st.info(note)
+    eutectic_accuracy([*res.a.species, *res.b.species], lib)
     with st.expander("Data"):
         st.dataframe(res.data.style.format(precision=4), hide_index=True, use_container_width=True)
         st.download_button("Download CSV", res.data.to_csv(index=False).encode(),
@@ -1062,6 +1107,7 @@ def ternary_panel(lib: Library, names: list[str]) -> None:
         st.warning(f"No computed composition is fully liquid at {T_op - 273.15:.1f} °C.")
     for note in res.notes:
         st.info(note)
+    eutectic_accuracy([sp for c in res.comps for sp in c.species], lib)
     with st.expander("Data and downloads"):
         st.dataframe(res.data.style.format(precision=4), hide_index=True, use_container_width=True)
         stem = "ternary_" + "_".join(res.names).replace(" ", "_")
@@ -1512,6 +1558,7 @@ def wf_step_results(wf: dict, lib: Library) -> None:
     st.subheader(f"Best solvent for {res.solute}")
     st.markdown(f"### {best['name']}")
     st.caption(D.OBJECTIVES[res.objective] + f" · {res.temps[0] - 273.15:.0f}–{res.temps[-1] - 273.15:.0f} °C")
+    solubility_accuracy([sp for c in comps for sp in c.species], lib)
     cols = st.columns(min(4, len(res.temps)))
     sp = lib.get(res.solute)
     for c, T in zip(cols * 3, res.temps[:len(cols)] if len(res.temps) <= 4 else res.temps[[0, len(res.temps) // 2, -1]]):
@@ -1712,6 +1759,7 @@ def wf_phase_diagram(wf: dict, res, z: np.ndarray) -> None:
         fig.add_vline(x=float(sp_.z[0]), line=dict(color=WF_PALETTE[0], width=2),
                       annotation_text="chosen solvent", annotation_position="top right")
         st.plotly_chart(fig, use_container_width=True)
+    eutectic_accuracy([sp for c in comps for sp in c.species], library())
     liquid = sp_.liquid_at(T_cold)
     if liquid is True:
         st.success(f"The chosen composition is predicted to be liquid over the whole range "
