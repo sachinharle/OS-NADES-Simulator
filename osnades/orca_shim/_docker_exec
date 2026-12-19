@@ -5,7 +5,9 @@ set -euo pipefail
 BIN="$(basename "$0")"
 : "${OSNADES_ORCA_HOME:?OSNADES_ORCA_HOME must point to the Linux ORCA directory}"
 IMAGE="${OSNADES_DOCKER_IMAGE:-osnades/orca-runtime:latest}"
-exec docker run --rm -i --pull never --platform linux/amd64 \
+# OpenMPI exchanges data through /dev/shm; Docker's default 64 MB makes parallel SCF runs of
+# larger molecules (~700 basis functions and up) abort in LEANSCF.
+exec docker run --rm -i --pull never --platform linux/amd64 --shm-size=2g \
   --user "$(id -u):$(id -g)" \
   -v "$OSNADES_ORCA_HOME:$OSNADES_ORCA_HOME:ro" \
   -v "$PWD:$PWD" -w "$PWD" \
