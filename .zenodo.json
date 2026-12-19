@@ -2,7 +2,7 @@
   "title": "EutecticSolvent (OS-NADES Simulator): solubility and eutectic phase diagrams in natural deep eutectic solvents with ORCA and openCOSMO-RS",
   "upload_type": "software",
   "description": "Predicts solid solubilities and solid-liquid (eutectic) phase diagrams in conventional solvents and natural deep eutectic solvents (NADES/DES) from first principles, using ORCA quantum-chemistry σ-surfaces and the openCOSMO-RS model. Includes a Streamlit web app, a command-line interface, a compound library, NADES composition screening, ternary phase diagrams and accuracy benchmarks against NIST ThermoML solubility and SLE data.",
-  "creators": [{"name": "sachinharle"}],
+  "creators": [{"name": "Harle, Sachin"}],
   "license": "MIT",
   "keywords": ["deep eutectic solvents", "NADES", "DES", "COSMO-RS", "openCOSMO-RS", "ORCA", "quantum chemistry", "solubility prediction", "solid-liquid equilibrium", "phase diagram", "thermodynamics", "green solvents", "solvent screening"]
 }
