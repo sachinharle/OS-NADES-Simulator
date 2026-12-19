@@ -78,6 +78,18 @@ Better measured values were searched for; none would be more defensible than the
 * **Oxalic acid:** the alternative literature value, 58.158 kJ/mol at 465.26 K (Omar & Ulrich, Cryst. Growth Des. 2006, as tabulated by Schröder et al., Fluid Phase Equilib. 2010, 289, 140), appears to be derived from the aqueous solubility of the dihydrate rather than measured by DSC, and would move the bias to about −0.8. With the current data the ideal solution is close (+0.16), so the +1.18 bias is the model's, mainly in acetone and ethyl acetate.
 * Citric acid, oxalic acid and betaine form hydrates; the model always assumes the anhydrous solid. Hydrate solid phases would need their own data and are not modelled.
 
+#### More conformers do not fix the over-prediction of drug solubility (tested December 2026)
+
+openCOSMO-RS 24a takes one conformer per molecule; for species with several, the app uses the one with the lowest COSMO energy. Ketoprofen and ibuprofen (5 conformers each) and naproxen (4) were computed with ORCA and all their benchmark points re-predicted with each conformer (mean log₁₀ bias):
+
+| drug | library (1 conformer) | lowest-energy conformer | range over conformers |
+|---|---:|---:|---:|
+| ketoprofen | +0.74 | +0.67 | +0.67 to +0.72 |
+| ibuprofen | +0.22 | +0.27 | +0.21 to +0.29 |
+| naproxen | +0.33 | +0.53 | +0.33 to +0.53 |
+
+Every conformer over-predicts, and choosing the lowest-energy one helps ketoprofen slightly but makes ibuprofen and naproxen worse; the conformer energies lie within 0–2 kJ/mol of each other (10 kJ/mol for two naproxen conformers), i.e. within the method's uncertainty. The over-prediction therefore does not come from the molecular geometry; the per-solvent errors below (acetone and acetonitrile too good, n-hexane far too poor) points to the openCOSMO-RS 24a parameters. The conformer choice still moves predictions by up to a factor of 1.6.
+
 ![Parity](figures/parity.png)
 
 ![Errors by type](figures/error_by_category.png)

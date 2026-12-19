@@ -261,6 +261,23 @@ def cmd_report():
           "* Citric acid, oxalic acid and betaine form hydrates; the model always assumes the anhydrous solid. "
           "Hydrate solid phases would need their own data and are not modelled.",
           "",
+          "#### More conformers do not fix the over-prediction of drug solubility (tested December 2026)\n",
+          "openCOSMO-RS 24a takes one conformer per molecule; for species with several, the app uses the one with "
+          "the lowest COSMO energy. Ketoprofen and ibuprofen (5 conformers each) and naproxen (4) were computed "
+          "with ORCA and all their benchmark points re-predicted with each conformer (mean log₁₀ bias):\n",
+          "| drug | library (1 conformer) | lowest-energy conformer | range over conformers |",
+          "|---|---:|---:|---:|",
+          "| ketoprofen | +0.74 | +0.67 | +0.67 to +0.72 |",
+          "| ibuprofen | +0.22 | +0.27 | +0.21 to +0.29 |",
+          "| naproxen | +0.33 | +0.53 | +0.33 to +0.53 |",
+          "",
+          "Every conformer over-predicts, and choosing the lowest-energy one helps ketoprofen slightly but makes "
+          "ibuprofen and naproxen worse; the conformer energies lie within 0–2 kJ/mol of each other (10 kJ/mol "
+          "for two naproxen conformers), i.e. within the method's uncertainty. The over-prediction therefore does "
+          "not come from the molecular geometry; the per-solvent errors below (acetone and acetonitrile too good, "
+          "n-hexane far too poor) points to the openCOSMO-RS 24a parameters. The conformer choice still moves "
+          "predictions by up to a factor of 1.6.",
+          "",
           "![Parity](figures/parity.png)\n", "![Errors by type](figures/error_by_category.png)\n",
           "![Bias per solute](figures/bias_by_solute.png)\n",
           "## Error per pure solvent (solute offsets removed)\n",
