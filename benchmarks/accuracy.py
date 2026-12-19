@@ -79,6 +79,9 @@ def cmd_harvest():
     (DATA / "harvest_info.json").write_text(json.dumps(info, indent=1))
     print(f"{len(df)} points from {df['doi'].nunique() if len(df) else 0} papers "
           f"({info['records']} ThermoML records searched); skipped: {info['skipped']}")
+    if info.get("search_failed"):
+        print(f"WARNING: ThermoML search failed for {', '.join(info['search_failed'])}; their papers are missing. "
+              "Re-run the harvest.")
     print(f"quality control: {qc['duplicates_removed']} duplicates, {qc['points_removed_inconsistent']} points in "
           f"{len(qc['inconsistent_sets'])} inconsistent sets removed")
     for line in qc["inconsistent_sets"]:

@@ -1,25 +1,25 @@
 {
- "records": 627,
+ "records": 746,
  "skipped": {
-  "component not in the library": 203,
-  "crystal phase is not one pure component": 5,
-  "unsupported composition": 1
+  "component not in the library": 236,
+  "crystal phase is not one pure component": 7,
+  "unsupported composition": 2
  },
  "missing_components": {
+  "p-toluic acid": 3,
   "N,N-diethylethanolammonium chloride": 3,
   "methyltriphenylphosphonium bromide": 3,
+  "stearic acid": 3,
   "palmitic acid": 3,
   "myristic acid": 3,
-  "aspirin": 2,
+  "2-nitrobenzoic acid": 2,
+  "4-carboxyphenol": 2,
+  "m-toluic acid": 2,
+  "asapic": 2,
   "1-decanol": 2,
+  "benzyl alcohol": 2,
   "phenol": 2,
   "choline acetate": 2,
-  "tetramethylammonium chloride": 2,
-  "etamon chloride": 2,
-  "tetrapropylammonium chloride": 2,
-  "2-cresol": 2,
-  "salicylic acid": 2,
-  "benzoic acid": 2,
-  "dynasan 116": 2
+  "tetramethylammonium chloride": 2
  }
 }

@@ -175,17 +175,19 @@ values come from `fsolve` applied to `|f(x)|`, so they are not converged roots.
 ## Accuracy
 
 [benchmarks/REPORT.md](benchmarks/REPORT.md) compares predictions with every matching experimental
-solubility data set in the NIST/TRC ThermoML Archive (1065 points, 24 papers, 8 solutes, water,
-C1–C4 alcohols, acetone, acetonitrile, ethyl acetate, DMF, dioxane and their mixtures):
+solubility data set in the NIST/TRC ThermoML Archive (2305 points, 62 papers, 14 solutes including
+ibuprofen, naproxen, ketoprofen, aspirin, paracetamol, benzoic and salicylic acid; water, C1–C4 alcohols,
+acetone, acetonitrile, ethyl acetate, DMF, dioxane, n-hexane and their mixtures):
 
-* typical error a factor of 2.3 (mean |log₁₀ x_pred/x_exp| = 0.36); 94% of points within a factor of 10;
-  the ideal solution with the same fusion data is off by a factor of 4.9 (AAD 0.69);
-* after removing each solute's constant offset, which comes from its fusion data, the error is a factor of 1.6;
-* ranking of pure solvents for one solute is only moderate (median Spearman ρ 0.36): solvents within
-  a factor of ~1.5 of each other (the alcohols) are often mis-ordered, and acetone, ethyl acetate and
-  acetonitrile come out ×1.8–2.6 too good relative to the alcohols and water;
-* the largest errors come from estimated fusion data (oxalic acid, betaine), so measured ΔH_fus and T_m matter most;
-* the library already covers the solvents of almost all ThermoML data for these solutes (38 data sets
+* typical error a factor of 2.5 (mean |log₁₀ x_pred/x_exp| = 0.40); 95% of points within a factor of 10;
+  the ideal solution with the same fusion data is off by a factor of 5.8 (AAD 0.76);
+* after removing each solute's constant offset, which comes from its fusion data, the error is a factor of 1.7;
+* ranking of pure solvents for one solute is moderate (median Spearman ρ 0.55, 0.63 where the measured
+  solubilities span at least a factor of 3): solvents within a factor of ~1.5 of each other (the alcohols)
+  are often mis-ordered, acetone and acetonitrile come out ×1.7–1.8 too good, and n-hexane ×12 too poor;
+* solubility is over-predicted on average (bias +0.30 log units), most for ketoprofen (×5.5, mainly in
+  aqueous mixtures), betaine and oxalic acid; the report explains why their fusion data are kept;
+* the library already covers the solvents of almost all ThermoML data for these solutes (97 data sets
   skipped for a missing component);
 * solubility **in** NADES is not covered: ThermoML has no DES solubility data for the library compounds.
 
@@ -194,16 +196,20 @@ Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
 ### Eutectic phase diagrams
 
 [benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md) compares the eutectic solver with every measured binary
-phase diagram of library compounds in ThermoML (85 liquidus points and 7 eutectic temperatures, 12 papers,
-13 systems):
+phase diagram of library compounds in ThermoML (192 liquidus points and 12 eutectic temperatures, 16 papers,
+25 systems):
 
 * **choline chloride mixtures** (urea, glycerol, ethylene glycol, citric and levulinic acid): the predicted
   liquidus is 80–250 K too low at 18 of 19 measured points, and no predicted eutectic is within 100 K of
   the measured one. The ideal solution is far closer. Use the app's ChCl eutectics to see that a mixture
   is deep, not to read a freezing temperature. Computing choline chloride as one ion pair instead of
   split ions was tested and does not help (17 of 19 points still more than 100 K too low);
-* non-ionic and aqueous mixtures (1-octanol + decanoic acid, citric acid + paracetamol, DMSO + water): mean
-  error 2.5 K in the eutectic region, about as good as the ideal solution for these nearly ideal systems;
+* non-ionic and aqueous mixtures where both components crystallise (1-octanol + decanoic acid, citric acid
+  + paracetamol, DMSO + water): 1–2 K error in the eutectic region, about as good as the ideal solution;
+* a drug or acid crystallising from an alcohol or 1-octanol (aspirin, benzoic acid, paracetamol): liquidus
+  13–37 K too low, worse than the ideal solution. This is the same over-predicted solubility as in the
+  solubility benchmark, seen as a temperature. Over all 58 non-ionic and aqueous points in the eutectic
+  region the mean error is 11.5 K (ideal 5.4 K);
 * the type V systems the app is often used for (thymol + menthol, terpenes + fatty acids) and betaine
   systems are not in ThermoML. Their tables can be added to `benchmarks/data/sle_literature.csv`.
 
@@ -247,8 +253,9 @@ Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
 
 ## Precomputed data
 
-`data/library/` holds the σ-surfaces for all 26 preset solvent systems plus paracetamol (BP86/def2-TZVPD,
-GFN2-xTB geometries). With them, solubility screening works out of the box, even without ORCA. You
+`data/library/` holds the σ-surfaces for all 26 preset solvent systems plus the benchmark solutes
+(paracetamol, ibuprofen, naproxen, ketoprofen, aspirin, benzoic and salicylic acid, and others; BP86/def2-TZVPD,
+GFN2-xTB geometries) with their measured fusion data. With them, solubility screening works out of the box, even without ORCA. You
 only need ORCA to add new compounds.
 
 ## Stand-alone ORCA scripts

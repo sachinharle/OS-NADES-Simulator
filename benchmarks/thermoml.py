@@ -272,14 +272,21 @@ def _resolve(kind, value, solute, solvent, spec, names) -> dict[str, float] | No
 def harvest(inchikeys: dict[str, str], mapping, log=print) -> tuple[pd.DataFrame, dict]:
     """All solubility points for the given solutes ({name: InChIKey})."""
     dois: set[str] = set()
+    failed: dict[str, str] = {}
     for name, key in inchikeys.items():
-        try:
-            found = search_dois(key)
-            flat = f"{first_block(key)}-UHFFFAOYSA-N"  # stereo-unspecified entry of the same compound
-            if flat != key:
-                found = list(dict.fromkeys(found + search_dois(flat)))
-        except Exception as exc:  # noqa: BLE001
-            log(f"  search failed for {name}: {exc}")
+        for attempt in range(3):  # the search API occasionally times out; a lost search drops all its papers
+            try:
+                found = search_dois(key)
+                flat = f"{first_block(key)}-UHFFFAOYSA-N"  # stereo-unspecified entry of the same compound
+                if flat != key:
+                    found = list(dict.fromkeys(found + search_dois(flat)))
+                break
+            except Exception as exc:  # noqa: BLE001
+                err = str(exc)
+                time.sleep(5 * (attempt + 1))
+        else:
+            log(f"  search FAILED for {name} after 3 attempts: {err}")
+            failed[name] = err
             continue
         log(f"  {name}: {len(found)} ThermoML records")
         dois |= set(found)
@@ -301,7 +308,7 @@ def harvest(inchikeys: dict[str, str], mapping, log=print) -> tuple[pd.DataFrame
     if len(df):
         df = df[df["solute"].isin(inchikeys)].drop_duplicates(["doi", "solute", "T", "x_exp", "composition"])
     top = sorted(missing.items(), key=lambda kv: -len(kv[1]))
-    return df.reset_index(drop=True), {"records": len(dois), "skipped": skipped,
+    return df.reset_index(drop=True), {"records": len(dois), "search_failed": failed, "skipped": skipped,
                                        "missing_components": {k: len(v) for k, v in top[:15]}}
 
 
