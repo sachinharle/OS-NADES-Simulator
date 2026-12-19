@@ -14,6 +14,30 @@ SMILES / XYZ ──RDKit 3D──► GFN2-xTB opt (ORCA) ──► ORCA !COSMORS
       └──► .orcacosmo σ-surface ──► openCOSMO-RS 24a ──► ln γ ──► SLE solubility, screening, Gᴱ
 ```
 
+<p align="center">
+  <img src="docs/figures/eutectic_thymol_menthol.png" width="49%"
+       alt="Predicted solid–liquid phase diagram of thymol + menthol with its eutectic at x = 0.39 and −1 °C">
+  <img src="benchmarks/figures/parity.png" width="49%"
+       alt="Predicted against measured solubility for 2305 ThermoML points, openCOSMO-RS next to the ideal solution">
+</p>
+<p align="center"><sub>Left: predicted phase diagram of the hydrophobic eutectic solvent thymol + menthol.
+Right: predicted against measured solubility for 2305 points from NIST ThermoML (dashed lines: a factor of 10);
+see <a href="#accuracy">Accuracy</a>.</sub></p>
+
+## Quick start
+
+```bash
+uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python -e .
+.venv/bin/osnades app                                              # web app at http://localhost:8501
+.venv/bin/osnades solubility ibuprofen -s Water -s Ethanol -T 298.15   # or the command line
+```
+
+The library ships with ready-made σ-surfaces for the preset solvents and benchmark solutes, so screening
+works without ORCA. ORCA is only needed to add new molecules (see [Install](#install)). Typical accuracy:
+solubility within a factor of 2.5 and usually over-predicted; phase diagrams within 1–2 K where both
+components crystallise, but 13–37 K too low for drugs crystallising from alcohols; choline chloride
+freezing points are not reliable ([details](#accuracy)).
+
 ## Features
 
 * **NADES workflow** (second in the sidebar, after the Overview; the pages are ordered as you would use them) designs a multicomponent solvent step by step:
