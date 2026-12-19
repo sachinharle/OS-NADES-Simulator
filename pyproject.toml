@@ -4,12 +4,14 @@ version = "0.1.0"
 description = "OS-NADES Simulator: ORCA + openCOSMO-RS solubility and NADES solvent screening"
 requires-python = ">=3.10"
 readme = "README.md"
+license = {text = "MIT"}
 keywords = [
   "deep eutectic solvents", "NADES", "DES", "eutectic", "COSMO-RS", "openCOSMO-RS",
   "ORCA", "quantum chemistry", "solubility prediction", "solid-liquid equilibrium",
   "phase diagram", "thermodynamics", "green solvents", "solvent screening",
 ]
 classifiers = [
+  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Intended Audience :: Science/Research",
   "Topic :: Scientific/Engineering :: Chemistry",

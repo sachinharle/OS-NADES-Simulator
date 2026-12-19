@@ -267,3 +267,8 @@ tests/          regression tests (fixtures = tutorial σ-surfaces)
 data/           library (index.json + .orcacosmo); local settings and ORCA job folders are git-ignored
 results/        paracetamol screen and temperature curves
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE). ORCA, openCOSMO-RS and the other dependencies have their own licenses;
+ORCA is free for academic use only and must be obtained separately from FACCTs.
