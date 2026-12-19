@@ -200,7 +200,8 @@ phase diagram of library compounds in ThermoML (85 liquidus points and 7 eutecti
 * **choline chloride mixtures** (urea, glycerol, ethylene glycol, citric and levulinic acid): the predicted
   liquidus is 80–250 K too low at 18 of 19 measured points, and no predicted eutectic is within 100 K of
   the measured one. The ideal solution is far closer. Use the app's ChCl eutectics to see that a mixture
-  is deep, not to read a freezing temperature;
+  is deep, not to read a freezing temperature. Computing choline chloride as one ion pair instead of
+  split ions was tested and does not help (17 of 19 points still more than 100 K too low);
 * non-ionic and aqueous mixtures (1-octanol + decanoic acid, citric acid + paracetamol, DMSO + water): mean
   error 2.5 K in the eutectic region, about as good as the ideal solution for these nearly ideal systems;
 * the type V systems the app is often used for (thymol + menthol, terpenes + fatty acids) and betaine
@@ -230,9 +231,12 @@ Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
   pairs (e.g. thymol:menthol, predicted eutectic at x_thymol = 0.39, −1 °C with the library's
   fusion data) results are plausible, but no measured thymol + menthol diagram is benchmarked yet. Adding decanoic acid gives a predicted ternary eutectic of
   thymol:menthol:decanoic acid ≈ 1.6:2.1:1 at −13 °C, 12 K below the binary one.
-  For choline chloride, COSMO-RS over-stabilises the split ions, so the eutectic comes out far too deep
-  (80–250 K below measured liquidus points, see [benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md))
-  and often below the temperatures where the model converges, which is reported as a bound.
+  For choline chloride, openCOSMO-RS makes the chloride–HBD hydrogen bonds too strong, so the eutectic
+  comes out far too deep (80–250 K below measured liquidus points, see
+  [benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md)) and often below the temperatures where the model
+  converges, which is reported as a bound. Treating ChCl as one ion pair gives the same result, and the
+  error is as large where the HBD crystallises, so neither the ion treatment nor ChCl's fitted fusion data
+  is the cause.
   Use these results to compare candidates, not as absolute melting points.
 * The NADES optimiser inherits these limits. COSMO-RS strongly favours choline chloride-rich
   mixtures, which in reality are solid, so salts are bounded to 0.1–0.5 by default and the app warns
