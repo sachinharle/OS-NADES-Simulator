@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "EutecticSolvent (OS-NADES Simulator): solubility and eutectic phase diagrams in natural deep eutectic solvents with ORCA and openCOSMO-RS"
 type: software
 authors:
-  - alias: sachinmitwpu
+  - alias: sachinharle
 repository-code: "https://github.com/sachinmitwpu/EutecticSolvent"
 version: 0.1.0
 license: MIT
