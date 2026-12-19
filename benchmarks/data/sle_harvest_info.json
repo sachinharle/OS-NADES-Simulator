@@ -1,0 +1,25 @@
+{
+ "records": 627,
+ "skipped": {
+  "component not in the library": 203,
+  "crystal phase is not one pure component": 5,
+  "unsupported composition": 1
+ },
+ "missing_components": {
+  "N,N-diethylethanolammonium chloride": 3,
+  "methyltriphenylphosphonium bromide": 3,
+  "palmitic acid": 3,
+  "myristic acid": 3,
+  "aspirin": 2,
+  "1-decanol": 2,
+  "phenol": 2,
+  "choline acetate": 2,
+  "tetramethylammonium chloride": 2,
+  "etamon chloride": 2,
+  "tetrapropylammonium chloride": 2,
+  "2-cresol": 2,
+  "salicylic acid": 2,
+  "benzoic acid": 2,
+  "dynasan 116": 2
+ }
+}

@@ -1,0 +1,93 @@
+doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_cryst,x_cryst_pred,x_cryst_ideal,category
+10.1016/j.fluid.2013.06.050,choline chloride,glycerol,0.5,281.18,2.03,liquidus,choline chloride,1,ThermoML,,308.35139560498146,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2013.06.050,choline chloride,glycerol,0.34,237.0,2.03,liquidus,choline chloride,1,ThermoML,,232.65107720814748,below 155 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2013.06.050,choline chloride,glycerol,0.25,240.5,2.03,liquidus,choline chloride,1,ThermoML,,191.62543256464681,below 155 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2013.06.050,choline chloride,ethylene glycol,0.36,239.83,2.03,liquidus,choline chloride,4,ThermoML,,241.8653140839835,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2013.06.050,choline chloride,ethylene glycol,0.34,207.14,2.03,liquidus,choline chloride,4,ThermoML,,232.65107720814748,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2013.06.050,choline chloride,ethylene glycol,0.28,277.3,2.03,liquidus,choline chloride,4,ThermoML,,205.2559239592428,below 155 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2014.08.017,choline chloride,ethylene glycol,0.333,206.3,0.4,liquidus,choline chloride,10,ThermoML,,229.4379300564295,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9556,284.49,0.34,liquidus,paracetamol,18,ThermoML,265.1239046133845,311.5422435913432,,dilute,0.044399999999999995,0.06725286466368423,0.016418302234732823,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9529,288.38,0.33,liquidus,paracetamol,18,ThermoML,267.77547488845846,313.3101327923709,,dilute,0.04710000000000003,0.07279556801736026,0.019162224180984923,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9492,293.54,0.28,liquidus,paracetamol,18,ThermoML,271.22024091650945,315.60436976877907,,dilute,0.050799999999999956,0.0806980446052656,0.023373900580862497,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9460999999999999,295.69,0.25,liquidus,paracetamol,18,ThermoML,273.9568643329747,317.42499681901046,,dilute,0.05390000000000006,0.0841844033839378,0.025339298425532557,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9397,302.06,0.25,liquidus,paracetamol,18,ThermoML,279.23509865405157,320.9318532957511,,dilute,0.06030000000000002,0.09522082514730676,0.03197053148915742,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9366,304.3,0.24,liquidus,paracetamol,18,ThermoML,281.63409227347944,322.52388802307183,,dilute,0.06340000000000001,0.0993642458246009,0.03461354944231659,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9313,309.05,0.25,liquidus,paracetamol,18,ThermoML,285.5293626461301,325.10667690730486,,dilute,0.06869999999999998,0.10862788031045022,0.040807710729961325,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9263,313.41,0.23,liquidus,paracetamol,18,ThermoML,288.9923828234509,327.4009190913503,,dilute,0.07369999999999999,0.11772971777552511,0.04725639096173738,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9227,315.66,0.21,liquidus,paracetamol,18,ThermoML,291.3725069919676,328.97688940134816,,dilute,0.07730000000000004,0.12266197405718035,0.05089254275027292,non-ionic
+10.1016/j.fluid.2015.07.032,ethanol,paracetamol,0.9169,318.74,0.2,liquidus,paracetamol,18,ThermoML,295.0289271802608,331.39692510630067,,dilute,0.08309999999999995,0.12968426765478805,0.05623240740697116,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9744,273.5,0.33,liquidus,paracetamol,19,ThermoML,236.31678140062454,295.96483125546314,,dilute,0.025599999999999956,0.05493688750014404,0.01036075559861396,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9628,289.99,0.32,liquidus,paracetamol,19,ThermoML,254.031860498645,306.3611815958531,,dilute,0.03720000000000001,0.07512984591336909,0.020403178942971452,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9527,302.5,0.27,liquidus,paracetamol,19,ThermoML,265.89250727579946,313.43779999781543,,dilute,0.04730000000000001,0.09435465713998456,0.0324762765927588,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9417,311.9,0.24,liquidus,paracetamol,19,ThermoML,276.56877278447905,319.8695047421153,,dilute,0.05830000000000002,0.11143264083257753,0.044936020755793116,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9305,321.14,0.22,liquidus,paracetamol,19,ThermoML,285.81172847584315,325.4825448412161,,dilute,0.0695,0.1307679865780414,0.06069824002541433,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.921,326.4,0.21,liquidus,paracetamol,19,ThermoML,292.71109225051373,329.70080403479915,,dilute,0.07899999999999996,0.14304350218373743,0.07148405371238174,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9132,330.95,0.2,liquidus,paracetamol,19,ThermoML,297.86820951160865,332.8712618258527,,dilute,0.08679999999999999,0.15448021421178876,0.08200357458439862,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.9018,336.51,0.2,liquidus,paracetamol,19,ThermoML,304.7370357234899,337.11979665123056,,dilute,0.09819999999999995,0.16957395802922054,0.09649450480851594,non-ionic
+10.1016/j.fluid.2015.07.032,2-propanol,paracetamol,0.8931,340.69,0.2,liquidus,paracetamol,19,ThermoML,309.533198362096,340.10591908022116,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9943,262.78,1.03,liquidus,paracetamol,20,ThermoML,,260.4409300099302,below 100 K,dilute,0.005700000000000038,0.013322291044118648,0.006371685387794527,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9918,275.42,0.99,liquidus,paracetamol,20,ThermoML,,268.23556079328955,below 100 K,dilute,0.008199999999999985,0.018170035547194624,0.011258266846510266,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9896,285.72,0.75,liquidus,paracetamol,20,ThermoML,252.90967027661029,273.58679254411027,,dilute,0.010399999999999965,0.023259064070794762,0.017248372335441346,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9849,301.15,0.53,liquidus,paracetamol,20,ThermoML,267.84291922689687,282.4266486194747,,dilute,0.015100000000000002,0.033336694797616376,0.030944905169520566,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9796,311.02,0.42,liquidus,paracetamol,20,ThermoML,280.22075421852435,289.98597983710374,,dilute,0.020399999999999974,0.04172557828795741,0.043626826702470756,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9724,324.97,0.39,liquidus,paracetamol,20,ThermoML,292.993080412304,298.0003488296982,,dilute,0.027599999999999958,0.05693442941143804,0.06841093032905386,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9696,328.32,0.31,liquidus,paracetamol,20,ThermoML,297.14967288544153,300.656482927188,,dilute,0.030399999999999983,0.061290476908950106,0.07578278623798637,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9625,337.42,0.3,liquidus,paracetamol,20,ThermoML,306.30177224829845,306.5926508722458,,dilute,0.03749999999999998,0.07478660603432238,0.09904835235848009,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9534,348.21,0.27,liquidus,paracetamol,20,ThermoML,315.94426778015685,312.98903819842883,,dilute,0.046599999999999975,0.09457066348045974,0.13361121093450853,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9455,354.88,0.23,liquidus,paracetamol,20,ThermoML,322.99109221509923,317.7675847113213,,dilute,0.05449999999999999,0.10935213037432005,0.15931182932714316,non-ionic
+10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9388,359.72,0.23,liquidus,paracetamol,20,ThermoML,328.2526668553847,321.40069766433544,,dilute,0.06120000000000003,0.12156167491574263,0.18026708131899086,non-ionic
+10.1016/j.fluid.2019.06.0055,choline chloride,urea,,289.15,6.0,eutectic,,2,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2019.06.0055,choline chloride,citric acid,,352.15,12.0,eutectic,,24,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.fluid.2019.06.0055,choline chloride,paracetamol,,312.15,16.0,eutectic,,40,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,,256.3,1.1,eutectic,,20,ThermoML,,,,,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,1.0,258.7,0.7,liquidus,1-octanol,21,ThermoML,258.6,258.6,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.9639,256.7,0.7,liquidus,1-octanol,21,ThermoML,257.7012288757305,257.74026742248356,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.6381,275.8,0.7,liquidus,decanoic acid,23,ThermoML,266.29290219249725,279.525387745134,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.5312,281.4,0.7,liquidus,decanoic acid,23,ThermoML,277.1865534543191,285.6619915487133,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.43,287.2,0.7,liquidus,decanoic acid,23,ThermoML,285.3830401837469,290.4781441739179,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.3349,291.7,0.7,liquidus,decanoic acid,23,ThermoML,291.57017348479104,294.3963834289677,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.245,295.0,0.7,liquidus,decanoic acid,23,ThermoML,296.3126722415486,297.69577008632,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.1616,298.5,0.7,liquidus,decanoic acid,23,ThermoML,299.9262883826589,300.47888458985756,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0789,302.2,0.7,liquidus,decanoic acid,23,ThermoML,302.9014349565305,303.0223812520865,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0491,303.3,0.7,liquidus,decanoic acid,23,ThermoML,303.84760575185754,303.8930415080831,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0,305.3,0.7,liquidus,decanoic acid,23,ThermoML,305.28,305.28,,concentrated,,,,non-ionic
+10.1016/j.jct.2015.04.021,choline chloride,levulinic acid,,262.7,1.3,eutectic,,1,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.tca.2011.10.010,choline chloride,glycerol,0.33,237.0,2.03,liquidus,choline chloride,2,ThermoML,,228.06257319624723,below 155 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.tca.2011.10.010,choline chloride,ethylene glycol,0.33,207.14,2.03,liquidus,choline chloride,5,ThermoML,,228.06257319624723,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,,396.28,0.01,eutectic,,15,ThermoML,,,,,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.9,424.15,0.5,liquidus,citric acid,16,ThermoML,422.2834174854674,422.2451391960741,,concentrated,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.8,420.45,0.5,liquidus,citric acid,16,ThermoML,419.44832007131305,419.31625916465913,,concentrated,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.7,415.45,0.5,liquidus,citric acid,16,ThermoML,416.2847385143534,416.0445297724509,,concentrated,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.7,414.75,0.5,liquidus,citric acid,16,ThermoML,416.2847385143534,416.0445297724509,,concentrated,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.6,410.55,0.5,liquidus,citric acid,16,ThermoML,412.6308900059982,412.33051848719293,,concentrated,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.19999999999999996,431.85,0.5,liquidus,paracetamol,17,ThermoML,429.89119844263615,430.52507450531505,,concentrated,,,,non-ionic
+10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.09999999999999998,436.75,0.5,liquidus,paracetamol,17,ThermoML,437.1519450656058,437.3289174989803,,concentrated,,,,non-ionic
+10.1021/acs.jced.7b00288,paracetamol,water,0.00132,288.24,4.0,liquidus,paracetamol,3,ThermoML,294.3686128468933,233.18449918432765,,dilute,0.00132,0.0010093337677150437,0.019057318705376847,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.00153,293.62,4.0,liquidus,paracetamol,3,ThermoML,297.7890097049922,235.67374648054334,,dilute,0.00153,0.0012777857423033176,0.023444721322085672,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.00181,298.66,4.0,liquidus,paracetamol,3,ThermoML,301.7190955800621,238.5728192835848,,dilute,0.00181,0.0015882767507890032,0.02827487141056283,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.0021,302.88,4.0,liquidus,paracetamol,3,ThermoML,305.22209683244114,241.1964717146603,,dilute,0.0021,0.0019015861820809432,0.032918282151505454,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.00247,307.94,4.0,liquidus,paracetamol,3,ThermoML,309.0708331839384,244.12818109030823,,dilute,0.00247,0.0023552026201226787,0.03928549359722117,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.00293,312.88,4.0,liquidus,paracetamol,3,ThermoML,313.1393702980737,247.29147708889204,,dilute,0.00293,0.0028983163439301055,0.04643118737066357,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.00345,318.2,4.0,liquidus,paracetamol,3,ThermoML,317.0390016595107,250.39515814119923,,dilute,0.00345,0.0036219786286160027,0.05526498545030573,aqueous
+10.1021/acs.jced.7b00288,paracetamol,water,0.00408,322.99,4.0,liquidus,paracetamol,3,ThermoML,321.0385059423723,253.6636015427216,,dilute,0.00408,0.004428975501957274,0.06433139600501901,aqueous
+10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.364,239.82,0.5,liquidus,choline chloride,3,ThermoML,,243.71471593494056,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.35,224.48,0.5,liquidus,choline chloride,3,ThermoML,,237.25161713780156,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.33299999999999996,207.45,0.5,liquidus,choline chloride,3,ThermoML,,229.4379300564295,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.31999999999999995,231.83,0.5,liquidus,ethylene glycol,4,ThermoML,,227.73819968711135,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.30700000000000005,240.81,0.5,liquidus,ethylene glycol,4,ThermoML,,228.9934962727519,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.9b00474,choline chloride,urea,,305.3,3.0,eutectic,,3,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.9b00474,choline chloride,urea,0.101,398.25,3.01,liquidus,urea,4,ThermoML,364.9064289459232,386.7708309023881,,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.9b00474,choline chloride,urea,0.203,376.95,3.01,liquidus,urea,4,ThermoML,,368.9297522234081,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.9b00474,choline chloride,urea,0.301,350.75,3.02,liquidus,urea,4,ThermoML,,352.62554723359676,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.9b00474,choline chloride,urea,0.352,314.55,3.05,liquidus,choline chloride,5,ThermoML,,238.1732692319487,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/acs.jced.9b00474,choline chloride,urea,0.403,341.75,3.05,liquidus,choline chloride,5,ThermoML,,261.878426679273,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/je400149j,DMSO,water,0.5991,259.2,1.0,liquidus,DMSO,6,ThermoML,255.20097378072816,268.4589839041726,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.7039,271.2,1.0,liquidus,DMSO,6,ThermoML,269.4531376775298,275.3539582951472,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.7882,278.2,1.0,liquidus,DMSO,6,ThermoML,277.7711140782201,280.4073208115895,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.8297,281.2,1.0,liquidus,DMSO,6,ThermoML,281.1566705029751,282.7613317459111,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.8612,283.2,1.0,liquidus,DMSO,6,ThermoML,283.47503047944497,284.4957188813195,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.8959,285.2,1.0,liquidus,DMSO,6,ThermoML,285.8092326915194,286.3577267771232,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.9159,287.2,1.0,liquidus,DMSO,6,ThermoML,287.05991300004825,287.4090934469475,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,1.0,291.2,1.0,liquidus,DMSO,6,ThermoML,291.67,291.67,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.0,273.2,1.0,liquidus,water,7,ThermoML,273.15,273.15,,concentrated,,,,aqueous
+10.1021/je400149j,DMSO,water,0.0513,270.2,1.0,liquidus,water,7,ThermoML,266.9539585139918,267.81981254777907,,concentrated,,,,aqueous

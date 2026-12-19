@@ -185,9 +185,26 @@ C1–C4 alcohols, acetone, acetonitrile, ethyl acetate, DMF, dioxane and their m
 * the largest errors come from estimated fusion data (oxalic acid, betaine), so measured ΔH_fus and T_m matter most;
 * the library already covers the solvents of almost all ThermoML data for these solutes (38 data sets
   skipped for a missing component);
-* NADES are **not** covered: ThermoML has no DES solubility data for the library compounds.
+* solubility **in** NADES is not covered: ThermoML has no DES solubility data for the library compounds.
 
 Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
+
+### Eutectic phase diagrams
+
+[benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md) compares the eutectic solver with every measured binary
+phase diagram of library compounds in ThermoML (85 liquidus points and 7 eutectic temperatures, 12 papers,
+13 systems):
+
+* **choline chloride mixtures** (urea, glycerol, ethylene glycol, citric and levulinic acid): the predicted
+  liquidus is 80–250 K too low at 18 of 19 measured points, and no predicted eutectic is within 100 K of
+  the measured one. The ideal solution is far closer. Use the app's ChCl eutectics to see that a mixture
+  is deep, not to read a freezing temperature;
+* non-ionic and aqueous mixtures (1-octanol + decanoic acid, citric acid + paracetamol, DMSO + water): mean
+  error 2.5 K in the eutectic region, about as good as the ideal solution for these nearly ideal systems;
+* the type V systems the app is often used for (thymol + menthol, terpenes + fatty acids) and betaine
+  systems are not in ThermoML. Their tables can be added to `benchmarks/data/sle_literature.csv`.
+
+Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
 
 ## Model notes and limits
 
@@ -209,10 +226,11 @@ Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
   inside NADES (ChCl:Citric acid, ChCl:Glucose) or with water.
 * Eutectic diagrams assume pure, immiscible solids (no co-crystals or solid solutions). For neutral
   pairs (e.g. thymol:menthol, predicted eutectic at x_thymol = 0.39, −1 °C with the library's
-  fusion data) results are reasonable. Adding decanoic acid gives a predicted ternary eutectic of
+  fusion data) results are plausible, but no measured thymol + menthol diagram is benchmarked yet. Adding decanoic acid gives a predicted ternary eutectic of
   thymol:menthol:decanoic acid ≈ 1.6:2.1:1 at −13 °C, 12 K below the binary one.
-  For choline chloride, COSMO-RS over-stabilises the split ions, so the eutectic comes out far too
-  deep (often below the temperatures where the model converges, which is reported as a bound).
+  For choline chloride, COSMO-RS over-stabilises the split ions, so the eutectic comes out far too deep
+  (80–250 K below measured liquidus points, see [benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md))
+  and often below the temperatures where the model converges, which is reported as a bound.
   Use these results to compare candidates, not as absolute melting points.
 * The NADES optimiser inherits these limits. COSMO-RS strongly favours choline chloride-rich
   mixtures, which in reality are solid, so salts are bounded to 0.1–0.5 by default and the app warns
