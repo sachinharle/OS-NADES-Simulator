@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EutecticSolvent (OS-NADES Simulator): solubility and eutectic phase diagrams in natural deep eutectic solvents with ORCA and openCOSMO-RS"
+type: software
+authors:
+  - alias: sachinmitwpu
+repository-code: "https://github.com/sachinmitwpu/EutecticSolvent"
+version: 0.1.0
+keywords:
+  - deep eutectic solvents
+  - NADES
+  - COSMO-RS
+  - openCOSMO-RS
+  - ORCA
+  - solubility prediction
+  - solid-liquid equilibrium
+  - phase diagram
+  - green solvents

@@ -3,6 +3,19 @@ name = "osnades"
 version = "0.1.0"
 description = "OS-NADES Simulator: ORCA + openCOSMO-RS solubility and NADES solvent screening"
 requires-python = ">=3.10"
+readme = "README.md"
+keywords = [
+  "deep eutectic solvents", "NADES", "DES", "eutectic", "COSMO-RS", "openCOSMO-RS",
+  "ORCA", "quantum chemistry", "solubility prediction", "solid-liquid equilibrium",
+  "phase diagram", "thermodynamics", "green solvents", "solvent screening",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Framework :: Streamlit",
+]
 dependencies = [
   "orca-pi>=2.0",
   "opencosmorspy @ git+https://github.com/TUHH-TVT/openCOSMO-RS_py",
@@ -16,6 +29,11 @@ dependencies = [
   "streamlit>=1.35",
   "certifi",
 ]
+
+[project.urls]
+Homepage = "https://github.com/sachinmitwpu/EutecticSolvent"
+Repository = "https://github.com/sachinmitwpu/EutecticSolvent"
+Issues = "https://github.com/sachinmitwpu/EutecticSolvent/issues"
 
 [project.optional-dependencies]
 dev = ["pytest"]
