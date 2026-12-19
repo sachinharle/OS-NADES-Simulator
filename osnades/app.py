@@ -16,7 +16,6 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-import streamlit.components.v1 as components
 
 from osnades import __version__, orca
 from osnades.config import load_settings
@@ -61,7 +60,7 @@ def mol_view(xyz: str, height: int = 360) -> None:
     v.setStyle({}, {"stick": {"radius": 0.12}, "sphere": {"scale": 0.28}})
     v.setBackgroundColor("0xffffff", 0.0)
     v.zoomTo()
-    components.html(v._make_html(), height=height + 10)
+    st.iframe(v._make_html(), height=height + 10, alt="3D structure")
 
 
 def queue_compute(name: str, **kw) -> None:
@@ -296,7 +295,7 @@ def fusion_data_panel(lib: Library) -> None:
         "species": s.name, "status": status[s.name],
         "ΔH_fus (kJ/mol)": round(s.dh_fus / 1000, 2) if s.dh_fus else None, "T_m (K)": s.t_fus,
         "source": s.fusion_source or (s.notes if s.dh_fus else "")} for s in neutral]),
-        hide_index=True, use_container_width=True,
+        hide_index=True, width="stretch",
         column_config={"source": st.column_config.TextColumn(width="large")})
 
     st.markdown("**Search published data** – Cheméo and the NIST WebBook, matched by structure (InChIKey). "
@@ -346,7 +345,7 @@ def fusion_data_panel(lib: Library) -> None:
         return
     st.markdown("**Results** – ticked rows will be saved. Defaults: fill missing values and replace estimates "
                 "by measured ones; other rows are left for you to decide.")
-    edited = st.data_editor(pd.DataFrame(rows), hide_index=True, use_container_width=True, key="fus_scan_editor",
+    edited = st.data_editor(pd.DataFrame(rows), hide_index=True, width="stretch", key="fus_scan_editor",
                             disabled=[c for c in rows[0] if c != "apply"],
                             column_config={"apply": st.column_config.CheckboxColumn("save"),
                                            "source": st.column_config.TextColumn(width="large")})
@@ -385,7 +384,7 @@ def page_library():
                   "ΔH_fus (kJ/mol)": s.dh_fus / 1000 if s.dh_fus else None, "T_m (K)": s.t_fus,
                   "source": s.source, "optimiser": s.optimizer, "created": s.created} for s in all_sp]
             )
-            st.dataframe(df, hide_index=True, use_container_width=True)
+            st.dataframe(df, hide_index=True, width="stretch")
             my_solvents_panel(lib)
             n_miss = sum(1 for s in all_sp if s.charge == 0 and not (s.dh_fus and s.t_fus))
             if n_miss:
@@ -555,7 +554,7 @@ def page_library():
             fig.add_vline(x=xv, line_dash="dot", line_color="gray")
         fig.update_layout(xaxis_title="σ (e/Å²)", yaxis_title="area p(σ) (Å²)", xaxis_range=[-0.03, 0.03],
                           height=450, legend_title="", margin=dict(t=30))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.caption("Dotted lines: ±0.0085 e/Å² hydrogen-bond thresholds (σ<0 donor, σ>0 acceptor regions).")
 
 
@@ -684,14 +683,14 @@ def page_solubility():
             fig = px.bar(df.sort_values("x"), x="x", y="solvent", orientation="h", log_x=True,
                          labels={"x": "mole fraction solubility x", "solvent": ""}, height=40 * len(df) + 120)
             fig.add_vline(x=df["x_ideal"].iloc[0], line_dash="dash", annotation_text="ideal")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         else:
             fig = px.line(df, x="T", y="x", color="solvent", log_y=True, markers=True,
                           labels={"T": "T (K)", "x": "mole fraction solubility x"})
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         st.dataframe(show.style.format({"x": "{:.4e}", "w": "{:.4e}", "g_per_kg": "{:.4g}", "ln_gamma": "{:.3f}",
                                         "ln_gamma_inf": "{:.3f}", "x_ideal": "{:.4e}", "T": "{:.2f}"}),
-                     hide_index=True, use_container_width=True)
+                     hide_index=True, width="stretch")
         st.download_button("Download CSV", df.to_csv(index=False).encode(), file_name=f"solubility_{solute_}.csv")
         st.caption("x counts every solvent species (ions individually). g_per_kg = g solute per kg solvent. "
                    "Ideal-solid SLE model; polymorphs/solvates and solute dissociation are not considered.")
@@ -779,7 +778,7 @@ def page_curves():
     cols = st.columns(2)
     for i, (g, fig, log, ideal) in enumerate(figs):
         with cols[i % 2]:
-            st.plotly_chart(fig, use_container_width=True, key=f"cv_fig_{i}")
+            st.plotly_chart(fig, width="stretch", key=f"cv_fig_{i}")
             if not ideal:
                 st.caption("Ideal solubility lies outside this panel's range.")
 
@@ -791,7 +790,7 @@ def page_curves():
         "gain (×)": gain,
     }).sort_values(f"x at {hi - 273.15:.0f} °C", ascending=False)
     st.markdown("**Temperature gain** – a high gain marks good candidates for cooling crystallisation.")
-    st.dataframe(summary.style.format("{:.4g}"), use_container_width=True)
+    st.dataframe(summary.style.format("{:.4g}"), width="stretch")
     d1, d2 = st.columns(2)
     d1.download_button("Download data (CSV)", df.to_csv(index=False).encode(),
                        file_name=f"{res['solute']}_solubility_vs_T.csv")
@@ -848,7 +847,7 @@ def nades_solute_panel(sysm: SolventSystem, T: float, lib: Library) -> None:
          "x / x_ideal": inf.x / x_id},
     ])
     st.dataframe(tbl.style.format({"x": "{:.4e}", "ln_gamma": "{:.3f}", "g_per_kg": "{:.4g}", "x / x_ideal": "{:.3f}"}),
-                 hide_index=True, use_container_width=True)
+                 hide_index=True, width="stretch")
     if res.note:
         st.warning(res.note)
 
@@ -871,7 +870,7 @@ def nades_solute_panel(sysm: SolventSystem, T: float, lib: Library) -> None:
                                      mode="lines+markers", line=dict(color="#2a78d6", width=2)))
             fig.update_layout(xaxis_title="Temperature (°C)", yaxis_title="mole fraction x", yaxis_type="log",
                               height=380, legend=dict(orientation="h", yanchor="top", y=-0.25, x=0))
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             st.download_button("Download CSV", df.to_csv(index=False).encode(),
                                file_name=f"{solute}_in_{sysm.name}.csv".replace(" ", "_"), key="nd_dl")
     solubility_accuracy(sysm.species, lib)
@@ -905,10 +904,10 @@ def page_nades():
             else:
                 df = engine().mixture_activity(sysm, T)
                 st.dataframe(df.style.format({c: "{:.4f}" for c in df.columns if c != "species"}),
-                             hide_index=True, use_container_width=True)
+                             hide_index=True, width="stretch")
                 fig = px.bar(df, x="species", y=[c for c in df.columns if c.startswith("ln_gamma_") and c != "ln_gamma_tot"],
                              barmode="group", labels={"value": "ln γ (COSMO reference)", "variable": ""})
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, width="stretch")
                 st.caption("Reference state: ideal conductor (COSMO). Strongly negative residual ln γ = strong "
                            "stabilisation in the mixture (e.g. H-bonding between HBA and HBD).")
                 fig2 = go.Figure()
@@ -918,7 +917,7 @@ def page_nades():
                     tot = area * f if tot is None else tot + area * f
                 fig2.add_trace(go.Scatter(x=sig, y=tot, mode="lines", name="mixture σ-profile", fill="tozeroy"))
                 fig2.update_layout(xaxis_title="σ (e/Å²)", yaxis_title="x-weighted p(σ) (Å²)", xaxis_range=[-0.03, 0.03], height=350)
-                st.plotly_chart(fig2, use_container_width=True)
+                st.plotly_chart(fig2, width="stretch")
                 nades_solute_panel(sysm, T, lib)
     with t2:
         neutral = [s.name for s in lib.all() if s.charge == 0]
@@ -933,7 +932,7 @@ def page_nades():
             fig.add_trace(go.Scatter(x=df.x1, y=df.iloc[:, 2], name=f"ln γ {s2}"))
             fig.add_trace(go.Scatter(x=df.x1, y=df.GE_RT, name="Gᴱ/RT", line=dict(dash="dash")))
             fig.update_layout(xaxis_title=f"x({s1})", yaxis_title="", height=420)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             st.caption("Negative Gᴱ: favourable mixing (typical for good HBA/HBD eutectic partners).")
     with t3:
         eutectic_panel(lib)
@@ -999,7 +998,7 @@ def eutectic_panel(lib: Library) -> None:
     dep = res.depression if np.isfinite(res.depression) else (res.T_e_ideal - res.T_e_upper)
     m4.metric("Depression", (f"{dep:.1f} K" if np.isfinite(res.depression) else f"> {dep:.0f} K")
               if np.isfinite(dep) else "—", help="Positive = deeper than ideal (a 'deep' eutectic)")
-    st.plotly_chart(plotly_figure(res, T_op), use_container_width=True)
+    st.plotly_chart(plotly_figure(res, T_op), width="stretch")
     w = res.liquid_window(T_op)
     if w:
         st.success(f"Liquid at {T_op - 273.15:.1f} °C for x_{res.a.name} = {w[0]:.3f} – {w[1]:.3f} "
@@ -1010,7 +1009,7 @@ def eutectic_panel(lib: Library) -> None:
         st.info(note)
     eutectic_accuracy([*res.a.species, *res.b.species], lib)
     with st.expander("Data"):
-        st.dataframe(res.data.style.format(precision=4), hide_index=True, use_container_width=True)
+        st.dataframe(res.data.style.format(precision=4), hide_index=True, width="stretch")
         st.download_button("Download CSV", res.data.to_csv(index=False).encode(),
                            file_name=f"eutectic_{res.a.name}_{res.b.name}.csv".replace(" ", "_"), key="eu_dl")
     st.caption("Ideal-solid SLE with immiscible solids (no co-crystals or solid solutions). Salts are split into ions "
@@ -1092,7 +1091,7 @@ def ternary_panel(lib: Library, names: list[str]) -> None:
     if ok_e:
         st.markdown(f"**Eutectic composition** {':'.join(res.names)} = **{ratio_label(res.z_e)}** (mole fractions "
                     + ", ".join(f"{z:.3f}" for z in res.z_e) + ")")
-    st.plotly_chart(ternary_figure(res, T_op), use_container_width=True)
+    st.plotly_chart(ternary_figure(res, T_op), width="stretch")
     liq = res.liquid(T_op)
     if len(liq):
         st.success(f"{res.liquid_fraction(T_op):.0%} of the composition triangle is liquid at "
@@ -1102,14 +1101,14 @@ def ternary_panel(lib: Library, names: list[str]) -> None:
             show = show.assign(**{"liquidus (°C)": np.where(show.below_range, np.nan, show.T_liquidus - 273.15)})
             st.dataframe(show[[f"x {n}" for n in res.names] + ["liquidus (°C)", "limiting"]]
                          .sort_values("liquidus (°C)").style.format(precision=3, na_rep="below range"),
-                         hide_index=True, use_container_width=True)
+                         hide_index=True, width="stretch")
     else:
         st.warning(f"No computed composition is fully liquid at {T_op - 273.15:.1f} °C.")
     for note in res.notes:
         st.info(note)
     eutectic_accuracy([sp for c in res.comps for sp in c.species], lib)
     with st.expander("Data and downloads"):
-        st.dataframe(res.data.style.format(precision=4), hide_index=True, use_container_width=True)
+        st.dataframe(res.data.style.format(precision=4), hide_index=True, width="stretch")
         stem = "ternary_" + "_".join(res.names).replace(" ", "_")
         c1, c2 = st.columns(2)
         c1.download_button("Download CSV", res.data.to_csv(index=False).encode(), file_name=f"{stem}.csv",
@@ -1237,7 +1236,7 @@ def wf_nav(wf: dict, why: dict[int, str]) -> None:
     cols = st.columns(len(WF_STEPS))
     for i, (c, label) in enumerate(zip(cols, WF_STEPS)):
         cur = i == wf["step"]
-        if c.button(label, key=f"wf_nav_{i}", type="primary" if cur else "secondary", use_container_width=True,
+        if c.button(label, key=f"wf_nav_{i}", type="primary" if cur else "secondary", width="stretch",
                     disabled=i in why and not cur, help=why.get(i)):
             wf["step"] = i
             st.rerun()
@@ -1246,12 +1245,12 @@ def wf_nav(wf: dict, why: dict[int, str]) -> None:
 def wf_footer(wf: dict, why: dict[int, str]) -> None:
     st.markdown("---")
     a, _, b = st.columns([1, 4, 1])
-    if wf["step"] > 0 and a.button("← Back", key="wf_back", use_container_width=True):
+    if wf["step"] > 0 and a.button("← Back", key="wf_back", width="stretch"):
         wf["step"] -= 1
         st.rerun()
     nxt = wf["step"] + 1
     if nxt < len(WF_STEPS) and nxt != 4:
-        if b.button("Next →", key="wf_next", type="primary", use_container_width=True, disabled=nxt in why,
+        if b.button("Next →", key="wf_next", type="primary", width="stretch", disabled=nxt in why,
                     help=why.get(nxt)):
             wf["step"] = nxt
             st.rerun()
@@ -1328,7 +1327,7 @@ def wf_step_components(wf: dict, lib: Library) -> None:
             choices.append(n)
     t = st.columns(len(WF_TEMPLATES) + 1)
     for c, (label, names) in zip(t, WF_TEMPLATES.items()):
-        if c.button(label, key=f"wf_tpl_{label}", use_container_width=True):
+        if c.button(label, key=f"wf_tpl_{label}", width="stretch"):
             wf["components"] = [n for n in names if n in choices]
             wf["result"] = None
             st.session_state["wf_comps"] = wf["components"]
@@ -1368,7 +1367,7 @@ def wf_step_components(wf: dict, lib: Library) -> None:
         lo, hi = wf["bounds"].get(n, default)
         rows.append({"component": n, "min": lo, "max": hi})
     ed = st.data_editor(pd.DataFrame(rows), hide_index=True, key=f"wf_bounds_{'|'.join(sel)}",
-                        disabled=["component"], use_container_width=False,
+                        disabled=["component"], width="content",
                         column_config={"min": st.column_config.NumberColumn(min_value=0.0, max_value=1.0, step=0.05),
                                        "max": st.column_config.NumberColumn(min_value=0.0, max_value=1.0, step=0.05)})
     bad = []
@@ -1425,7 +1424,7 @@ def wf_step_properties(wf: dict, lib: Library) -> None:
                                for s in species),
                      "ΔH_fus (kJ/mol)": round(dh / 1000, 2) if dh else None, "T_m (K)": tm, "fusion data": fus,
                      "source": src or ""})
-    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True,
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch",
                  column_config={"source": st.column_config.TextColumn(width="medium")})
 
     # σ-surfaces
@@ -1569,7 +1568,7 @@ def wf_step_results(wf: dict, lib: Library) -> None:
     tbl = pd.DataFrame({"component": [c.name for c in comps], "mole fraction": z.round(4),
                         "mass fraction (wt%)": (100 * w).round(2),
                         "molar ratio": D.ratio_text(z).split(" : ")})
-    st.dataframe(tbl[tbl["mole fraction"] > 0], hide_index=True, use_container_width=False)
+    st.dataframe(tbl[tbl["mole fraction"] > 0], hide_index=True, width="content")
     ls = wf.get("liquid_search")
     if ls is not None and ls.feasible and ls.result is res:
         st.success(f"Liquid search: {len(ls.liquid_points)} compositions are liquid at {ls.T_min - 273.15:.1f} °C. "
@@ -1606,7 +1605,7 @@ def wf_step_results(wf: dict, lib: Library) -> None:
         fig.update_layout(title="Solubility of the best candidates", height=460, hovermode="x unified",
                           xaxis_title="Temperature (°C)", yaxis_title=f"mole fraction of {res.solute}",
                           legend=dict(orientation="h", y=-0.25), margin=dict(t=40, l=10, r=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     with tab_c:
         scr = res.screen
         Tm = res.temps[len(res.temps) // 2]
@@ -1619,25 +1618,25 @@ def wf_step_results(wf: dict, lib: Library) -> None:
                                       symbol_map={True: "circle", False: "x"}, hover_data=["ratio"])
             fig2.update_layout(title=f"Screened compositions – colour: x at {Tm - 273.15:.0f} °C, ✕ = not liquid",
                                height=560, margin=dict(t=80, l=60, r=60), showlegend=False)
-            st.plotly_chart(fig2, use_container_width=True)
+            st.plotly_chart(fig2, width="stretch")
         elif len(comps) == 2:
             d2 = live.sort_values(f"z_{comps[0].name}")
             fig2 = px.line(d2, x=f"z_{comps[0].name}", y=col, markers=True)
             fig2.update_traces(line_color=WF_PALETTE[0])
             fig2.update_layout(title=f"x at {Tm - 273.15:.0f} °C vs composition", height=420,
                                xaxis_title=f"mole fraction {comps[0].name}", yaxis_title="x")
-            st.plotly_chart(fig2, use_container_width=True)
+            st.plotly_chart(fig2, width="stretch")
         else:
             dims = [f"z_{c.name}" for c in nz]
             fig2 = px.parallel_coordinates(live.nlargest(min(len(live), 300), col), dimensions=dims + [col],
                                            color=col, color_continuous_scale="Viridis")
             fig2.update_layout(title=f"Top screened compositions (x at {Tm - 273.15:.0f} °C)", height=420,
                                margin=dict(t=70, l=40, r=40))
-            st.plotly_chart(fig2, use_container_width=True)
+            st.plotly_chart(fig2, width="stretch")
         st.caption(f"{len(scr)} compositions screened · {int(scr['liquid_all_T'].sum())} liquid over the whole range.")
 
     st.markdown("**All reported candidates** (exact SLE solubility)")
-    st.dataframe(res.best.drop(columns=["score"]), hide_index=True, use_container_width=True)
+    st.dataframe(res.best.drop(columns=["score"]), hide_index=True, width="stretch")
     a, b, c = st.columns([1, 1, 2])
     a.download_button("Candidates (CSV)", res.best.to_csv(index=False).encode(), f"{res.solute}_best_nades.csv")
     b.download_button("Screening grid (CSV)", res.screen.to_csv(index=False).encode(), f"{res.solute}_screen.csv")
@@ -1751,14 +1750,14 @@ def wf_phase_diagram(wf: dict, res, z: np.ndarray) -> None:
     if sp_.ternary:
         m3.metric(f"Liquid at {T_cold - 273.15:.0f} °C", f"{pd_.liquid_fraction(T_cold):.0%}",
                   help="Share of all compositions of these three components that is liquid")
-        st.plotly_chart(ternary_figure(pd_, T_cold, marks=[(sp_.z, "chosen solvent")]), use_container_width=True)
+        st.plotly_chart(ternary_figure(pd_, T_cold, marks=[(sp_.z, "chosen solvent")]), width="stretch")
     else:
         win = pd_.liquid_window(T_cold)
         m3.metric(f"Liquid at {T_cold - 273.15:.0f} °C", f"x {win[0]:.2f}–{win[1]:.2f}" if win else "none")
         fig = plotly_figure(pd_, T_cold)
         fig.add_vline(x=float(sp_.z[0]), line=dict(color=WF_PALETTE[0], width=2),
                       annotation_text="chosen solvent", annotation_position="top right")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     eutectic_accuracy([sp for c in comps for sp in c.species], library())
     liquid = sp_.liquid_at(T_cold)
     if liquid is True:
@@ -1797,11 +1796,11 @@ def wf_phase_downloads(res, sp_, T_cold: float) -> None:
     st.markdown("**Export**")
     a, b, c = st.columns(3)
     a.download_button("Diagram (PNG)", png, f"{stem}.png", mime="image/png", key="wf_pd_png",
-                      use_container_width=True)
+                      width="stretch")
     b.download_button("Liquidus data (CSV)", data.to_csv(index=False).encode(), f"{stem}.csv", mime="text/csv",
-                      key="wf_pd_csv", use_container_width=True)
+                      key="wf_pd_csv", width="stretch")
     c.download_button("Summary (CSV)", summary.to_csv(index=False).encode(), f"{stem}_summary.csv",
-                      mime="text/csv", key="wf_pd_sum", use_container_width=True)
+                      mime="text/csv", key="wf_pd_sum", width="stretch")
 
 
 def page_workflow():
