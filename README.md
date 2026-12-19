@@ -1,5 +1,7 @@
 # EutecticSolvent · OS-NADES Simulator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Computing the solubility and mole fractions of components in complex (deep eutectic) solvents.
 
 Predicts solid solubilities in conventional solvents and **(natural) deep eutectic solvents**
@@ -267,6 +269,17 @@ tests/          regression tests (fixtures = tutorial σ-surfaces)
 data/           library (index.json + .orcacosmo); local settings and ORCA job folders are git-ignored
 results/        paracetamol screen and temperature curves
 ```
+
+## Citation
+
+If you use this software, please cite it:
+
+> sachinharle. *EutecticSolvent (OS-NADES Simulator): solubility and eutectic phase diagrams in natural
+> deep eutectic solvents with ORCA and openCOSMO-RS*. Zenodo. https://doi.org/10.5281/zenodo.25402594
+
+This DOI always points to the latest version; each release also has its own DOI (v0.1.0:
+[10.5281/zenodo.25402595](https://doi.org/10.5281/zenodo.25402595)). GitHub's "Cite this repository"
+button gives BibTeX and APA formats.
 
 ## License
 

@@ -4,8 +4,10 @@ title: "EutecticSolvent (OS-NADES Simulator): solubility and eutectic phase diag
 type: software
 authors:
   - alias: sachinharle
-repository-code: "https://github.com/sachinmitwpu/EutecticSolvent"
+repository-code: "https://github.com/sachinharle/OS-NADES-Simulator"
 version: 0.1.0
+doi: 10.5281/zenodo.25402594
+date-released: 2026-12-19
 license: MIT
 keywords:
   - deep eutectic solvents
