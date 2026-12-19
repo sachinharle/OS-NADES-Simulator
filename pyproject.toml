@@ -33,9 +33,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/sachinmitwpu/EutecticSolvent"
-Repository = "https://github.com/sachinmitwpu/EutecticSolvent"
-Issues = "https://github.com/sachinmitwpu/EutecticSolvent/issues"
+Homepage = "https://github.com/sachinharle/OS-NADES-Simulator"
+Repository = "https://github.com/sachinharle/OS-NADES-Simulator"
+Issues = "https://github.com/sachinharle/OS-NADES-Simulator/issues"
 
 [project.optional-dependencies]
 dev = ["pytest"]
