@@ -56,6 +56,16 @@ Log₁₀ errors: AAD 0.30 = factor 2, 1.0 = factor 10. *Bias* > 0: over-predict
 | betaine | 17.98 | 566.2 | +0.53 | doi:10.1021/je500267w – Wang, Zhang & Wang, J. Chem. Eng. Data 2014, 59, 2511: group-contribution estimate (be |
 | oxalic acid | 26.24 | 464.4 | +1.18 | NIST (Wilhoit and Shiao, 1964, 2); ΔH_fus estimated from T_m (Walden's rule, ΔS_fus = 56.5 J/mol/K) (via Chemé |
 
+#### Why the four most biased solutes keep their fusion data (checked December 2026)
+
+Better measured values were searched for; none would be more defensible than the current ones, and the remaining biases come from elsewhere:
+
+* **Malic acid:** measured DSC data (DL-malic acid, stable form I). Water is predicted almost exactly; the bias comes from acetonitrile and DMF mixtures, i.e. from the model.
+* **Citric acid:** measured DSC data (59.2 kJ/mol). A second DSC value, 43.92 kJ/mol (onset 428.4 K, RSC J. Mater. Chem. A SI d2ta09456h), would flip the bias to about +0.36 instead of fixing it. The data sets disagree with each other by up to a factor of 4 in the same solvent (ethanol), and one (doi:10.1021/je400838e) is for citric acid monohydrate, a different solid.
+* **Betaine:** decomposes on melting, so no measured ΔH_fus exists; the group-contribution estimate is the one the DES literature uses (Abranches et al. 2020).
+* **Oxalic acid:** the alternative literature value, 58.158 kJ/mol at 465.26 K (Omar & Ulrich, Cryst. Growth Des. 2006, as tabulated by Schröder et al., Fluid Phase Equilib. 2010, 289, 140), appears to be derived from the aqueous solubility of the dihydrate rather than measured by DSC, and would move the bias to about −0.8. With the current data the ideal solution is close (+0.16), so the +1.18 bias is the model's, mainly in acetone and ethyl acetate.
+* Citric acid, oxalic acid and betaine form hydrates; the model always assumes the anhydrous solid. Hydrate solid phases would need their own data and are not modelled.
+
 ![Parity](figures/parity.png)
 
 ![Errors by type](figures/error_by_category.png)

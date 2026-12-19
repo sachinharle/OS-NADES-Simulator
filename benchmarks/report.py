@@ -242,6 +242,25 @@ def cmd_report():
           *[f"| {s} | {fus[s].dh_fus / 1000:.2f} | {fus[s].t_fus:.1f} | {by_sol.loc[s, 'bias']:+.2f} | "
             f"{(fus[s].fusion_source or 'library value').replace('|', '/')[:110]} |" for s in by_sol.index],
           "",
+          "#### Why the four most biased solutes keep their fusion data (checked December 2026)\n",
+          "Better measured values were searched for; none would be more defensible than the current ones, "
+          "and the remaining biases come from elsewhere:\n",
+          "* **Malic acid:** measured DSC data (DL-malic acid, stable form I). Water is predicted almost "
+          "exactly; the bias comes from acetonitrile and DMF mixtures, i.e. from the model.",
+          "* **Citric acid:** measured DSC data (59.2 kJ/mol). A second DSC value, 43.92 kJ/mol (onset 428.4 K, "
+          "RSC J. Mater. Chem. A SI d2ta09456h), would flip the bias to about +0.36 instead of fixing it. The "
+          "data sets disagree with each other by up to a factor of 4 in the same solvent (ethanol), and one "
+          "(doi:10.1021/je400838e) is for citric acid monohydrate, a different solid.",
+          "* **Betaine:** decomposes on melting, so no measured ΔH_fus exists; the group-contribution estimate "
+          "is the one the DES literature uses (Abranches et al. 2020).",
+          "* **Oxalic acid:** the alternative literature value, 58.158 kJ/mol at 465.26 K (Omar & Ulrich, Cryst. "
+          "Growth Des. 2006, as tabulated by Schröder et al., Fluid Phase Equilib. 2010, 289, 140), appears "
+          "to be derived from the aqueous solubility of the dihydrate rather than measured by DSC, and would "
+          "move the bias to about −0.8. With the current data the ideal solution is close (+0.16), so the "
+          "+1.18 bias is the model's, mainly in acetone and ethyl acetate.",
+          "* Citric acid, oxalic acid and betaine form hydrates; the model always assumes the anhydrous solid. "
+          "Hydrate solid phases would need their own data and are not modelled.",
+          "",
           "![Parity](figures/parity.png)\n", "![Errors by type](figures/error_by_category.png)\n",
           "![Bias per solute](figures/bias_by_solute.png)\n",
           "## Error per pure solvent (solute offsets removed)\n",
