@@ -246,6 +246,15 @@ phase diagram of library compounds in ThermoML (192 liquidus points and 12 eutec
 
 Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
 
+### Solubility-tuned parameters (optional)
+
+The sidebar's **Parameter set** (CLI: `--parameterization openCOSMORS24a_sol`) offers openCOSMO-RS 24a with
+its combinatorial area parameter refitted to the solubility benchmark (×0.745). It was checked on solutes left
+out of the fit: solubility error a factor of 2.3 instead of 2.5 (AAD 0.357, bias +0.19, 97% within a factor of
+10), eutectic liquidus 22 K instead of 27 K off, and aqueous eutectics most improved. Paracetamol gets worse
+(it becomes under-predicted, AAD 0.14 → 0.26). 24a stays the default. Refitting all five activity-coefficient
+parameters over-fitted and is not offered. Details: [benchmarks/REFIT.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/REFIT.md).
+
 ## Model notes and limits
 
 * Salts are split into their ions, as is usual in COSMO-RS (choline⁺ + Cl⁻). The mole fraction `x`
