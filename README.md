@@ -1,6 +1,6 @@
 # EutecticSolvent · OS-NADES Simulator
 
-[![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Open the online demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://os-nades.streamlit.app) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Computing the solubility and mole fractions of components in complex (deep eutectic) solvents.
 
@@ -25,6 +25,10 @@ Right: predicted against measured solubility for 2305 points from NIST ThermoML 
 see <a href="#accuracy">Accuracy</a>.</sub></p>
 
 ## Quick start
+
+**Try it online, no install:** [os-nades.streamlit.app](https://os-nades.streamlit.app) runs the app on the
+bundled library of precomputed molecules (solubility, temperature curves, phase diagrams and the NADES workflow).
+It is read-only: to add your own molecules, install it locally:
 
 ```bash
 uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python -e .

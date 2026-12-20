@@ -1,2 +1,4 @@
 # Dependencies of the online demo (Streamlit Community Cloud): installs this project and its requirements.
 .
+# limits numpy threads in the demo (streamlit_app.py)
+threadpoolctl
