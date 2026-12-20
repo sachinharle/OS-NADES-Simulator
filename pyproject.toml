@@ -16,7 +16,6 @@ classifiers = [
   "Intended Audience :: Science/Research",
   "Topic :: Scientific/Engineering :: Chemistry",
   "Topic :: Scientific/Engineering :: Physics",
-  "Framework :: Streamlit",
 ]
 dependencies = [
   "orca-pi>=2.0,<3",

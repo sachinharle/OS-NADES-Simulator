@@ -7,6 +7,8 @@ name: publish
 on:
   release:
     types: [published]
+  # run by hand to retry a release whose upload failed (builds the chosen branch)
+  workflow_dispatch:
 
 jobs:
   build:
@@ -17,6 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check that the release tag matches the package version
+        if: github.event_name == 'release'
         run: |
           version=$(python -c "import tomllib; print(tomllib.load(open('pyproject.toml', 'rb'))['project']['version'])")
           test "${GITHUB_REF_NAME#v}" = "$version" || { echo "tag $GITHUB_REF_NAME does not match version $version"; exit 1; }
