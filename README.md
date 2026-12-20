@@ -1,6 +1,6 @@
 # EutecticSolvent · OS-NADES Simulator
 
-[![Open the online demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://os-nades.streamlit.app) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Open the online demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://os-nades.streamlit.app) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE)
 
 Computing the solubility and mole fractions of components in complex (deep eutectic) solvents.
 
@@ -15,9 +15,9 @@ SMILES / XYZ ──RDKit 3D──► GFN2-xTB opt (ORCA) ──► ORCA !COSMORS
 ```
 
 <p align="center">
-  <img src="docs/figures/eutectic_thymol_menthol.png" width="49%"
+  <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/docs/figures/eutectic_thymol_menthol.png" width="49%"
        alt="Predicted solid–liquid phase diagram of thymol + menthol with its eutectic at x = 0.39 and −1 °C">
-  <img src="benchmarks/figures/parity.png" width="49%"
+  <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/benchmarks/figures/parity.png" width="49%"
        alt="Predicted against measured solubility for 2305 ThermoML points, openCOSMO-RS next to the ideal solution">
 </p>
 <p align="center"><sub>Left: predicted phase diagram of the hydrophobic eutectic solvent thymol + menthol.
@@ -28,13 +28,16 @@ see <a href="#accuracy">Accuracy</a>.</sub></p>
 
 **Try it online, no install:** [os-nades.streamlit.app](https://os-nades.streamlit.app) runs the app on the
 bundled library of precomputed molecules (solubility, temperature curves, phase diagrams and the NADES workflow).
-It is read-only: to add your own molecules, install it locally:
+It is read-only: to add your own molecules, install it locally (Python ≥ 3.11):
 
 ```bash
-uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python -e .
-.venv/bin/osnades app                                              # web app at http://localhost:8501
-.venv/bin/osnades solubility ibuprofen -s Water -s Ethanol -T 298.15   # or the command line
+pip install osnades
+osnades app                                              # web app at http://localhost:8501
+osnades solubility ibuprofen -s Water -s Ethanol -T 298.15   # or the command line
 ```
+
+A pip install keeps its library in `~/.osnades`; to work on the code instead, clone the repository and run
+`uv pip install -e ".[dev]"` (see [Install](#install)), which uses the library in `data/`.
 
 The library ships with ready-made σ-surfaces for the preset solvents and benchmark solutes, so screening
 works without ORCA. ORCA is only needed to add new molecules (see [Install](#install)). Typical accuracy:
@@ -182,7 +185,7 @@ osnades eutectic "choline chloride" urea --dh-b 14600 --tm-b 406
 osnades eutectic thymol menthol "decanoic acid" -T 298.15 --step 0.1 -o tmd   # ternary: eutectic, liquid share, CSV + PNG
 ```
 
-![Paracetamol solubility vs temperature](results/paracetamol_solubility_vs_T.png)
+![Paracetamol solubility vs temperature](https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/results/paracetamol_solubility_vs_T.png)
 
 ### Reproduce the tutorial
 
@@ -202,7 +205,7 @@ values come from `fsolve` applied to `|f(x)|`, so they are not converged roots.
 
 ## Accuracy
 
-[benchmarks/REPORT.md](benchmarks/REPORT.md) compares predictions with every matching experimental
+[benchmarks/REPORT.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/REPORT.md) compares predictions with every matching experimental
 solubility data set in the NIST/TRC ThermoML Archive (2305 points, 62 papers, 14 solutes including
 ibuprofen, naproxen, ketoprofen, aspirin, paracetamol, benzoic and salicylic acid; water, C1–C4 alcohols,
 acetone, acetonitrile, ethyl acetate, DMF, dioxane, n-hexane and their mixtures):
@@ -223,7 +226,7 @@ Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
 
 ### Eutectic phase diagrams
 
-[benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md) compares the eutectic solver with every measured binary
+[benchmarks/EUTECTICS.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/EUTECTICS.md) compares the eutectic solver with every measured binary
 phase diagram of library compounds in ThermoML (192 liquidus points and 12 eutectic temperatures, 16 papers,
 25 systems):
 
@@ -267,7 +270,7 @@ Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
   thymol:menthol:decanoic acid ≈ 1.6:2.1:1 at −13 °C, 12 K below the binary one.
   For choline chloride, openCOSMO-RS makes the chloride–HBD hydrogen bonds too strong, so the eutectic
   comes out far too deep (80–250 K below measured liquidus points, see
-  [benchmarks/EUTECTICS.md](benchmarks/EUTECTICS.md)) and often below the temperatures where the model
+  [benchmarks/EUTECTICS.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/EUTECTICS.md)) and often below the temperatures where the model
   converges, which is reported as a bound. Treating ChCl as one ion pair gives the same result, and the
   error is as large where the HBD crystallises, so neither the ion treatment nor ChCl's fitted fusion data
   is the cause.
@@ -324,5 +327,5 @@ button gives BibTeX and APA formats.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). ORCA, openCOSMO-RS and the other dependencies have their own licenses;
+MIT, see [LICENSE](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE). ORCA, openCOSMO-RS and the other dependencies have their own licenses;
 ORCA is free for academic use only and must be obtained separately from FACCTs.

@@ -1,6 +1,6 @@
 [project]
 name = "osnades"
-version = "0.1.2"
+version = "0.1.3"
 description = "OS-NADES Simulator: ORCA + openCOSMO-RS solubility and NADES solvent screening"
 requires-python = ">=3.11"
 readme = "README.md"
@@ -19,8 +19,8 @@ classifiers = [
   "Framework :: Streamlit",
 ]
 dependencies = [
-  "orca-pi>=2.0",
-  "opencosmorspy @ git+https://github.com/TUHH-TVT/openCOSMO-RS_py",
+  "orca-pi>=2.0,<3",
+  "opencosmorspy>=1.0",
   "numpy",
   "scipy",
   "pandas",
@@ -47,8 +47,14 @@ osnades = "osnades.cli:main"
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
-[tool.setuptools.packages.find]
-include = ["osnades*"]
+[tool.setuptools]
+# The wheel ships the precomputed library (data/library) as osnades/_library; an installed copy seeds
+# the user's library from it on first use (Library.__init__).
+packages = ["osnades", "osnades._library"]
+
+[tool.setuptools.package-dir]
+"osnades._library" = "data/library"
 
 [tool.setuptools.package-data]
 osnades = ["orca_shim/*", "data/*.json"]
+"osnades._library" = ["*.json", "*/*.orcacosmo"]

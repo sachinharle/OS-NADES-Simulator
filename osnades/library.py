@@ -72,6 +72,15 @@ class Library:
         self.dir = settings.library_dir
         self.dir.mkdir(parents=True, exist_ok=True)
         self.index_path = self.dir / "index.json"
+        if not self.index_path.exists():
+            self._seed()
+
+    def _seed(self) -> None:
+        """Start an empty library with the precomputed species shipped in the package (pip installs only;
+        a project checkout keeps its library in data/library)."""
+        seed = Path(__file__).resolve().parent / "_library"
+        if (seed / "index.json").is_file():
+            shutil.copytree(seed, self.dir, dirs_exist_ok=True, ignore=shutil.ignore_patterns("__pycache__"))
 
     # ------------------------------------------------------------------ storage
     def _load(self) -> dict[str, dict]:
