@@ -37,7 +37,7 @@ Repository = "https://github.com/sachinharle/OS-NADES-Simulator"
 Issues = "https://github.com/sachinharle/OS-NADES-Simulator/issues"
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest", "threadpoolctl"]  # threadpoolctl: the online demo's entry point, tested in tests/test_demo.py
 
 [project.scripts]
 osnades = "osnades.cli:main"

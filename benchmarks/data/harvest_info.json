@@ -1,30 +1,31 @@
 {
- "records": 728,
+ "records": 834,
  "search_failed": {},
  "skipped": {
-  "solvent component not in the library": 97,
-  "solute not in the library": 1167,
-  "several solid phases in the data set": 15
+  "solvent component not in the library": 197,
+  "solute not in the library": 1244,
+  "several solid phases in the data set": 27,
+  "solvent composition not fully specified": 3
  },
  "missing_components": {
-  "toluene": 15,
-  "acetic acid": 6,
-  "cyclohexane": 5,
-  "R-20": 3,
-  "1-pentanol": 3,
-  "isobutanol": 3,
+  "toluene": 16,
+  "acetic acid": 14,
+  "cyclohexane": 9,
+  "cyclohexanone": 7,
+  "isobutanol": 6,
+  "R-20": 5,
+  "1-pentanol": 4,
+  "cyclohexanol": 3,
+  "methyl acetate": 3,
+  "THF": 2,
+  "sodium chloride": 2,
+  "potassium chloride": 2,
   "potassium sulfate": 2,
-  "diethylene glycol": 2,
-  "asapic": 2,
-  "succinic acid": 2,
-  "amyl acetate": 2,
-  "sodium dihydrogen phosphate": 2,
-  "isobutyl acetate": 2,
-  "methyl acetate": 2,
-  "R-10": 2
+  "sodium sulfate": 2,
+  "diethylene glycol": 2
  },
  "quality_control": {
-  "duplicates_removed": 20,
+  "duplicates_removed": 23,
   "inconsistent_sets": [
    "10.1016/j.fluid.2014.06.017 set 3 (malic acid in water end point 0.568 vs pure-solvent 0.15 at 298.1 K)",
    "10.1021/je400838e set 5 (citric acid in 2-propanol end point 0.143 vs pure-solvent 0.0799 at 303.1 K)"

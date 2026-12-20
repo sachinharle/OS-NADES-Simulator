@@ -199,6 +199,26 @@
     "source": "orca",
     "t_fus": 229.3
   },
+  "adipic acid": {
+    "charge": 0,
+    "conformers": [
+      "adipic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:18",
+    "dcp_fus": null,
+    "dh_fus": 34850.0,
+    "formula": "C6H10O4",
+    "fusion_source": "NIST (Cingolani and Berchiesi, 1974) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 146.14200000000002,
+    "multiplicity": 1,
+    "name": "adipic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C(O)CCCCC(=O)O",
+    "source": "orca",
+    "t_fus": 425.5
+  },
   "aspirin": {
     "charge": 0,
     "conformers": [
@@ -218,6 +238,26 @@
     "smiles": "CC(=O)Oc1ccccc1C(=O)O",
     "source": "orca",
     "t_fus": 412.7
+  },
+  "benzocaine": {
+    "charge": 0,
+    "conformers": [
+      "benzocaine/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:42",
+    "dcp_fus": null,
+    "dh_fus": 23560.0,
+    "formula": "C9H11NO2",
+    "fusion_source": "NIST (Acree, 1991) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 165.19199999999998,
+    "multiplicity": 1,
+    "name": "benzocaine",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCOC(=O)c1ccc(N)cc1",
+    "source": "orca",
+    "t_fus": 362.8
   },
   "benzoic acid": {
     "charge": 0,
@@ -259,6 +299,26 @@
     "source": "orca",
     "t_fus": 566.2
   },
+  "caffeine": {
+    "charge": 0,
+    "conformers": [
+      "caffeine/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:38",
+    "dcp_fus": null,
+    "dh_fus": 19440.0,
+    "formula": "C8H10N4O2",
+    "fusion_source": "doi:10.1021/acs.jced.7b00065 \u2013 Measurement and Correlation of Solubility of Theobromine, Theophylline, and Caffeine in Water and Organic Solvents at Various Temperatures (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 194.194,
+    "multiplicity": 1,
+    "name": "caffeine",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "source": "orca",
+    "t_fus": 509.07
+  },
   "chloride": {
     "charge": -1,
     "conformers": [
@@ -296,6 +356,26 @@
     "smiles": "C[N+](C)(C)CCO",
     "source": "orca",
     "t_fus": null
+  },
+  "cinnamic acid": {
+    "charge": 0,
+    "conformers": [
+      "cinnamic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:26",
+    "dcp_fus": null,
+    "dh_fus": 22600.0,
+    "formula": "C9H8O2",
+    "fusion_source": "NIST (Sharma, Jamwal, et al., 2004) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 148.161,
+    "multiplicity": 1,
+    "name": "cinnamic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C(O)/C=C/c1ccccc1",
+    "source": "orca",
+    "t_fus": 404.8
   },
   "citric acid": {
     "charge": 0,
@@ -419,6 +499,26 @@
     "source": "orca",
     "t_fus": 260.6
   },
+  "gallic acid": {
+    "charge": 0,
+    "conformers": [
+      "gallic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:21",
+    "dcp_fus": null,
+    "dh_fus": 65500.0,
+    "formula": "C7H6O5",
+    "fusion_source": "doi:10.1016/j.fluid.2017.09.021 \u2013 Thermodynamic modeling studies of aqueous solubility of caffeine, gallic acid and their cocrystal in the temperature range of 303 K-363 K (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 170.11999999999998,
+    "multiplicity": 1,
+    "name": "gallic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C(O)c1cc(O)c(O)c(O)c1",
+    "source": "orca",
+    "t_fus": 533.15
+  },
   "glucose": {
     "charge": 0,
     "conformers": [
@@ -438,6 +538,26 @@
     "smiles": "OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
     "source": "orca",
     "t_fus": 414.0
+  },
+  "glutaric acid": {
+    "charge": 0,
+    "conformers": [
+      "glutaric_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:20",
+    "dcp_fus": null,
+    "dh_fus": 20900.0,
+    "formula": "C5H8O4",
+    "fusion_source": "NIST (Acree, 1991) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 132.115,
+    "multiplicity": 1,
+    "name": "glutaric acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C(O)CCCC(=O)O",
+    "source": "orca",
+    "t_fus": 371.0
   },
   "glycerol": {
     "charge": 0,
@@ -478,6 +598,26 @@
     "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
     "source": "orca",
     "t_fus": 348.0
+  },
+  "indomethacin": {
+    "charge": 0,
+    "conformers": [
+      "indomethacin/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:32",
+    "dcp_fus": null,
+    "dh_fus": 37930.0,
+    "formula": "C19H16ClNO4",
+    "fusion_source": "doi:10.1016/j.jct.2015.01.015 \u2013 (Solid + liquid) phase diagram for (indomethacin + nicotinamide)- methanol or methanol/ethyl acetate mixture and solubility behavior of 1:1 (indomethacin + nicotinamide) co-crystal at T = (298.15 and 313.15) K (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 357.793,
+    "multiplicity": 1,
+    "name": "indomethacin",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1",
+    "source": "orca",
+    "t_fus": 433.1
   },
   "ketoprofen": {
     "charge": 0,
@@ -558,6 +698,26 @@
     "smiles": "O=C(O)CC(O)C(=O)O",
     "source": "orca",
     "t_fus": 402.0
+  },
+  "mefenamic acid": {
+    "charge": 0,
+    "conformers": [
+      "mefenamic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:45",
+    "dcp_fus": null,
+    "dh_fus": 38250.0,
+    "formula": "C15H15NO2",
+    "fusion_source": "NIST (Romero, Bustamante, et al., 2004) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 241.29,
+    "multiplicity": 1,
+    "name": "mefenamic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "Cc1cccc(Nc2ccccc2C(=O)O)c1C",
+    "source": "orca",
+    "t_fus": 503.6
   },
   "menthol": {
     "charge": 0,
@@ -698,6 +858,46 @@
     "source": "orca",
     "t_fus": 443.6
   },
+  "phenacetin": {
+    "charge": 0,
+    "conformers": [
+      "phenacetin/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:40",
+    "dcp_fus": null,
+    "dh_fus": 30000.0,
+    "formula": "C10H13NO2",
+    "fusion_source": "NIST (Vecchio and Tomassetti, 2009) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 179.219,
+    "multiplicity": 1,
+    "name": "phenacetin",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCOc1ccc(NC(C)=O)cc1",
+    "source": "orca",
+    "t_fus": 409.6
+  },
+  "salicylamide": {
+    "charge": 0,
+    "conformers": [
+      "salicylamide/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:47",
+    "dcp_fus": null,
+    "dh_fus": 29000.0,
+    "formula": "C7H7NO2",
+    "fusion_source": "doi:10.1021/je060178m \u2013 Solubility and Melting Properties of Salicylamide (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 137.13799999999998,
+    "multiplicity": 1,
+    "name": "salicylamide",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "NC(=O)c1ccccc1O",
+    "source": "orca",
+    "t_fus": 411.85
+  },
   "salicylic acid": {
     "charge": 0,
     "conformers": [
@@ -717,6 +917,86 @@
     "smiles": "O=C(O)c1ccccc1O",
     "source": "orca",
     "t_fus": 431.8
+  },
+  "succinic acid": {
+    "charge": 0,
+    "conformers": [
+      "succinic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:17",
+    "dcp_fus": null,
+    "dh_fus": 32950.0,
+    "formula": "C4H6O4",
+    "fusion_source": "NIST (Cingolani and Berchiesi, 1974) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 118.088,
+    "multiplicity": 1,
+    "name": "succinic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C(O)CCC(=O)O",
+    "source": "orca",
+    "t_fus": 457.0
+  },
+  "sulfadiazine": {
+    "charge": 0,
+    "conformers": [
+      "sulfadiazine/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:35",
+    "dcp_fus": null,
+    "dh_fus": 44300.0,
+    "formula": "C10H10N4O2S",
+    "fusion_source": "NIST (Mart\u00ednez, \u00c1vila, et al., 2003) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 250.28300000000004,
+    "multiplicity": 1,
+    "name": "sulfadiazine",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "Nc1ccc(S(=O)(=O)Nc2ncccn2)cc1",
+    "source": "orca",
+    "t_fus": 532.7
+  },
+  "syringic acid": {
+    "charge": 0,
+    "conformers": [
+      "syringic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:23",
+    "dcp_fus": null,
+    "dh_fus": 33700.0,
+    "formula": "C9H10O5",
+    "fusion_source": "NIST (Queimada, Mota, et al., 2009) (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 198.17399999999998,
+    "multiplicity": 1,
+    "name": "syringic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "COc1cc(C(=O)O)cc(OC)c1O",
+    "source": "orca",
+    "t_fus": 480.3
+  },
+  "theophylline": {
+    "charge": 0,
+    "conformers": [
+      "theophylline/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:36",
+    "dcp_fus": null,
+    "dh_fus": 28920.0,
+    "formula": "C7H8N4O2",
+    "fusion_source": "doi:10.1021/acs.jced.7b00065 \u2013 Measurement and Correlation of Solubility of Theobromine, Theophylline, and Caffeine in Water and Organic Solvents at Various Temperatures (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 180.16699999999997,
+    "multiplicity": 1,
+    "name": "theophylline",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "Cn1c(=O)c2nc[nH]c2n(C)c1=O",
+    "source": "orca",
+    "t_fus": 545.18
   },
   "thymol": {
     "charge": 0,
@@ -757,6 +1037,26 @@
     "smiles": "NC(N)=O",
     "source": "orca",
     "t_fus": 405.8
+  },
+  "vanillic acid": {
+    "charge": 0,
+    "conformers": [
+      "vanillic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-20 21:25",
+    "dcp_fus": null,
+    "dh_fus": 32800.0,
+    "formula": "C8H8O4",
+    "fusion_source": "doi:10.1021/acs.jced.5b00619 \u2013 Measurement and Correlation of the Solubility of Vanillic Acid in Eight Pure and Water + Ethanol Mixed Solvents at Temperatures from (293.15 to 323.15) K (via Chem\u00e9o)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 168.148,
+    "multiplicity": 1,
+    "name": "vanillic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "COc1cc(C(=O)O)ccc1O",
+    "source": "orca",
+    "t_fus": 484.9
   },
   "water": {
     "charge": 0,

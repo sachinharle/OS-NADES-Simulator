@@ -1,21 +1,21 @@
 {
- "records": 746,
+ "records": 864,
  "skipped": {
-  "component not in the library": 236,
-  "crystal phase is not one pure component": 7,
+  "component not in the library": 301,
+  "crystal phase is not one pure component": 8,
   "unsupported composition": 2
  },
  "missing_components": {
+  "stearic acid": 4,
+  "myristic acid": 4,
   "p-toluic acid": 3,
   "N,N-diethylethanolammonium chloride": 3,
   "methyltriphenylphosphonium bromide": 3,
-  "stearic acid": 3,
+  "dynasan 116": 3,
   "palmitic acid": 3,
-  "myristic acid": 3,
   "2-nitrobenzoic acid": 2,
   "4-carboxyphenol": 2,
   "m-toluic acid": 2,
-  "asapic": 2,
   "1-decanol": 2,
   "benzyl alcohol": 2,
   "phenol": 2,

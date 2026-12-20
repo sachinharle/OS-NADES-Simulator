@@ -134,9 +134,10 @@ if DEMO:
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "
-         "area parameter refitted to 2305 measured solubilities: solubility is less over-predicted (typical "
-         "error a factor of 2.3 instead of 2.5) and eutectics of aqueous mixtures come out closer, but "
-         "paracetamol becomes under-predicted. Results already shown are not recomputed when you switch.")
+         "area parameter refitted to 4574 measured solubilities of 29 solutes (×0.893): solubility is a little "
+         "less over-predicted (typical error a factor of 2.5 instead of 2.6) and eutectics of aqueous mixtures "
+         "come out closer, but gallic and vanillic acid, caffeine and paracetamol get somewhat worse. "
+         "Results already shown are not recomputed when you switch.")
 active = job_manager().active()
 if active:
     st.sidebar.info(f"⏳ {len(active)} ORCA job(s) running/queued")
@@ -160,14 +161,14 @@ def _has_ions(species, lib: Library) -> bool:
 def solubility_accuracy(species, lib: Library) -> None:
     """Expected error of solubility results; ``species`` are the solvent species shown."""
     if parameter_set() == "openCOSMORS24a_sol":
-        typical = ("factor of 2.3 (97% within a factor of 10) with the solubility-tuned parameters, and solubility "
-                   "is still somewhat over-predicted, except for paracetamol, which is now under-predicted by "
-                   f"a factor of ~1.8 ([refit]({REPO}/REFIT.md)). Ranking solvents ")
+        typical = ("factor of 2.5 (95% within a factor of 10) with the solubility-tuned parameters, and solubility "
+                   "is still somewhat over-predicted; gallic and vanillic acid, caffeine and paracetamol come out "
+                   f"somewhat worse than with 24a ([refit]({REPO}/REFIT.md)). Ranking solvents ")
     else:
-        typical = ("factor of 2.5 (95% within a factor of 10), and solubility tends to be over-predicted. "
+        typical = ("factor of 2.6 (94% within a factor of 10), and solubility tends to be over-predicted. "
                    "Ranking solvents ")
     st.caption(
-        ":material/fact_check: **Expected accuracy:** against 2305 measured solubilities the typical error is a "
+        ":material/fact_check: **Expected accuracy:** against 4574 measured solubilities of 29 solutes the typical error is a "
         + typical +
         "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
         f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")
@@ -190,13 +191,13 @@ def eutectic_accuracy(species, lib: Library) -> None:
             title="Freezing temperatures of salt mixtures are not reliable", icon=":material/warning:")
     else:
         if parameter_set() == "openCOSMORS24a_sol":
-            alcohol = ("8–37 K too low where a drug or acid crystallises from an alcohol, and paracetamol from "
-                       f"water 26 K too high with the solubility-tuned parameters ([refit]({REPO}/REFIT.md)). ")
+            alcohol = ("10–37 K too low where a drug or acid crystallises from an alcohol, and paracetamol from "
+                       f"water 10 K too high with the solubility-tuned parameters ([refit]({REPO}/REFIT.md)). ")
         else:
-            alcohol = "13–37 K too low where a drug or acid crystallises from an alcohol. "
+            alcohol = "10–40 K too low where a drug or acid crystallises from an alcohol. "
         st.caption(
-            ":material/fact_check: **Expected accuracy:** within 1–2 K where both components crystallise "
-            "(e.g. 1-octanol + decanoic acid); " + alcohol + f"[Benchmark]({REPO}/EUTECTICS.md)")
+            ":material/fact_check: **Expected accuracy:** within 1–4 K for most mixtures of two solid-formers "
+            "(e.g. 1-octanol + decanoic acid, aspirin + caffeine); " + alcohol + f"[Benchmark]({REPO}/EUTECTICS.md)")
 
 
 # =========================================================================== pages

@@ -12,6 +12,40 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008285,313.16,0.5,liquidus,benzoic acid,5
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008354,313.18,0.5,liquidus,benzoic acid,5
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008752,314.65,0.5,liquidus,benzoic acid,5
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.7856,416.3,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.5542,404.7,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.4588,398.4,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.37770000000000004,392.1,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.22199999999999998,376.7,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.10150000000000003,362.9,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.030299999999999994,341.0,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.017199999999999993,331.7,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.00880000000000003,323.3,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.00539999999999996,313.9,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.0042999999999999705,307.6,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.0024999999999999467,297.0,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,adipic acid,water,0.0017000000000000348,289.0,0.7,liquidus,adipic acid,4
+10.1016/j.fluid.2007.02.011,glutaric acid,water,,271.8,1.0,eutectic,,6
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.021299999999999986,272.0,0.7,liquidus,water,8
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.013399999999999967,272.7,0.7,liquidus,water,8
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.008000000000000007,272.8,0.7,liquidus,water,8
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.7991,362.3,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.5964,350.9,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.4991,345.0,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.40969999999999995,335.4,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.23150000000000004,317.7,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.11929999999999996,300.6,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.062000000000000055,282.4,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,glutaric acid,water,0.0474,278.1,,liquidus,glutaric acid,9
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.7371,447.4,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.5881000000000001,436.2,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.4101,418.2,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.23719999999999997,392.8,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.12539999999999996,366.0,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.08750000000000002,352.6,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.06630000000000003,343.6,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.03269999999999995,324.1,0.7,liquidus,succinic acid,11
+10.1016/j.fluid.2007.02.011,succinic acid,water,0.008900000000000019,296.3,0.7,liquidus,succinic acid,11
 10.1016/j.fluid.2013.06.050,choline chloride,glycerol,0.5,281.18,2.03,liquidus,choline chloride,1
 10.1016/j.fluid.2013.06.050,choline chloride,glycerol,0.34,237.0,2.03,liquidus,choline chloride,1
 10.1016/j.fluid.2013.06.050,choline chloride,glycerol,0.25,240.5,2.03,liquidus,choline chloride,1
@@ -19,6 +53,27 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.fluid.2013.06.050,choline chloride,ethylene glycol,0.34,207.14,2.03,liquidus,choline chloride,4
 10.1016/j.fluid.2013.06.050,choline chloride,ethylene glycol,0.28,277.3,2.03,liquidus,choline chloride,4
 10.1016/j.fluid.2014.08.017,choline chloride,ethylene glycol,0.333,206.3,0.4,liquidus,choline chloride,10
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9956,309.43,2.9,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9929,317.23,1.98,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9919,319.73,2.03,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9882,324.36,1.2,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9866,325.87,1.14,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9845,328.47,1.04,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.981,331.58,0.83,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.98,332.83,0.83,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9745,336.44,0.68,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,ethanol,indomethacin,0.9716,338.1,0.62,liquidus,indomethacin,20
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9965,315.51,0.98,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9949,317.02,0.71,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9919,318.67,0.76,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9879,322.01,0.95,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.986,324.15,0.73,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9794,328.1,0.63,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9773,329.1,0.59,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9725,331.77,0.55,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9679,333.73,0.52,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9645,335.5,0.56,liquidus,indomethacin,21
+10.1016/j.fluid.2015.02.018,1-octanol,indomethacin,0.9567,339.42,0.56,liquidus,indomethacin,21
 10.1016/j.fluid.2015.07.032,aspirin,ethanol,0.0246,274.95,0.23,liquidus,aspirin,15
 10.1016/j.fluid.2015.07.032,aspirin,ethanol,0.0487,292.45,0.2,liquidus,aspirin,15
 10.1016/j.fluid.2015.07.032,aspirin,ethanol,0.0914,310.39,0.19,liquidus,aspirin,15
@@ -74,10 +129,25 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9534,348.21,0.27,liquidus,paracetamol,20
 10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9455,354.88,0.23,liquidus,paracetamol,20
 10.1016/j.fluid.2015.07.032,1-octanol,paracetamol,0.9388,359.72,0.23,liquidus,paracetamol,20
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,,376.5,0.69,eutectic,,14
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.25,378.08,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.3,381.62,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.4,392.95,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.5,399.98,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.6,406.05,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.7,410.82,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.8,415.68,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.9,420.75,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,1.0,425.58,0.5,liquidus,adipic acid,15
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.0,396.28,0.5,liquidus,benzoic acid,16
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.05,387.88,0.5,liquidus,benzoic acid,16
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.1,384.12,0.5,liquidus,benzoic acid,16
+10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.15,377.98,0.5,liquidus,benzoic acid,16
 10.1016/j.fluid.2019.06.0055,choline chloride,urea,,289.15,6.0,eutectic,,2
 10.1016/j.fluid.2019.06.0055,benzoic acid,choline chloride,,351.15,4.0,eutectic,,12
 10.1016/j.fluid.2019.06.0055,choline chloride,salicylic acid,,334.15,12.0,eutectic,,14
 10.1016/j.fluid.2019.06.0055,choline chloride,citric acid,,352.15,12.0,eutectic,,24
+10.1016/j.fluid.2019.06.0055,choline chloride,succinic acid,,339.15,8.0,eutectic,,26
 10.1016/j.fluid.2019.06.0055,aspirin,choline chloride,,336.15,4.0,eutectic,,31
 10.1016/j.fluid.2019.06.0055,choline chloride,ibuprofen,,324.15,6.0,eutectic,,34
 10.1016/j.fluid.2019.06.0055,choline chloride,ketoprofen,,348.15,4.0,eutectic,,37
@@ -99,6 +169,57 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.jct.2004.12.006,benzoic acid,water,0.00701,364.25,0.16,liquidus,benzoic acid,3
 10.1016/j.jct.2004.12.006,benzoic acid,water,0.00875,366.75,0.16,liquidus,benzoic acid,3
 10.1016/j.jct.2004.12.006,benzoic acid,water,0.00955,368.15,0.16,liquidus,benzoic acid,3
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9982,300.3,8.5,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9981,302.4,8.0,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9979,306.0,7.3,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9977,308.2,6.1,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9976,310.0,5.8,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9974,311.5,5.7,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9973,313.0,5.4,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9968,316.1,6.7,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9964,318.7,6.8,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.996,320.9,7.0,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9958,322.2,7.1,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9951,326.5,7.2,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.994,330.9,5.4,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.9937,331.8,5.1,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,ethanol,mefenamic acid,0.0,503.1,0.3,liquidus,mefenamic acid,28
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9934,306.3,3.2,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9914,313.1,3.7,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9901,316.9,4.3,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9896,320.0,4.2,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9883,325.1,4.5,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9876,329.8,4.4,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.9866,335.1,5.0,liquidus,mefenamic acid,29
+10.1016/j.jct.2010.07.001,1-octanol,mefenamic acid,0.0,503.1,0.3,liquidus,mefenamic acid,29
+10.1016/j.jct.2014.05.005,theophylline,water,0.0004,308.5,5.1,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0005,310.6,6.0,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0007,314.5,7.4,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0009,316.7,8.8,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.001,319.3,8.8,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0012,323.4,7.1,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0018,326.2,7.0,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0026,333.3,5.3,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0039,337.6,2.4,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.0064,342.6,2.0,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,theophylline,water,0.007,343.1,1.8,liquidus,theophylline,8
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.9992,309.4,6.1,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.9987,313.0,5.9,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.998,318.6,5.6,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.9973,321.3,5.3,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.9964,325.2,4.7,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.995,332.8,3.0,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.9917,340.1,1.7,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,ethanol,theophylline,0.9877,345.3,1.3,liquidus,theophylline,9
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.999,322.3,9.6,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9987,327.2,7.9,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9983,330.2,4.9,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9975,336.7,5.0,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9973,337.5,5.1,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9955,343.8,4.1,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9937,352.1,5.9,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9931,355.3,5.7,liquidus,theophylline,10
+10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.992,364.5,8.4,liquidus,theophylline,10
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,,256.3,1.1,eutectic,,20
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,1.0,258.7,0.7,liquidus,1-octanol,21
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.9639,256.7,0.7,liquidus,1-octanol,21
@@ -112,8 +233,51 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0491,303.3,0.7,liquidus,decanoic acid,23
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0,305.3,0.7,liquidus,decanoic acid,23
 10.1016/j.jct.2015.04.021,choline chloride,levulinic acid,,262.7,1.3,eutectic,,1
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0091,295.95,4.74,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0106,299.85,5.3,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0129,305.45,5.36,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0155,310.05,5.49,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0185,315.35,5.51,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0218,319.45,5.41,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.026,324.65,5.91,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.03,328.75,5.78,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0336,331.95,5.92,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,succinic acid,water,0.0392,336.85,6.87,liquidus,succinic acid,5
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.1247,288.05,4.69,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.1508,292.95,5.76,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.1761,297.85,6.79,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.2043,303.25,7.42,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.2323,308.05,8.07,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.2602,312.95,8.01,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.297,318.05,8.16,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.328,322.25,8.94,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.3609,326.75,8.66,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,glutaric acid,water,0.3995,330.85,8.49,liquidus,glutaric acid,7
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0034,293.15,2.96,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0046,298.35,3.79,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.006,303.85,4.13,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0072,307.25,4.2,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0083,310.55,3.42,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0114,316.15,4.08,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0139,320.55,4.24,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0176,325.65,4.15,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.023,331.35,4.44,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,adipic acid,water,0.0291,336.75,5.16,liquidus,adipic acid,9
 10.1016/j.tca.2011.10.010,choline chloride,glycerol,0.33,237.0,2.03,liquidus,choline chloride,2
 10.1016/j.tca.2011.10.010,choline chloride,ethylene glycol,0.33,207.14,2.03,liquidus,choline chloride,5
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,,411.61,0.01,eutectic,,9
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.8,487.05,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.8,486.15,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.7,464.85,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.7,466.75,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.6,451.35,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.6,453.85,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.55,440.05,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.55,442.35,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.55,446.45,0.5,liquidus,caffeine,10
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.30000000000000004,422.25,0.5,liquidus,paracetamol,11
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.21999999999999997,427.15,0.5,liquidus,paracetamol,11
+10.1016/j.tca.2012.09.024,caffeine,paracetamol,0.09999999999999998,434.25,0.5,liquidus,paracetamol,11
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,,396.28,0.01,eutectic,,15
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.9,424.15,0.5,liquidus,citric acid,16
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.8,420.45,0.5,liquidus,citric acid,16
@@ -122,6 +286,24 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.6,410.55,0.5,liquidus,citric acid,16
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.19999999999999996,431.85,0.5,liquidus,paracetamol,17
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.09999999999999998,436.75,0.5,liquidus,paracetamol,17
+10.1016/j.tca.2019.02.007,aspirin,caffeine,,379.9,1.1,eutectic,,9
+10.1016/j.tca.2019.02.007,aspirin,caffeine,1.0,412.4,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.954,411.5,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.954,412.4,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.905,407.2,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.905,407.8,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.812,399.4,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.812,399.9,2.0,liquidus,aspirin,10
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.519,433.7,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.41900000000000004,453.8,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.31599999999999995,470.7,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.31599999999999995,465.6,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.21299999999999997,488.2,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.21299999999999997,487.7,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.11099999999999999,496.4,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.11099999999999999,496.2,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.05400000000000005,504.5,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.02.007,aspirin,caffeine,0.0,508.4,4.0,liquidus,caffeine,11
 10.1021/acs.jced.7b00288,paracetamol,water,0.00132,288.24,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00153,293.62,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00181,298.66,4.0,liquidus,paracetamol,3
@@ -135,12 +317,82 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.33299999999999996,207.45,0.5,liquidus,choline chloride,3
 10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.31999999999999995,231.83,0.5,liquidus,ethylene glycol,4
 10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.30700000000000005,240.81,0.5,liquidus,ethylene glycol,4
+10.1021/acs.jced.8b00496,glutaric acid,water,0.1081,287.94,7.18,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.1282,291.45,9.06,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.1396,293.84,11.55,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.1613,298.64,10.6,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.2083,305.95,8.54,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.2185,307.05,12.4,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.2397,310.55,13.44,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.2612,313.35,12.74,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.281,315.85,14.82,liquidus,glutaric acid,3
+10.1021/acs.jced.8b00496,glutaric acid,water,0.2918,317.65,18.48,liquidus,glutaric acid,3
 10.1021/acs.jced.9b00474,choline chloride,urea,,305.3,3.0,eutectic,,3
 10.1021/acs.jced.9b00474,choline chloride,urea,0.101,398.25,3.01,liquidus,urea,4
 10.1021/acs.jced.9b00474,choline chloride,urea,0.203,376.95,3.01,liquidus,urea,4
 10.1021/acs.jced.9b00474,choline chloride,urea,0.301,350.75,3.02,liquidus,urea,4
 10.1021/acs.jced.9b00474,choline chloride,urea,0.352,314.55,3.05,liquidus,choline chloride,5
 10.1021/acs.jced.9b00474,choline chloride,urea,0.403,341.75,3.05,liquidus,choline chloride,5
+10.1021/je100749m,adipic acid,benzoic acid,,378.0,0.4,eutectic,,7
+10.1021/je100749m,adipic acid,benzoic acid,0.0,396.08,0.81,liquidus,benzoic acid,9
+10.1021/je100749m,adipic acid,benzoic acid,0.0493,391.84,0.88,liquidus,benzoic acid,9
+10.1021/je100749m,adipic acid,benzoic acid,0.103,387.53,0.87,liquidus,benzoic acid,9
+10.1021/je100749m,adipic acid,benzoic acid,0.1529,384.07,0.86,liquidus,benzoic acid,9
+10.1021/je100749m,adipic acid,benzoic acid,0.2978,382.85,0.92,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.354,389.04,0.93,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.3901,393.17,0.88,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.4492,397.05,0.85,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.5003,400.12,0.84,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.5562,402.99,0.85,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.5996,406.55,0.84,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.6495,408.33,0.84,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.6979,411.77,0.85,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.7514,414.34,0.83,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.8017,416.55,0.84,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.8529,419.34,0.83,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.8986,420.97,0.83,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,0.9504,423.94,0.84,liquidus,adipic acid,10
+10.1021/je100749m,adipic acid,benzoic acid,1.0,426.31,0.81,liquidus,adipic acid,10
+10.1021/je100749m,benzoic acid,glutaric acid,,344.69,0.4,eutectic,,11
+10.1021/je100749m,benzoic acid,glutaric acid,0.0,369.13,0.81,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.0495,365.56,0.85,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.1011,362.89,0.83,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.1519,360.64,0.85,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.2055,356.64,0.86,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.2511,353.75,0.85,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.2997,350.94,0.85,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.3497,347.47,0.86,liquidus,glutaric acid,13
+10.1021/je100749m,benzoic acid,glutaric acid,0.5009,353.98,0.88,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.5524,358.31,0.9,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.6058,363.85,0.9,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.6466,367.39,0.89,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.6975,371.93,0.88,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.7487,375.71,0.87,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.801,380.07,0.88,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.8512,384.15,0.87,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.8983,387.46,0.87,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,0.9483,391.63,0.88,liquidus,benzoic acid,14
+10.1021/je100749m,benzoic acid,glutaric acid,1.0,396.08,0.81,liquidus,benzoic acid,14
+10.1021/je100749m,adipic acid,glutaric acid,,356.97,0.4,eutectic,,15
+10.1021/je100749m,adipic acid,glutaric acid,0.0,369.13,0.81,liquidus,glutaric acid,17
+10.1021/je100749m,adipic acid,glutaric acid,0.0517,366.44,0.85,liquidus,glutaric acid,17
+10.1021/je100749m,adipic acid,glutaric acid,0.1015,363.18,0.85,liquidus,glutaric acid,17
+10.1021/je100749m,adipic acid,glutaric acid,0.2523,365.31,1.0,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.3,372.34,1.02,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.348,380.14,1.01,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.3985,387.14,0.91,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.4532,391.2,0.88,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.4915,395.08,0.87,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.5411,398.18,0.87,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.5972,403.23,0.87,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.6541,406.62,0.85,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.6998,409.6,0.85,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.749,412.3,0.83,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.8015,414.51,0.85,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.8497,418.23,0.85,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.8975,420.45,0.84,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,0.9497,423.55,0.84,liquidus,adipic acid,18
+10.1021/je100749m,adipic acid,glutaric acid,1.0,426.31,0.81,liquidus,adipic acid,18
 10.1021/je400149j,DMSO,water,0.5991,259.2,1.0,liquidus,DMSO,6
 10.1021/je400149j,DMSO,water,0.7039,271.2,1.0,liquidus,DMSO,6
 10.1021/je400149j,DMSO,water,0.7882,278.2,1.0,liquidus,DMSO,6

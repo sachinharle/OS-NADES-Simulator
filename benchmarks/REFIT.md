@@ -1,13 +1,50 @@
 # Re-fitting openCOSMO-RS 24a to the solubility benchmark
 
-Exploratory refit of the openCOSMO-RS 24a activity-coefficient parameters against the 2305 ThermoML solubilities
+Exploratory refit of the openCOSMO-RS 24a activity-coefficient parameters against the ThermoML solubilities
 of [REPORT.md](REPORT.md) (December 2026). Script: [refit.py](refit.py). The result is offered in the app and
 CLI as the optional parameter set **"24a, solubility-tuned (experimental)"** (`openCOSMORS24a_sol`); 24a stays
 the default.
 
 **Result: only the combinatorial area parameter `comb_sg_a_std` carries a correction that holds on unseen
-solutes.** Scaling it by ×0.745 (41.62 → 31.00) lowers 24a's over-prediction of solubility and brings eutectics
-of aqueous mixtures closer, but makes paracetamol under-predicted.
+solutes, and it is small.** The shipped value, ×0.893 (41.62 → 37.18), was fitted on all 29 solutes (4574
+points) and checked on held-out solutes: it lowers 24a's over-prediction of solubility a little and brings
+eutectics of aqueous mixtures closer, but makes gallic and vanillic acid, caffeine and paracetamol somewhat worse.
+
+The work went in two stages. The sections after this one describe the first stage, on the 14 solutes (2305
+points) the benchmark had then; its result, ×0.745, did not hold up when 15 more solutes were added (next section).
+
+## 29 solutes: the shipped value
+
+15 solutes were added to the library and the benchmark (succinic, adipic, glutaric, gallic, syringic, vanillic
+and cinnamic acid, indomethacin, sulfadiazine, theophylline, caffeine, phenacetin, benzocaine, mefenamic acid,
+salicylamide), with published fusion data. None of them was used in the first-stage fit, so they test it:
+
+| 15 new solutes, full solve | 24a | first-stage ×0.745 |
+|---|---|---|
+| AAD (log10) | 0.431 | 0.452 |
+| solute-mean AAD | 0.453 | 0.474 |
+| bias | +0.265 | +0.137 |
+
+×0.745 halves the bias on the new solutes but scatters them more: 7 improve, 5 get worse (gallic, vanillic and
+syringic acid, sulfadiazine, caffeine). Refitted on all 29 solutes the factor is **×0.893**, and ×0.88–0.92 in each
+of the four held-out folds (now 7–8 solutes each):
+
+| | 24a | ×0.893 |
+|---|---|---|
+| held-out AAD (shortcut), points / solutes weighted | 0.389 / 0.388 | **0.379 / 0.381** |
+| AAD, all 4574 points (full solve) | 0.416 | **0.404** |
+| bias | +0.281 | **+0.240** |
+| within a factor of 10 | 93.8 % | **94.8 %** |
+| solute-mean AAD | 0.422 | **0.415** |
+| eutectic liquidus AAD, 400 points (K) | 18.5 | **16.9** |
+| — aqueous (132) | 26.0 | **22.7** |
+| — non-ionic (267) | 14.7 | **14.0** |
+
+Held out, 22 of 29 solutes improve or stay the same; ketoprofen gains most (0.725 → 0.558). Worse: gallic acid
+0.602 → 0.668, vanillic acid 0.240 → 0.296, paracetamol 0.131 → 0.177, syringic acid, sulfadiazine, citric acid,
+caffeine. Eutectics: paracetamol + water goes from 2 K to 10 K too high; drugs and acids from alcohols stay 10–37 K
+too low. The first-stage result files are in the repository history (commit 7bd8b74); the files in
+`benchmarks/data/` are now those of the 29-solute fit.
 
 ## Method
 
@@ -16,12 +53,12 @@ of aqueous mixtures closer, but makes paracetamol under-predicted.
 * Objective: log10 solubility error, each solute weighted equally. To make a fit affordable it uses the
   experimental activity coefficient ln γ_exp = ln x_ideal − ln x_exp and two Newton steps of the SLE condition
   started at the measured composition; this reproduces the full iterative errors with correlation 0.96.
-* Held-out check: the 14 solutes in 4 groups; fit on 3 groups, score the 4th, so every solute is scored once by
+* Held-out check: the solutes in 4 groups; fit on 3 groups, score the 4th, so every solute is scored once by
   parameters that never saw it.
 * Final numbers below come from `Engine.solubility` (full iterative solve) and the eutectic benchmark of
   [EUTECTICS.md](EUTECTICS.md), which the fit did not use.
 
-## Five parameters: over-fitted
+## First stage (14 solutes): five parameters over-fitted
 
 | | 24a | five-parameter refit |
 |---|---|---|
@@ -35,7 +72,7 @@ worse, and 11 aspirin / benzoic acid liquidus points from 2-propanol and 1-octan
 (4 others came into range).
 Only `comb_sg_a_std` came out similar in every group (×0.67–0.82).
 
-## `comb_sg_a_std` alone: the tuned set
+## First stage: `comb_sg_a_std` alone
 
 Fitted on all solutes: ×0.745. Per group: ×0.74, ×0.86, ×0.72, ×0.75.
 
@@ -60,7 +97,7 @@ Eutectics: benzoic acid + water 62 → 35 K too low, aspirin + ethanol 17 → 13
 alcohols 8–37 K too low (24a: 10–37 K); paracetamol + water goes from 2 K to **26 K too high**. Choline chloride
 mixtures are unchanged (still far too low; see EUTECTICS.md).
 
-## Joint fit with the eutectic data
+## First stage: joint fit with the eutectic data
 
 The 169 non-ionic liquidus points of [EUTECTICS.md](EUTECTICS.md) (ChCl and betaine systems left out) were
 added to the fit: a liquidus point is an SLE point of its crystallising component in the other one at the
@@ -81,11 +118,11 @@ solute. Held-out check as above, with the 31 solute and eutectic groups in 4 fol
   values still swing between folds (`a_eff` ×0.67–0.84, `hb_c` ×0.95–1.31, `hb_sigma_thresh` ×1.06–1.50).
   In-sample it looks best of all (citric acid aside: 0.445 → 0.729), which is why the held-out check matters.
 * **`comb_sg_a_std` alone, joint: ×0.744**, the same as from the solubilities alone (×0.745), and ×0.73–0.76 in
-  every fold. The eutectic data independently support the value of the tuned set, so it is unchanged.
+  every fold. (The eutectic data then covered few of the solutes that later pulled the value up to ×0.893.)
 
 ## Caveats
 
-* 14 solutes, mostly drugs and organic acids; no measured solubility in a choline chloride solvent was available.
+* 29 solutes, all drugs and organic acids; no measured solubility in a choline chloride solvent was available.
 * Only activity coefficients were tested. The tuned set has not been checked for other properties (e.g. VLE or
   solvation energies), which 24a was fitted to.
 * The outputs are in `benchmarks/data/refit*.json` and `*refit*.csv`; rerun with
