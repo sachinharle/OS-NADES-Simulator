@@ -60,6 +60,29 @@ Eutectics: benzoic acid + water 62 → 35 K too low, aspirin + ethanol 17 → 13
 alcohols 8–37 K too low (24a: 10–37 K); paracetamol + water goes from 2 K to **26 K too high**. Choline chloride
 mixtures are unchanged (still far too low; see EUTECTICS.md).
 
+## Joint fit with the eutectic data
+
+The 169 non-ionic liquidus points of [EUTECTICS.md](EUTECTICS.md) (ChCl and betaine systems left out) were
+added to the fit: a liquidus point is an SLE point of its crystallising component in the other one at the
+measured temperature, so it enters the same shortcut (`refit.py ... eutectics`; correlation of the shortcut
+with the full eutectic temperature errors −0.955). Each of the 17 (system, crystal) groups counts like one
+solute. Held-out check as above, with the 31 solute and eutectic groups in 4 folds.
+
+| | 24a | joint, five parameters | joint, `comb_sg_a_std` only |
+|---|---|---|---|
+| fitted on everything | — | `a_eff` ×0.81, `mf_alpha` ×1.17, `hb_c` ×0.88, `hb_sigma_thresh` ×1.10, `comb_sg_a_std` ×0.90 | ×0.744 |
+| held-out solubility AAD, points / groups weighted | 0.367 / 0.330 | 0.396 / 0.402 | **0.329 / 0.305** |
+| held-out eutectic log10 x AAD, points / groups weighted | 0.314 / 0.193 | **0.226 / 0.149** | 0.252 / 0.186 |
+| in-sample solubility AAD (full solve) | 0.403 | 0.331 | 0.357 |
+| in-sample eutectic liquidus AAD (full solve) | 27.3 K, 156 points | 15.2 K, 173 points | 22.1 K, 156 points |
+
+* **Five parameters, joint: still over-fitted.** The eutectic data improve the eutectics, also held out, but
+  held-out solubility gets worse than 24a; citric acid goes from 0.42 to 1.85 when it is held out, and the fitted
+  values still swing between folds (`a_eff` ×0.67–0.84, `hb_c` ×0.95–1.31, `hb_sigma_thresh` ×1.06–1.50).
+  In-sample it looks best of all (citric acid aside: 0.445 → 0.729), which is why the held-out check matters.
+* **`comb_sg_a_std` alone, joint: ×0.744**, the same as from the solubilities alone (×0.745), and ×0.73–0.76 in
+  every fold. The eutectic data independently support the value of the tuned set, so it is unchanged.
+
 ## Caveats
 
 * 14 solutes, mostly drugs and organic acids; no measured solubility in a choline chloride solvent was available.

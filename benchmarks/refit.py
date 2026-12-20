@@ -24,6 +24,11 @@ Final numbers for any parameter set must come from Engine.solubility (see CLAUDE
 
 Name parameters after the command to fit only those, e.g. ``fit comb_sg_a_std``; the outputs then carry their
 names (benchmarks/data/refit_comb_sg_a_std.json, ...) so they do not overwrite the five-parameter results.
+Add ``eutectics`` to the names (e.g. ``fit eutectics``, ``cv comb_sg_a_std eutectics``) to fit the solubilities
+and the measured liquidus points of the non-ionic eutectic systems together (outputs ``refit..._eut``).
+A liquidus point is an SLE point of its crystallising component dissolved in the other one at the measured
+temperature, so it enters the same shortcut; each (system, crystal) counts like one solute. Choline chloride
+and betaine systems are left out. ``check-eutectics`` compares the shortcut with the full eutectic benchmark.
 """
 from __future__ import annotations
 
@@ -80,6 +85,32 @@ def load_points() -> pd.DataFrame:
                      "paths": tuple(str(eng.conformer(s)) for s in species),
                      "X": (x, *((1 - x) * sysm.fractions)),
                      "lng_exp": rhs - np.log(x)})
+    return pd.DataFrame(rows)
+
+
+def load_eutectic_points() -> pd.DataFrame:
+    """Measured liquidus points of the non-ionic eutectic benchmark as SLE points of the crystallising
+    component; ``solute`` labels the group, "<crystal> from <other>"."""
+    from benchmarks import eutectics as E
+
+    lib = _lib()
+    eng = Engine(lib)
+    df = E.load_measured()
+    df = df[(df.kind == "liquidus") & df.x_A.notna()]
+    rows = []
+    for i, r in df.iterrows():
+        if E.IONIC & {r.A, r.B}:
+            continue
+        c = r.crystal
+        o = r.B if c == r.A else r.A
+        x = float(r.x_A) if c == r.A else 1 - float(r.x_A)
+        sp = lib.get(c)
+        rhs = ideal_rhs(float(r.T_exp), sp.dh_fus, sp.t_fus, sp.dcp_fus or 0.0)
+        if rhs >= 0 or not 0 < x < 1:
+            continue
+        rows.append({"row": i, "doi": r.doi, "solute": f"{c} from {o}", "T": float(r.T_exp), "x_exp": x,
+                     "species": (c, o), "paths": (str(eng.conformer(c)), str(eng.conformer(o))),
+                     "X": (x, 1 - x), "lng_exp": rhs - np.log(x)})
     return pd.DataFrame(rows)
 
 
@@ -170,6 +201,23 @@ def cmd_check():
     print(f"correlation of per-point errors: {np.corrcoef(r[ok], e_full[ok])[0, 1]:.3f}")
 
 
+def cmd_check_eutectics():
+    """Shortcut error in log10 x of the crystallising component vs the full benchmark's temperature error."""
+    from benchmarks import eutectics as E
+
+    pts = load_eutectic_points()
+    obj = Objective(pts)
+    r = obj.residuals()
+    obj.close()
+    full = pd.read_csv(E.PRED)  # same row order as load_measured
+    dT = (full.T_pred - full.T_exp).to_numpy()[pts.row.to_numpy()]
+    ok = np.isfinite(dT)
+    print(f"{len(pts)} points, {pts.solute.nunique()} groups; full solve in range for {ok.sum()}")
+    print(f"correlation of shortcut log10 x error with full T error: {np.corrcoef(r[ok], dT[ok])[0, 1]:.3f}")
+    d = pd.DataFrame({"group": pts.solute, "log10 x err": r, "T err (K)": dT})
+    print(d.groupby("group").agg(["size", "mean"]).round(2).to_string())
+
+
 def fit(pts: pd.DataFrame, names: list[str] = NAMES, log=print) -> dict[str, float]:
     """Least-squares fit of ``names`` (as multipliers of the 24a values, within ±50 %), every solute weighted
     equally: each residual is divided by the square root of its solute's number of points."""
@@ -203,9 +251,21 @@ def _out(stem: str, ext: str) -> Path:
     return DATA / f"{stem.replace('refit', TAG)}.{ext}"
 
 
+JOINT = False  # also fit the eutectic liquidus points; set from the command line
+
+
+def fit_points() -> pd.DataFrame:
+    """Points of the fit: the solubilities, plus the eutectic liquidus points when JOINT."""
+    pts = load_points()
+    if JOINT:
+        pts = pd.concat([pts.assign(set="solubility"), load_eutectic_points().assign(set="eutectic")],
+                        ignore_index=True)
+    return pts
+
+
 def cmd_fit():
     """Fit all solutes and write the parameter multipliers to benchmarks/data/refit.json."""
-    pts = load_points()
+    pts = fit_points()
     vals = fit(pts, FIT_NAMES, log=lambda m: print(m, flush=True))
     base = parameterization()
     out = {n: {"value": v, "factor": v / getattr(base, n)} for n, v in vals.items()}
@@ -255,7 +315,7 @@ def cmd_eutectics():
 
 def cmd_cv(k: int = 4):
     """Held-out check: solutes in k groups; fit on k−1 groups, measure the error on the left-out group."""
-    pts = load_points()
+    pts = fit_points()
     sols = sorted(pts.solute.unique())
     fold = {s: i % k for i, s in enumerate(sols)}
     rows = []
@@ -284,11 +344,16 @@ def cmd_cv(k: int = 4):
 
 
 if __name__ == "__main__":
-    if sys.argv[2:]:
-        bad = set(sys.argv[2:]) - set(NAMES)
+    args = set(sys.argv[2:])
+    JOINT = "eutectics" in args
+    args.discard("eutectics")
+    if args:
+        bad = args - set(NAMES)
         if bad:
-            sys.exit(f"unknown parameters {sorted(bad)}; choose from {NAMES}")
-        FIT_NAMES = [n for n in NAMES if n in sys.argv[2:]]
+            sys.exit(f"unknown parameters {sorted(bad)}; choose from {NAMES} (and 'eutectics')")
+        FIT_NAMES = [n for n in NAMES if n in args]
         if FIT_NAMES != NAMES:
             TAG = "refit_" + "-".join(FIT_NAMES)
-    {"check": cmd_check, "fit": cmd_fit, "cv": cmd_cv, "predict": cmd_predict, "eutectics": cmd_eutectics}[sys.argv[1] if len(sys.argv) > 1 else "check"]()
+    if JOINT:
+        TAG += "_eut"
+    {"check-eutectics": cmd_check_eutectics, "check": cmd_check, "fit": cmd_fit, "cv": cmd_cv, "predict": cmd_predict, "eutectics": cmd_eutectics}[sys.argv[1] if len(sys.argv) > 1 else "check"]()
