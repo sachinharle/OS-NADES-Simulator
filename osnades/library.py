@@ -55,6 +55,17 @@ class Species:
         return [library_dir / c for c in self.conformers]
 
 
+class ReadOnlyLibrary(PermissionError):
+    """Raised when something tries to change the library in the read-only online demo."""
+
+
+def _check_writable() -> None:
+    from .config import read_only
+
+    if read_only():
+        raise ReadOnlyLibrary("The library is read-only in the online demo")
+
+
 class Library:
     def __init__(self, settings: Settings):
         self.settings = settings
@@ -69,6 +80,7 @@ class Library:
         return json.loads(self.index_path.read_text())
 
     def _save(self, data: dict[str, dict]) -> None:
+        _check_writable()
         tmp = self.index_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=2, sort_keys=True))
         tmp.replace(self.index_path)
@@ -127,6 +139,7 @@ class Library:
         return sp
 
     def remove(self, name: str) -> None:
+        _check_writable()
         with _LOCK:
             data = self._load()
             sp = data.pop(name, None)
@@ -152,6 +165,7 @@ class Library:
         return json.loads(self.solvents_path.read_text())
 
     def _save_solvents(self, data: dict) -> None:
+        _check_writable()
         tmp = self.solvents_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=2))  # keep component order (HBA:HBD as entered)
         tmp.replace(self.solvents_path)
@@ -197,6 +211,7 @@ class Library:
     def import_orcacosmo(
         self, name: str, files: list[Path], smiles: str | None = None, overwrite: bool = False, **meta
     ) -> Species:
+        _check_writable()
         from opencosmorspy.input_parsers import SigmaProfileParser
 
         if self.has(name) and not overwrite:
@@ -246,6 +261,7 @@ class Library:
         **meta,
     ) -> Species:
         """Generate geometry → (optional) xTB optimisation → ORCA COSMO-RS → add to library."""
+        _check_writable()
         if self.has(name) and not overwrite:
             raise ValueError(f"{name!r} already exists in the library")
         self._check_new_name(name)

@@ -26,6 +26,11 @@ def _default_home() -> Path:
     return Path.home() / ".osnades"
 
 
+def read_only() -> bool:
+    """True in the online demo (``OSNADES_DEMO=1``): the library cannot be changed and ORCA is not used."""
+    return os.environ.get("OSNADES_DEMO", "").strip().lower() in ("1", "true", "yes")
+
+
 def _is_linux_elf(path: Path) -> bool:
     try:
         with open(path, "rb") as f:

@@ -18,13 +18,29 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from osnades import __version__, orca
-from osnades.config import load_settings
+from osnades.config import load_settings, read_only
 from osnades.jobs import JobManager
-from osnades.library import Library
+from osnades.library import Library, ReadOnlyLibrary
 from osnades.sigma import descriptors, sigma_profile
 from osnades.thermo import Engine, SolventSystem, ideal_rhs, presets, preset_systems
 
 st.set_page_config(page_title="OS-NADES Simulator", page_icon="⚗️", layout="wide")
+
+# Online demo (OSNADES_DEMO=1): the bundled library is shared by all visitors, so nothing may change it,
+# and there is no ORCA to compute new molecules.
+DEMO = read_only()
+INSTALL = "https://github.com/sachinharle/OS-NADES-Simulator#quick-start"
+DEMO_HELP = "Turned off in the online demo. Install the app to add molecules or change the library."
+
+
+def lock(**kw) -> dict:
+    """Widget arguments for a control that changes the library: disabled in the online demo."""
+    return {**kw, "disabled": True, "help": DEMO_HELP} if DEMO else kw
+
+
+def demo_note(what: str) -> None:
+    st.info(f"{what} is not available in the online demo, which uses the bundled library of "
+            f"precomputed molecules. [Install the app]({INSTALL}) to use it.", icon=":material/info:")
 
 
 # --------------------------------------------------------------------------- state
@@ -87,6 +103,9 @@ NAV = {
     "NADES designer": "Mixtures · binary Gᴱ · eutectic diagrams",
     "Settings": "ORCA backend and paths",
 }
+if DEMO:
+    for _p in ("Jobs", "Settings"):
+        NAV.pop(_p)
 
 
 def go_to(name: str) -> None:
@@ -95,6 +114,9 @@ def go_to(name: str) -> None:
 
 page = st.sidebar.radio("Navigate", list(NAV), captions=list(NAV.values()), key="nav",
                         label_visibility="collapsed")
+if DEMO:
+    st.sidebar.info(f"**Online demo.** Screening uses the bundled library of precomputed molecules; adding "
+                    f"molecules needs ORCA and a [local install]({INSTALL}).", icon=":material/public:")
 active = job_manager().active()
 if active:
     st.sidebar.info(f"⏳ {len(active)} ORCA job(s) running/queued")
@@ -180,7 +202,7 @@ way). The pages below it in the sidebar are tools for individual tasks, in the o
     c2.metric("Solvent presets ready", f"{len(ready)}/{len(systems)}")
     c3.metric("Solutes with fusion data", sum(1 for s in sp if s.dh_fus and s.t_fus))
     st_ = settings()
-    c4.metric("ORCA backend", st_.resolved_mode)
+    c4.metric("ORCA backend", "none (online demo)" if DEMO else st_.resolved_mode)
 
     st.subheader("Quick start")
     miss = missing_species(systems)
@@ -188,7 +210,7 @@ way). The pages below it in the sidebar are tools for individual tasks, in the o
     if miss:
         st.write(f"{len(miss)} preset species are not computed yet: " + ", ".join(miss))
         cols = st.columns([1, 1, 2])
-        if cols[0].button("Compute all preset species", type="primary"):
+        if cols[0].button("Compute all preset species", **lock(type="primary")):
             for m in miss:
                 p = pre[m]
                 queue_compute(m, smiles=p["smiles"], **{k: p[k] for k in ("dh_fus", "t_fus", "notes") if k in p})
@@ -223,7 +245,7 @@ def fusion_editor(lib: Library, sp) -> None:
         tm = b.number_input("T_m (K)", value=float(sp.t_fus or 0.0), min_value=0.0)
         dcp = c.number_input("ΔCp_fus (J/mol/K)", value=float(sp.dcp_fus or 0.0))
         notes = st.text_input("Notes", value=sp.notes)
-        if st.form_submit_button("Save"):
+        if st.form_submit_button("Save", **lock()):
             changed = (dh * 1000 or None, tm or None) != (sp.dh_fus, sp.t_fus)
             lib.update(name, dh_fus=dh * 1000 or None, t_fus=tm or None, dcp_fus=dcp or None, notes=notes,
                        fusion_source="entered by user" if changed else sp.fusion_source)
@@ -260,7 +282,7 @@ def fusion_editor(lib: Library, sp) -> None:
         r = fusion.FusionRecord(dh_fus=fusion.WALDEN_DS * r.t_fus, t_fus=r.t_fus, source=r.source, compound=r.compound,
                                 url=r.url, doi=r.doi, match=r.match, estimated=True)
         st.caption(f"This reference gives only T_m; ΔH_fus would be estimated as {r.dh_fus / 1000:.1f} kJ/mol (Walden).")
-    if st.button("Use these values", key=f"fus_use_{name}", type="primary"):
+    if st.button("Use these values", **lock(key=f"fus_use_{name}", type="primary")):
         lib.update(name, dh_fus=r.dh_fus or sp.dh_fus, t_fus=r.t_fus or sp.t_fus, fusion_source=r.note)
         st.session_state.pop(key, None)
         st.toast(f"Fusion data of {name} updated")
@@ -351,7 +373,7 @@ def fusion_data_panel(lib: Library) -> None:
                                            "source": st.column_config.TextColumn(width="large")})
     picked = [r for r in edited.to_dict("records") if r["apply"] and found[r["species"]][0] is not None]
     a, b = st.columns([1, 3])
-    if a.button(f"Save {len(picked)} selected", type="primary", disabled=not picked, key="fus_apply"):
+    if a.button(f"Save {len(picked)} selected", **lock(type="primary", disabled=not picked, key="fus_apply")):
         for r in picked:
             rec = found[r["species"]][0]
             lib.update(r["species"], dh_fus=rec.dh_fus, t_fus=rec.t_fus, fusion_source=rec.note)
@@ -414,8 +436,8 @@ def page_library():
                     st.caption(f"Already available as the preset solvent “{preset_pure}”.")
                 elif sp.charge == 0:
                     on = st.toggle("Use as a solvent", value=lib.is_solvent(name), key=f"solv_{name}",
-                                   help="Adds this species as a pure solvent to the Solubility, Temperature curves "
-                                        "and NADES pages (group 'My solvents / custom').")
+                                   **lock(help="Adds this species as a pure solvent to the Solubility, Temperature "
+                                               "curves and NADES pages (group 'My solvents / custom')."))
                     if on != lib.is_solvent(name):
                         try:
                             if on:
@@ -430,11 +452,13 @@ def page_library():
                                "(NADES designer → Custom → Save as solvent).")
                 for p in lib.paths(name):
                     st.download_button(f"Download {p.name}", p.read_bytes(), file_name=f"{name}_{p.name}", key=str(p))
-                if st.button(f"Delete {name}", type="secondary"):
+                if st.button(f"Delete {name}", **lock(type="secondary")):
                     lib.remove(name)
                     st.rerun()
 
     with tab_add:
+        if DEMO:
+            demo_note("Computing new molecules with ORCA")
         pre = presets()["species"]
         mode = st.radio("Input", ["Preset", "SMILES", "XYZ"], horizontal=True)
         smiles = xyz = None
@@ -493,7 +517,7 @@ def page_library():
         overwrite = st.checkbox("Recompute if this species already exists (replaces its σ-surfaces)", key="add_ow")
         as_solvent = st.checkbox("Also use it as a solvent", key="add_solv",
                                  help="Listed with the solvent systems once the ORCA job has finished.")
-        if st.button("Queue ORCA calculation", type="primary", disabled=not name or not (smiles or xyz)):
+        if st.button("Queue ORCA calculation", **lock(type="primary", disabled=not name or not (smiles or xyz))):
             clash = lib.clash(name)
             if clash:
                 st.error(f"“{name}” would overwrite the files of existing species “{clash}” (names differ only "
@@ -519,6 +543,8 @@ def page_library():
                            + ". Track progress on the Jobs page.")
 
     with tab_import:
+        if DEMO:
+            demo_note("Importing σ-surfaces")
         st.write("Import σ-surfaces computed elsewhere (e.g. the tutorial's `*.solute.orcacosmo`). "
                  "Several files = several conformers of the same species.")
         name = st.text_input("Species name", key="imp_name")
@@ -526,7 +552,7 @@ def page_library():
         files = st.file_uploader("orcacosmo file(s)", accept_multiple_files=True)
         imp_fus = st.checkbox("Look up published fusion data (needs the SMILES or a well-known name)", value=True,
                               key="imp_lookup")
-        if st.button("Import", disabled=not (name and files)):
+        if st.button("Import", **lock(disabled=not (name and files))):
             with tempfile.TemporaryDirectory() as td:
                 paths = []
                 for f in files:
@@ -573,7 +599,7 @@ def system_builder(key: str, lib: Library) -> SolventSystem | None:
     if not rows:
         return None
     system = SolventSystem(label or "custom", {s: r for s, r in rows})
-    if st.button("Save as solvent", key=f"{key}_save", help="Keep this mixture in the solvent lists of every page"):
+    if st.button("Save as solvent", **lock(key=f"{key}_save", help="Keep this mixture in the solvent lists of every page")):
         try:
             lib.add_solvent(system.name, dict(system.components))
             st.success(f"Saved “{system.name}” to your solvents.")
@@ -594,7 +620,7 @@ def my_solvents_panel(lib: Library) -> None:
             missing = [c for c in v if not lib.has(c)]
             a.markdown(f"**{k}** · " + " : ".join(f"{c} {r:g}" for c, r in v.items())
                        + (f" · ⚠️ not computed: {', '.join(missing)}" if missing else ""))
-            if b.button("Remove", key=f"rm_solv_{k}"):
+            if b.button("Remove", **lock(key=f"rm_solv_{k}")):
                 lib.remove_solvent(k)
                 st.rerun()
 
@@ -635,7 +661,7 @@ def page_solubility():
             with st.expander(f"{len(unavailable)} preset systems need species that are not computed yet"):
                 miss = missing_species(unavailable)
                 st.write(", ".join(miss))
-                if st.button("Queue missing species"):
+                if st.button("Queue missing species", **lock()):
                     pre = presets()["species"]
                     for m in miss:
                         if m in pre:
@@ -727,7 +753,7 @@ def page_curves():
                        "compute its solubility curves.")
             return
         if (sp.dh_fus, sp.t_fus, sp.dcp_fus or 0.0) != (dh * 1000, tm, dcp) and st.button(
-                "Save fusion data to library", key="cv_save"):
+                "Save fusion data to library", **lock(key="cv_save")):
             lib.update(solute, dh_fus=dh * 1000, t_fus=tm, dcp_fus=dcp or None, fusion_source="entered by user")
             st.toast(f"Saved fusion data for {solute}")
             st.rerun()
@@ -1122,7 +1148,7 @@ def ternary_panel(lib: Library, names: list[str]) -> None:
                     sp[s_] = sp.get(s_, 0.0) + round(float(z), 4) * nu
             nm = st.text_input("Save the eutectic composition as a solvent",
                                value=f"{':'.join(res.names)} ({ratio_label(res.z_e)})")
-            if st.form_submit_button("Save as solvent"):
+            if st.form_submit_button("Save as solvent", **lock()):
                 try:
                     lib.add_solvent(nm, {k: v for k, v in sp.items() if v > 0})
                     st.success(f"Saved “{nm}” to your solvents.")
@@ -1262,8 +1288,8 @@ def wf_step_solute(wf: dict, lib: Library) -> None:
     st.subheader("Which compound do you want to dissolve?")
     neutral = [s.name for s in lib.all() if s.charge == 0]
     pre = presets()["species"]
-    mode = st.radio("Solute", ["From the library", "Preset compound (not computed yet)", "New compound (SMILES)"],
-                    horizontal=True, key="wf_sol_mode")
+    modes = ["From the library", "Preset compound (not computed yet)", "New compound (SMILES)"]
+    mode = st.radio("Solute", modes[:1] if DEMO else modes, horizontal=True, key="wf_sol_mode")
     if mode == "From the library":
         idx = neutral.index(wf["solute"]) if wf["solute"] in neutral else \
             next((i for i, n in enumerate(neutral) if n == "paracetamol"), 0)
@@ -1321,7 +1347,8 @@ def wf_step_components(wf: dict, lib: Library) -> None:
     st.caption("Pick the hydrogen-bond acceptors (e.g. choline chloride, betaine), donors (polyols, amides, acids, "
                "sugars, terpenes) and optionally water. The optimiser varies their mole fractions within the bounds. "
                "Salts are weighed in as one unit and split into ions by COSMO-RS.")
-    choices = [c for c in D.component_choices(lib) if c != wf["solute"]]
+    choices = [c for c in D.component_choices(lib) if c != wf["solute"]
+               and not (DEMO and not all(lib.has(s) for s in D.species_of(c)))]
     for n in wf["smiles"]:
         if n not in choices and n != wf["solute"]:
             choices.append(n)
@@ -1338,10 +1365,12 @@ def wf_step_components(wf: dict, lib: Library) -> None:
                          format_func=lambda n: n + ("" if all(lib.has(s) for s in D.species_of(n))
                                                     else "  (to compute)"))
     with st.expander("Add a new component (SMILES)"):
+        if DEMO:
+            demo_note("Adding new components")
         a, b, c = st.columns([1, 2, 1])
         nm = a.text_input("Name", key="wf_new_comp_name").strip()
         smi = b.text_input("SMILES", key="wf_new_comp_smi").strip()
-        if c.button("Add", key="wf_new_comp_add", disabled=not (nm and smi)):
+        if c.button("Add", **lock(key="wf_new_comp_add", disabled=not (nm and smi))):
             try:
                 from osnades.structures import smiles_info
 
@@ -1434,7 +1463,7 @@ def wf_step_properties(wf: dict, lib: Library) -> None:
         st.error("No structure known for: " + ", ".join(nosmi) + " – add them in the Compound library.")
     if todo:
         st.warning(f"{len(todo)} σ-surface(s) to compute: {', '.join(todo)} (≈1–3 min each under Docker).")
-        if st.button(f"Compute {len(todo)} missing σ-surface(s) with ORCA", type="primary", key="wf_compute"):
+        if st.button(f"Compute {len(todo)} missing σ-surface(s) with ORCA", **lock(type="primary", key="wf_compute")):
             for s in todo:
                 queue_compute(s, smiles=wf_smiles(s, wf))
             st.rerun()
@@ -1454,7 +1483,7 @@ def wf_step_properties(wf: dict, lib: Library) -> None:
         lookup_targets = [solute] if not (sp.dh_fus and sp.t_fus) else []
         lookup_targets += [c.name for c in comps if not c.has_fusion and lib.has(c.name)]
         if lookup_targets and st.button(f"Look up missing fusion data ({', '.join(lookup_targets)})",
-                                        key="wf_fus_lookup"):
+                                        **lock(key="wf_fus_lookup")):
             msgs = []
             with st.spinner("Searching Cheméo and the NIST WebBook…"):
                 for n in lookup_targets:
@@ -1471,7 +1500,7 @@ def wf_step_properties(wf: dict, lib: Library) -> None:
                                 placeholder="required")
             dcp = c.number_input("ΔCp_fus (J/mol/K)", value=float(sp.dcp_fus or 0.0))
             d.markdown("&nbsp;")
-            if d.form_submit_button("Save"):
+            if d.form_submit_button("Save", **lock()):
                 if dh and tm:
                     changed = (dh * 1000, tm) != (sp.dh_fus, sp.t_fus)
                     lib.update(solute, dh_fus=dh * 1000, t_fus=tm, dcp_fus=dcp or None,
@@ -1642,7 +1671,7 @@ def wf_step_results(wf: dict, lib: Library) -> None:
     b.download_button("Screening grid (CSV)", res.screen.to_csv(index=False).encode(), f"{res.solute}_screen.csv")
     with c.form("wf_save_solvent"):
         nm = st.text_input("Save the best composition as a solvent", value=f"Best for {res.solute}")
-        if st.form_submit_button("Save as solvent"):
+        if st.form_submit_button("Save as solvent", **lock()):
             try:
                 lib.add_solvent(nm, res.best_system(0).components, overwrite=True)
                 st.success(f"Saved “{nm}” – available on the Solubility, Temperature curves and NADES pages.")
@@ -1825,5 +1854,9 @@ def page_workflow():
     wf_footer(wf, why_now)
 
 
-{"NADES workflow": page_workflow, "Overview": page_overview, "Compound library": page_library, "Solubility": page_solubility, "Temperature curves": page_curves,
- "NADES designer": page_nades, "Jobs": page_jobs, "Settings": page_settings}[page]()
+try:
+    {"NADES workflow": page_workflow, "Overview": page_overview, "Compound library": page_library,
+     "Solubility": page_solubility, "Temperature curves": page_curves, "NADES designer": page_nades,
+     "Jobs": page_jobs, "Settings": page_settings}[page]()
+except ReadOnlyLibrary:
+    demo_note("Changing the library")
