@@ -285,3 +285,18 @@ def test_find_liquid(engine):
     assert ls.z[1] == pytest.approx(0.05, abs=0.005) and 250.0 < ls.T_melt < 273.15
     assert np.min(des.margins_T(ls.z[None, :], ls.T_melt + 0.5)) > 0 > np.min(des.margins_T(ls.z[None, :], ls.T_melt - 0.5))
     assert ls.suggested_T_min() >= ls.T_melt - 273.15 and "ethanol (max 0.05)" in ls.advice()[2]
+
+
+def test_solubility_tuned_parameter_set(engine):
+    from osnades.thermo import PARAMETER_SETS, make_parameterization
+
+    assert set(PARAMETER_SETS) == {"openCOSMORS24a", "openCOSMORS24a_sol"}
+    base, tuned = make_parameterization("openCOSMORS24a"), make_parameterization("openCOSMORS24a_sol")
+    assert tuned.comb_sg_a_std == pytest.approx(0.745 * base.comb_sg_a_std, rel=1e-3)
+    assert tuned.a_eff == base.a_eff and tuned.hb_c == base.hb_c
+    with pytest.raises(ValueError):
+        make_parameterization("no_such_set")
+    # the tuned set lowers paracetamol's predicted solubility (24a over-predicts most solutes)
+    eng = Engine(engine.library, "openCOSMORS24a_sol")
+    sysm = SolventSystem.parse("Ethanol")
+    assert eng.solubility("paracetamol", sysm, 298.15).x < engine.solubility("paracetamol", sysm, 298.15).x

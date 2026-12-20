@@ -11,7 +11,9 @@ import pandas as pd
 
 from .config import load_settings
 from .library import Library
-from .thermo import Engine, SolventSystem, presets, preset_systems
+from .thermo import PARAMETER_SETS, Engine, SolventSystem, presets, preset_systems
+
+PAR_HELP = "openCOSMO-RS parameter set: " + ", ".join(f"{k} = {v}" for k, v in PARAMETER_SETS.items())
 
 
 def _lib():
@@ -449,7 +451,7 @@ def main(argv=None):
     q.add_argument("--method", choices=["iterative", "infinite_dilution"], default="iterative")
     q.add_argument("--water", type=float, default=0.0, help="add water, wt%% of solvent")
     q.add_argument("--dh-fus", type=float); q.add_argument("--t-fus", type=float); q.add_argument("--dcp-fus", type=float)
-    q.add_argument("--parameterization", default="openCOSMORS24a"); q.add_argument("--csv")
+    q.add_argument("--parameterization", default="openCOSMORS24a", help=PAR_HELP); q.add_argument("--csv")
     q.set_defaults(fn=cmd_solubility)
 
     q = sub.add_parser("curves", help="solubility vs temperature curves (CSV + grouped PNG)")
@@ -459,12 +461,12 @@ def main(argv=None):
     q.add_argument("--method", choices=["iterative", "infinite_dilution"], default="iterative")
     q.add_argument("--water", type=float, default=0.0)
     q.add_argument("--dh-fus", type=float); q.add_argument("--t-fus", type=float); q.add_argument("--dcp-fus", type=float)
-    q.add_argument("--parameterization", default="openCOSMORS24a"); q.add_argument("-o", "--out")
+    q.add_argument("--parameterization", default="openCOSMORS24a", help=PAR_HELP); q.add_argument("-o", "--out")
     q.set_defaults(fn=cmd_curves)
 
     q = sub.add_parser("binary", help="activity coefficients across a binary mixture")
     q.add_argument("a"); q.add_argument("b"); q.add_argument("-T", type=float, default=298.15)
-    q.add_argument("-n", type=int, default=21); q.add_argument("--parameterization", default="openCOSMORS24a")
+    q.add_argument("-n", type=int, default=21); q.add_argument("--parameterization", default="openCOSMORS24a", help=PAR_HELP)
     q.set_defaults(fn=cmd_binary)
 
     q = sub.add_parser("solvent", help="manage your own solvents (pure species or mixtures)")
@@ -484,7 +486,7 @@ def main(argv=None):
         q.add_argument(f"--dh-{c}", type=float, help=f"ΔH_fus of {c.upper()} (J/mol)")
         q.add_argument(f"--tm-{c}", type=float, help=f"T_m of {c.upper()} (K)")
         q.add_argument(f"--dcp-{c}", type=float, help=f"ΔCp_fus of {c.upper()} (J/mol/K)")
-    q.add_argument("--parameterization", default="openCOSMORS24a"); q.add_argument("-o", "--out")
+    q.add_argument("--parameterization", default="openCOSMORS24a", help=PAR_HELP); q.add_argument("-o", "--out")
     q.set_defaults(fn=cmd_eutectic)
 
     q = sub.add_parser("design", help="optimise the mole fractions of a multicomponent NADES for a solute")
@@ -505,7 +507,7 @@ def main(argv=None):
     q.add_argument("--phase-diagram", action="store_true",
                    help="also compute the solid–liquid diagram of the best solvent (binary or ternary)")
     q.add_argument("--pd-step", type=float, default=0.1, help="composition grid step of the ternary diagram")
-    q.add_argument("--parameterization", default="openCOSMORS24a"); q.add_argument("-o", "--out")
+    q.add_argument("--parameterization", default="openCOSMORS24a", help=PAR_HELP); q.add_argument("-o", "--out")
     q.set_defaults(fn=cmd_design)
 
     q = sub.add_parser("app", help="launch the web application"); q.add_argument("--port", type=int, default=8501)

@@ -139,24 +139,50 @@ def _conformer_energy(path: Path) -> float:
     return _energy_cached(str(path), path.stat().st_mtime)
 
 
+# Parameter sets offered in the app and CLI: name → label. The tuned set is openCOSMO-RS 24a with the combinatorial
+# area parameter refitted to the ThermoML solubility benchmark (benchmarks/refit.py: ×0.745, checked on held-out
+# solutes; see benchmarks/REFIT.md). It lowers the over-prediction of solubility but is worse for paracetamol.
+PARAMETER_SETS = {
+    "openCOSMORS24a": "openCOSMO-RS 24a (default)",
+    "openCOSMORS24a_sol": "24a, solubility-tuned (experimental)",
+}
+_TUNED = {"openCOSMORS24a_sol": ("openCOSMORS24a", {"comb_sg_a_std": 30.995797})}
+
+
+def make_parameterization(name: str):
+    """opencosmorspy Parameterization for a name: one of opencosmorspy's sets or of the tuned sets above."""
+    from opencosmorspy import parameterization as P
+
+    if name in _TUNED:
+        base, values = _TUNED[name]
+        par = getattr(P, base)()
+        for k, v in values.items():
+            setattr(par, k, v)
+        return par
+    if not hasattr(P, name):
+        raise ValueError(f"unknown parameterization {name!r}; choose from {list(PARAMETER_SETS)}")
+    return getattr(P, name)()
+
+
 class Engine:
     """openCOSMO-RS engine with a cache of loaded σ-surfaces per species set."""
 
-    def __init__(self, library: Library, parameterization: str = "openCOSMORS24a"):
+    def __init__(self, library: Library, parameterization="openCOSMORS24a"):
+        """``parameterization``: the name of an opencosmorspy parameter set, or a Parameterization object."""
         self.library = library
         self.parameterization = parameterization
         self._cache: dict[tuple, object] = {}
         self._lock = threading.RLock()
 
     def _crs(self, species: tuple[str, ...]):
-        from opencosmorspy import parameterization as P
         from opencosmorspy.cosmors import COSMORS
 
+        par = self.parameterization
         key = tuple(
             (s, tuple(str(p) for p in self.library.paths(s))) for s in species
-        ) + (self.parameterization,)
+        ) + (par if isinstance(par, str) else id(par),)
         if key not in self._cache:
-            crs = COSMORS(par=getattr(P, self.parameterization)())
+            crs = COSMORS(par=make_parameterization(par) if isinstance(par, str) else par)
             for s in species:
                 crs.add_molecule([str(self.conformer(s))])
             self._cache[key] = crs

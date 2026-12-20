@@ -152,11 +152,11 @@ def category(row, lib) -> str:
     return "aqueous mixtures" if "water" in solv else "organic mixtures"
 
 
-def cmd_predict():
+def cmd_predict(parameterization="openCOSMORS24a", out_path: Path = PRED):
     from osnades.thermo import Engine
 
     lib = _lib()
-    eng = Engine(lib, "openCOSMORS24a")
+    eng = Engine(lib, parameterization)
     df = pd.read_csv(RAW)
     out, cache = [], {}
     t0 = time.time()
@@ -179,8 +179,8 @@ def cmd_predict():
         if (i + 1) % 200 == 0:
             print(f"  {i + 1}/{len(df)} points ({time.time() - t0:.0f} s)", flush=True)
     res = pd.concat([df, pd.DataFrame(out)], axis=1)
-    res.to_csv(PRED, index=False)
-    print(f"predicted {len(res)} points ({len(cache)} unique) in {time.time() - t0:.0f} s → {PRED}")
+    res.to_csv(out_path, index=False)
+    print(f"predicted {len(res)} points ({len(cache)} unique) in {time.time() - t0:.0f} s → {out_path}")
 
 
 if __name__ == "__main__":

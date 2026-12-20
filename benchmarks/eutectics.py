@@ -96,12 +96,12 @@ def category(a: str, b: str) -> str:
     return "non-ionic"
 
 
-def cmd_predict():
+def cmd_predict(parameterization="openCOSMORS24a", pred_path: Path = PRED, eut_path: Path = EUT):
     from osnades.eutectic import EutecticSolver, _t_from_lna, resolve_component
     from osnades.thermo import Engine, SolventSystem
 
     lib = _lib()
-    eng = Engine(lib, "openCOSMORS24a")
+    eng = Engine(lib, parameterization)
     df = load_measured()
     out, eut = [], []
     t0 = time.time()
@@ -141,8 +141,8 @@ def cmd_predict():
     p = pd.DataFrame(out).set_index("idx")
     res = df.join(p)
     res["category"] = [category(a, b) for a, b in zip(res.A, res.B)]
-    res.to_csv(PRED, index=False)
-    pd.DataFrame(eut).to_csv(EUT, index=False)
+    res.to_csv(pred_path, index=False)
+    pd.DataFrame(eut).to_csv(eut_path, index=False)
     print(f"predicted {len(res)} points, {len(eut)} systems in {time.time() - t0:.0f} s")
 
 

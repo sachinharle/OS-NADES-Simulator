@@ -22,7 +22,7 @@ from osnades.config import load_settings, read_only
 from osnades.jobs import JobManager
 from osnades.library import Library, ReadOnlyLibrary
 from osnades.sigma import descriptors, sigma_profile
-from osnades.thermo import Engine, SolventSystem, ideal_rhs, presets, preset_systems
+from osnades.thermo import PARAMETER_SETS, Engine, SolventSystem, ideal_rhs, presets, preset_systems
 
 st.set_page_config(page_title="OS-NADES Simulator", page_icon="⚗️", layout="wide")
 
@@ -64,8 +64,13 @@ def _engine(home: str, par: str) -> Engine:
     return Engine(Library(load_settings()), par)
 
 
-def engine(par: str = "openCOSMORS24a") -> Engine:
-    return _engine(str(settings().home), par)
+def parameter_set() -> str:
+    """Parameter set chosen in the sidebar."""
+    return st.session_state.get("par", "openCOSMORS24a")
+
+
+def engine(par: str | None = None) -> Engine:
+    return _engine(str(settings().home), par or parameter_set())
 
 
 def mol_view(xyz: str, height: int = 360) -> None:
@@ -126,6 +131,12 @@ page = st.sidebar.radio("Navigate", list(NAV), captions=list(NAV.values()), key=
 if DEMO:
     st.sidebar.info(f"**Online demo.** Screening uses the bundled library of precomputed molecules; adding "
                     f"molecules needs ORCA and a [local install]({INSTALL}).", icon=":material/public:")
+st.sidebar.selectbox(
+    "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
+    help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "
+         "area parameter refitted to 2305 measured solubilities: solubility is less over-predicted (typical "
+         "error a factor of 2.3 instead of 2.5) and eutectics of aqueous mixtures come out closer, but "
+         "paracetamol becomes under-predicted. Results already shown are not recomputed when you switch.")
 active = job_manager().active()
 if active:
     st.sidebar.info(f"⏳ {len(active)} ORCA job(s) running/queued")
@@ -148,9 +159,16 @@ def _has_ions(species, lib: Library) -> bool:
 
 def solubility_accuracy(species, lib: Library) -> None:
     """Expected error of solubility results; ``species`` are the solvent species shown."""
+    if parameter_set() == "openCOSMORS24a_sol":
+        typical = ("factor of 2.3 (97% within a factor of 10) with the solubility-tuned parameters, and solubility "
+                   "is still somewhat over-predicted, except for paracetamol, which is now under-predicted by "
+                   f"a factor of ~1.8 ([refit]({REPO}/REFIT.md)). Ranking solvents ")
+    else:
+        typical = ("factor of 2.5 (95% within a factor of 10), and solubility tends to be over-predicted. "
+                   "Ranking solvents ")
     st.caption(
         ":material/fact_check: **Expected accuracy:** against 2305 measured solubilities the typical error is a "
-        "factor of 2.5 (95% within a factor of 10), and solubility tends to be over-predicted. Ranking solvents "
+        + typical +
         "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
         f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")
     if _has_ions(species, lib):
@@ -171,10 +189,14 @@ def eutectic_accuracy(species, lib: Library) -> None:
             f"only to see that the mixture is deep. [Benchmark]({REPO}/EUTECTICS.md)",
             title="Freezing temperatures of salt mixtures are not reliable", icon=":material/warning:")
     else:
+        if parameter_set() == "openCOSMORS24a_sol":
+            alcohol = ("8–37 K too low where a drug or acid crystallises from an alcohol, and paracetamol from "
+                       f"water 26 K too high with the solubility-tuned parameters ([refit]({REPO}/REFIT.md)). ")
+        else:
+            alcohol = "13–37 K too low where a drug or acid crystallises from an alcohol. "
         st.caption(
             ":material/fact_check: **Expected accuracy:** within 1–2 K where both components crystallise "
-            "(e.g. 1-octanol + decanoic acid); 13–37 K too low where a drug or acid crystallises from an alcohol. "
-            f"[Benchmark]({REPO}/EUTECTICS.md)")
+            "(e.g. 1-octanol + decanoic acid); " + alcohol + f"[Benchmark]({REPO}/EUTECTICS.md)")
 
 
 # =========================================================================== pages
@@ -658,7 +680,6 @@ def page_solubility():
         method = st.radio("Method", ["iterative", "infinite_dilution"], horizontal=True,
                           help="iterative: γ at the saturated composition; infinite_dilution: γ∞ (tutorial's non-iterative)")
         water = st.slider("Add water to every solvent (wt%)", 0.0, 50.0, 0.0, 1.0)
-        par = st.selectbox("Parameterisation", ["openCOSMORS24a"])
     with c2:
         presets_all = preset_systems(lib)
         avail = [s for s in presets_all if not missing_species([s]) and solute not in s.components]
@@ -696,7 +717,7 @@ def page_solubility():
         systems = [s.with_water(water, lib) for s in systems]
 
     if st.button("Calculate", type="primary"):
-        eng = engine(par)
+        eng = engine()
         prog = st.progress(0.0)
         frames = []
         for i, T in enumerate(temps):
