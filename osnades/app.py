@@ -79,6 +79,15 @@ def mol_view(xyz: str, height: int = 360) -> None:
     st.iframe(v._make_html(), height=height + 10, alt="3D structure")
 
 
+def default_solute(species: list) -> int:
+    """Index of the solute a page starts with: paracetamol (solid well above the default temperatures), else
+    the first species with fusion data."""
+    names = [s.name for s in species]
+    if "paracetamol" in names:
+        return names.index("paracetamol")
+    return next((i for i, s in enumerate(species) if s.dh_fus and s.t_fus), 0)
+
+
 def queue_compute(name: str, **kw) -> None:
     lib = library()
     job_manager().submit(f"Compute {name}", lib.compute, name, **kw)
@@ -635,7 +644,7 @@ def page_solubility():
     c1, c2 = st.columns([1, 2])
     with c1:
         solute = st.selectbox("Solute", [s.name for s in all_sp],
-                              index=next((i for i, s in enumerate(all_sp) if s.dh_fus), 0))
+                              index=default_solute(all_sp))
         sp = lib.get(solute)
         dh = st.number_input("ΔH_fus (kJ/mol)", value=float(sp.dh_fus / 1000) if sp.dh_fus else 25.0, min_value=0.1,
                              key=f"sol_dh_{solute}")
@@ -737,7 +746,7 @@ def page_curves():
     c1, c2, c3 = st.columns([1.2, 1, 1])
     with c1:
         names = [s.name for s in solutes]
-        solute = st.selectbox("Solute", names, index=next((i for i, s in enumerate(solutes) if s.dh_fus and s.t_fus), 0),
+        solute = st.selectbox("Solute", names, index=default_solute(solutes),
                               key="cv_solute", format_func=lambda n: n if lib.get(n).dh_fus and lib.get(n).t_fus
                               else f"{n}  (no fusion data)")
         sp = lib.get(solute)
@@ -759,7 +768,7 @@ def page_curves():
             st.rerun()
     with c2:
         t0, t1 = st.slider("Temperature range (°C)", -20, 150, (0, 80), key="cv_range")
-        npts = st.slider("Points per curve", 5, 41, 17, key="cv_n")
+        npts = st.slider("Points per curve", 5, 41, 9 if DEMO else 17, key="cv_n")
         if t1 + 273.15 >= tm:
             st.warning("Range reaches T_m; above it the solute is liquid and SLE does not apply.")
     with c3:
@@ -773,7 +782,7 @@ def page_curves():
         cols = st.columns(2)
         for i, (g, names) in enumerate(groups.items()):
             with cols[i % 2]:
-                chosen += st.multiselect(g, names, default=names, key=f"cv_g_{i}")
+                chosen += st.multiselect(g, names, default=names[:2] if DEMO else names, key=f"cv_g_{i}")  # demo: quick first run
         custom = system_builder("cv", lib)
     systems = [s for s in ready if s.name in chosen]
     if custom is not None:
@@ -834,7 +843,7 @@ def nades_solute_panel(sysm: SolventSystem, T: float, lib: Library) -> None:
         return
     c1, c2, c3, c4 = st.columns(4)
     names = [s.name for s in cands]
-    solute = c1.selectbox("Solute", names, index=next((i for i, s in enumerate(cands) if s.dh_fus), 0), key="nd_sol")
+    solute = c1.selectbox("Solute", names, index=default_solute(cands), key="nd_sol")
     sp = lib.get(solute)
     dh = c2.number_input("ΔH_fus (kJ/mol)", value=float(sp.dh_fus / 1000) if sp.dh_fus else 25.0,
                          min_value=0.1, key=f"nd_dh_{solute}")
