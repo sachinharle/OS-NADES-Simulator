@@ -2,18 +2,13 @@
  "records": 894,
  "search_failed": {},
  "skipped": {
-  "solvent component not in the library": 126,
+  "solvent component not in the library": 105,
   "solute not in the library": 1243,
   "unsupported composition variable": 2,
   "several solid phases in the data set": 27,
   "solvent composition not fully specified": 3
  },
  "missing_components": {
-  "R-20": 5,
-  "1-hexanol": 3,
-  "isopentanol": 3,
-  "heptane": 3,
-  "THF": 2,
   "sodium chloride": 2,
   "potassium chloride": 2,
   "potassium sulfate": 2,
@@ -23,7 +18,12 @@
   "sodium dihydrogen phosphate": 2,
   "isobutyl acetate": 2,
   "2-oxepanone": 2,
-  "R-10": 2
+  "R-10": 2,
+  "carbon dioxide": 2,
+  "trichloroethene": 2,
+  "isopropyl myristate": 1,
+  "sodium bromide": 1,
+  "trihexyltetradecylphosphonium chloride": 1
  },
  "quality_control": {
   "duplicates_removed": 52,

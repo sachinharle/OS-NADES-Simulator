@@ -134,7 +134,7 @@ if DEMO:
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "
-         "area parameter refitted to 5877 measured solubilities of 32 solutes (×0.893): solubility is a little "
+         "area parameter refitted to 6119 measured solubilities of 32 solutes (×0.893): solubility is a little "
          "less over-predicted (typical error a factor of 2.4 instead of 2.5) and eutectics of aqueous mixtures "
          "come out closer, but gallic and vanillic acid, caffeine and paracetamol get somewhat worse. "
          "Results already shown are not recomputed when you switch.")
@@ -168,7 +168,7 @@ def solubility_accuracy(species, lib: Library) -> None:
         typical = ("factor of 2.5 (94% within a factor of 10), and solubility tends to be over-predicted. "
                    "Ranking solvents ")
     st.caption(
-        ":material/fact_check: **Expected accuracy:** against 5877 measured solubilities of 32 solutes the typical error is a "
+        ":material/fact_check: **Expected accuracy:** against 6119 measured solubilities of 32 solutes the typical error is a "
         + typical +
         "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
         f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")

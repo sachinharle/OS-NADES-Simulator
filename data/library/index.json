@@ -39,6 +39,26 @@
     "source": "orca",
     "t_fus": 183.9
   },
+  "1-hexanol": {
+    "charge": 0,
+    "conformers": [
+      "1-hexanol/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 14:42",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C6H14O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 102.17699999999999,
+    "multiplicity": 1,
+    "name": "1-hexanol",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCO",
+    "source": "orca",
+    "t_fus": null
+  },
   "1-octanol": {
     "charge": 0,
     "conformers": [
@@ -395,6 +415,26 @@
     "notes": "",
     "optimizer": "xtb",
     "smiles": "[Cl-]",
+    "source": "orca",
+    "t_fus": null
+  },
+  "chloroform": {
+    "charge": 0,
+    "conformers": [
+      "chloroform/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 14:41",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "CHCl3",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 119.37800000000001,
+    "multiplicity": 1,
+    "name": "chloroform",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "ClC(Cl)Cl",
     "source": "orca",
     "t_fus": null
   },
@@ -819,6 +859,26 @@
     "source": "orca",
     "t_fus": null
   },
+  "isopentanol": {
+    "charge": 0,
+    "conformers": [
+      "isopentanol/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 14:43",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C5H12O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 88.14999999999999,
+    "multiplicity": 1,
+    "name": "isopentanol",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CC(C)CCO",
+    "source": "orca",
+    "t_fus": null
+  },
   "ketoprofen": {
     "charge": 0,
     "conformers": [
@@ -996,6 +1056,26 @@
     "notes": "",
     "optimizer": "xtb",
     "smiles": "COC(C)=O",
+    "source": "orca",
+    "t_fus": null
+  },
+  "n-heptane": {
+    "charge": 0,
+    "conformers": [
+      "n-heptane/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 14:44",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C7H16",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 100.205,
+    "multiplicity": 1,
+    "name": "n-heptane",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCC",
     "source": "orca",
     "t_fus": null
   },
@@ -1277,6 +1357,26 @@
     "smiles": "CCCCCCCCCCCCCC(=O)O",
     "source": "orca",
     "t_fus": 327.03
+  },
+  "tetrahydrofuran": {
+    "charge": 0,
+    "conformers": [
+      "tetrahydrofuran/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 14:44",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C4H8O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 72.107,
+    "multiplicity": 1,
+    "name": "tetrahydrofuran",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "C1CCOC1",
+    "source": "orca",
+    "t_fus": null
   },
   "theophylline": {
     "charge": 0,

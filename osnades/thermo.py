@@ -146,7 +146,7 @@ PARAMETER_SETS = {
     "openCOSMORS24a": "openCOSMO-RS 24a (default)",
     "openCOSMORS24a_sol": "24a, solubility-tuned (experimental)",
 }
-_TUNED = {"openCOSMORS24a_sol": ("openCOSMORS24a", {"comb_sg_a_std": 37.158010})}
+_TUNED = {"openCOSMORS24a_sol": ("openCOSMORS24a", {"comb_sg_a_std": 37.150010})}
 
 
 def make_parameterization(name: str):

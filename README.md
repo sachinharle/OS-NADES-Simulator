@@ -18,10 +18,10 @@ SMILES / XYZ ──RDKit 3D──► GFN2-xTB opt (ORCA) ──► ORCA !COSMORS
   <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/docs/figures/eutectic_thymol_menthol.png" width="49%"
        alt="Predicted solid–liquid phase diagram of thymol + menthol with its eutectic at x = 0.39 and −1 °C">
   <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/benchmarks/figures/parity.png" width="49%"
-       alt="Predicted against measured solubility for 5877 ThermoML points, openCOSMO-RS next to the ideal solution">
+       alt="Predicted against measured solubility for 6119 ThermoML points, openCOSMO-RS next to the ideal solution">
 </p>
 <p align="center"><sub>Left: predicted phase diagram of the hydrophobic eutectic solvent thymol + menthol.
-Right: predicted against measured solubility for 5877 points from NIST ThermoML (dashed lines: a factor of 10);
+Right: predicted against measured solubility for 6119 points from NIST ThermoML (dashed lines: a factor of 10);
 see <a href="#accuracy">Accuracy</a>.</sub></p>
 
 ## Quick start
@@ -207,26 +207,26 @@ values come from `fsolve` applied to `|f(x)|`, so they are not converged roots.
 ## Accuracy
 
 [benchmarks/REPORT.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/REPORT.md) compares predictions with every matching experimental
-solubility data set in the NIST/TRC ThermoML Archive (5877 points, 126 papers, 32 solutes: drugs such as
+solubility data set in the NIST/TRC ThermoML Archive (6119 points, 126 papers, 32 solutes: drugs such as
 ibuprofen, naproxen, ketoprofen, indomethacin, mefenamic acid, aspirin, paracetamol, phenacetin, caffeine,
 theophylline and sulfadiazine; organic acids such as benzoic, salicylic, succinic, adipic, glutaric, gallic,
 vanillic, syringic and cinnamic acid; dodecanoic and octadecanoic acid; coumarin; water, C1–C4 alcohols, acetone, acetonitrile, ethyl acetate, DMF,
-dioxane, acetic acid, methyl acetate, cyclohexanone, isobutanol, 1-pentanol, cyclohexanol, n-hexane, cyclohexane,
-toluene and their mixtures):
+dioxane, acetic acid, methyl acetate, cyclohexanone, isobutanol, isopentanol, 1-pentanol, 1-hexanol, cyclohexanol, THF,
+chloroform, n-hexane, n-heptane, cyclohexane, toluene and their mixtures):
 
 * typical error a factor of 2.5 (mean |log₁₀ x_pred/x_exp| = 0.40); 94% of points within a factor of 10;
-  the ideal solution with the same fusion data is off by a factor of 4.0 (AAD 0.60);
-* after removing each solute's constant offset, which comes from its fusion data, the error is a factor of 1.9;
-* ranking of pure solvents for one solute is moderate (median Spearman ρ 0.40, 0.50 where the measured
+  the ideal solution with the same fusion data is off by a factor of 3.9 (AAD 0.59);
+* after removing each solute's constant offset, which comes from its fusion data, the error is a factor of 2.0;
+* ranking of pure solvents for one solute is moderate (median Spearman ρ 0.40, 0.47 where the measured
   solubilities span at least a factor of 3): solvents within a factor of ~1.5 of each other (the alcohols)
-  are often mis-ordered, acetone comes out ×2.4 and acetonitrile ×1.6 too good, and the non-polar solvents
-  too poor (n-hexane ×3.4, cyclohexane ×6, toluene ×20); acetic acid, methyl acetate, cyclohexanone,
-  cyclohexanol, isobutanol and 1-pentanol are within a factor of 2;
-* solubility is over-predicted on average (bias +0.25 log units), most for oxalic acid, coumarin (×8), caffeine (×6),
+  are often mis-ordered, acetone comes out ×2.5 and acetonitrile ×1.6 too good, and the non-polar solvents
+  too poor (chloroform ×2.2, n-hexane ×3.1, cyclohexane ×5, n-heptane ×11, toluene ×18); acetic acid, methyl acetate,
+  cyclohexanone, cyclohexanol, THF and the C4–C6 alcohols are within a factor of 2;
+* solubility is over-predicted on average (bias +0.23 log units), most for oxalic acid, coumarin (×8), caffeine (×6),
   ketoprofen (×5.4, mainly in aqueous mixtures) and betaine; gallic and citric acid are under-predicted.
   Their fusion data were checked: the errors depend on the solvent, so they come from the model;
-* data sets with a solvent missing from the library were skipped (126 data sets; most often
-  chloroform, 1-hexanol, isopentanol and heptane), and one implausible data set (citric acid in toluene, 160× above ideal) is excluded;
+* data sets with a solvent missing from the library were skipped (105 data sets; most often
+  inorganic salts and diethylene glycol), and one implausible data set (citric acid in toluene, 160× above ideal) is excluded;
 * solubility **in** NADES is not covered: ThermoML has no DES solubility data for the library compounds.
 
 Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
@@ -271,7 +271,7 @@ Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
 The sidebar's **Parameter set** (CLI: `--parameterization openCOSMORS24a_sol`) offers openCOSMO-RS 24a with
 its combinatorial area parameter refitted to the solubility benchmark (×0.893, fitted on all 32 solutes and
 checked on solutes left out of the fit). The gain is modest: solubility error a factor of 2.4 instead of 2.5
-(AAD 0.388, bias +0.21, 94% within a factor of 10) and eutectic liquidus 11.9 K instead of 12.5 K off, most
+(AAD 0.388, bias +0.20, 94% within a factor of 10) and eutectic liquidus 11.9 K instead of 12.5 K off, most
 for aqueous mixtures; ketoprofen improves most, while gallic and vanillic acid, caffeine and paracetamol get
 somewhat worse. 24a stays the default. A first fit on 14 solutes (×0.745) did not hold up on the 15 solutes
 added later, and refitting all five activity-coefficient parameters over-fitted; neither is offered. No single parameter
