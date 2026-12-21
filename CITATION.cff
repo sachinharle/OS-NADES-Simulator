@@ -6,6 +6,9 @@ authors:
   - family-names: Harle
     given-names: Sachin
     alias: sachinharle
+    orcid: "https://orcid.org/0000-0001-5572-4047"
+    affiliation: "MIT World Peace University"
+    website: "https://sachinharle.github.io"
 repository-code: "https://github.com/sachinharle/OS-NADES-Simulator"
 version: 0.1.6
 doi: 10.5281/zenodo.25402594

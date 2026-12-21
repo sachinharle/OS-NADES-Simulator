@@ -1,6 +1,6 @@
 # EutecticSolvent · OS-NADES Simulator
 
-[![Open the online demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://os-nades.streamlit.app) [![PyPI](https://img.shields.io/pypi/v/osnades)](https://pypi.org/project/osnades/) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE)
+[![Open the online demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://os-nades.streamlit.app) [![PyPI](https://img.shields.io/pypi/v/osnades)](https://pypi.org/project/osnades/) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE) [![Website: sachinharle.github.io](https://img.shields.io/badge/website-sachinharle.github.io-0b7a72)](https://sachinharle.github.io)
 
 Computing the solubility and mole fractions of components in complex (deep eutectic) solvents.
 
@@ -351,6 +351,10 @@ This DOI always points to the latest version; each release also has its own DOI 
 [10.5281/zenodo.25420368](https://doi.org/10.5281/zenodo.25420368), v0.1.0:
 [10.5281/zenodo.25402595](https://doi.org/10.5281/zenodo.25402595)). GitHub's "Cite this repository"
 button gives BibTeX and APA formats.
+
+## Author
+
+OS-NADES Simulator is written by [Sachin Harle](https://sachinharle.github.io) (MIT World Peace University, Pune; ORCID [0000-0001-5572-4047](https://orcid.org/0000-0001-5572-4047)). More of my software, publications and contact details are on my website, [sachinharle.github.io](https://sachinharle.github.io).
 
 ## License
 
