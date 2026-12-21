@@ -1,7 +1,8 @@
 # Hand-transcribed numerical SLE tables (no values read from figures). Sources: Abranches et al., Chem. Commun. 2019,
 # ESI Table S1 and Table 1; Alhadid et al., Cryst. Growth Des. 2021, SI Tables S1-S2 (cocrystal region x_thymol
 # 0.33-0.75 left out); Martins et al., ACS Sustainable Chem. Eng. 2018, SI Tables S1-S2; Martins et al., Eur. J.
-# Pharm. Sci. 2021, supplementary Table S1. Pure-component end points left out. x_A = mole fraction of A.
+# Pharm. Sci. 2021, supplementary Table S1; Schaeffer et al., Green Chem. 2020, ESI Table S6. Pure-component end
+# points left out. x_A = mole fraction of A (the alphabetically first component).
 doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1039/C9CC04846D,menthol,thymol,0.463,265.4,,liquidus,thymol,Abranches2019_S1
 10.1039/C9CC04846D,menthol,thymol,0.398,278.3,,liquidus,thymol,Abranches2019_S1
@@ -85,3 +86,186 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.ejps.2020.105583,paracetamol,thymol,0.2,401.7,0.6,liquidus,paracetamol,Martins2021_paracetamol
 10.1016/j.ejps.2020.105583,paracetamol,thymol,0.16,348.0,0.6,liquidus,paracetamol,Martins2021_paracetamol
 10.1016/j.ejps.2020.105583,paracetamol,thymol,0.1,324.5,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.84,301.09,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.8,295.81,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.69,285.87,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.61,275.8,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.56,265.57,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.53,267.57,0.1,liquidus,octanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.5,268.65,0.1,liquidus,octanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.4,273.22,0.1,liquidus,octanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.3,277.54,0.1,liquidus,octanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.2,281.42,0.1,liquidus,octanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.1,284.76,0.1,liquidus,octanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.1,306.18,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.15,303.47,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.2,296.83,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.25,289.49,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.31,291.54,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.4,296.17,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.5,301.12,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.6,306.65,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.7,308.19,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.8,312.62,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.9,315.27,0.1,liquidus,dodecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.9,306.35,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.8,296.17,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.7,303.76,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.6,310.93,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.5,314.17,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.4,317.1,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.3,319.74,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.2,322.84,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.1,324.97,0.1,liquidus,tetradecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.1,308.53,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.2,308.61,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.3,317.07,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.4,322.82,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.5,325.36,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.59,327.3,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.7,329.91,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.8,332.2,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.9,333.43,0.1,liquidus,hexadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.9,308.6,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.8,316.14,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.7,322.99,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.6,330.76,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.5,332.85,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.4,335.17,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.31,336.77,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.2,338.68,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.1,340.88,0.1,liquidus,octadecanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.09,318.49,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.2,312.05,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.3,302.51,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.4,296.95,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.5,284.16,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.59,274.98,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.7,275.45,0.1,liquidus,octanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.8,280.16,0.1,liquidus,octanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.9,285.13,0.1,liquidus,octanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.1,318.22,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.21,311.6,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.3,306.96,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.4,303.22,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.45,301.54,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.6,304.76,0.1,liquidus,dodecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.7,309.36,0.1,liquidus,dodecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.8,311.51,0.1,liquidus,dodecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.9,314.17,0.1,liquidus,dodecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.1,318.44,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.2,312.3,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.3,309.05,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.35,309.05,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.4,312.14,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.5,313.95,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.6,317.42,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.7,319.51,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.8,322.41,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.9,325.83,0.1,liquidus,tetradecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.1,317.7,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.2,311.83,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.3,318.25,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.4,320.48,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.5,324.31,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.6,327.45,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.7,329.0,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.79,331.72,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.89,334.1,0.1,liquidus,hexadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.1,316.71,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.2,322.48,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.3,325.51,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.4,329.42,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.5,332.62,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.6,334.71,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.7,337.45,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.8,339.37,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.9,341.05,0.1,liquidus,octadecanoic acid,Martins2018_S2
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.88,402.2,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.8,396.7,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.7,389.7,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.6,383.6,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.5,378.2,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.4,368.6,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.3,351.9,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.2,333.7,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.1,338.2,0.6,liquidus,coumarin,Martins2021_aspirin_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.1,342.0,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.21,338.8,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.3,330.7,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.41,325.7,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.5,326.1,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.59,328.9,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.7,331.5,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.8,334.4,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.9,338.7,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.12,366.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.2,365.4,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.3,361.7,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.41,354.4,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.5,350.0,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.6,344.7,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.7,334.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.8,335.6,0.6,liquidus,coumarin,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.9,339.0,0.6,liquidus,coumarin,Martins2021_ketoprofen_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.09,336.5,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.2,323.3,0.1,liquidus,lidocaine,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.2,323.1,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.3,315.4,0.1,liquidus,lidocaine,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.4,313.7,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.41,313.2,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.5,301.9,0.1,liquidus,coumarin,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.6,314.3,0.6,liquidus,coumarin,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.7,319.4,0.1,liquidus,coumarin,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.8,329.3,0.1,liquidus,coumarin,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.9,339.5,0.6,liquidus,coumarin,Martins2021_lidocaine_coumarin
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.9,335.6,0.6,liquidus,lidocaine,Martins2021_lidocaine_thymol
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.8,323.7,0.1,liquidus,lidocaine,Martins2021_lidocaine_thymol
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.7,322.6,0.1,liquidus,lidocaine,Martins2021_lidocaine_thymol
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.2,310.4,0.1,liquidus,thymol,Martins2021_lidocaine_thymol
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.1,438.3,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.2,434.2,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.3,428.4,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.4,422.5,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.5,409.4,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.6,400.4,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.7,386.0,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.8,374.0,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.9,339.5,0.6,liquidus,coumarin,Martins2021_paracetamol_coumarin
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.1,340.3,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.2,339.3,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.3,338.5,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.39,337.3,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.5,336.1,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.6,405.7,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.7,458.0,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.8,501.9,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.9,551.3,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.1,323.92,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.2,321.98,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.3,313.77,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.4,303.33,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.5,279.62,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.6,264.87,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.7,260.0,0.1,liquidus,thymol,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.8,276.24,0.1,liquidus,thymol,Schaeffer2020_S6
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.9,312.55,0.1,liquidus,thymol,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.1,324.65,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.2,322.9,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.3,313.78,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.4,304.34,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.5,284.08,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.6,261.78,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.7,280.02,0.1,liquidus,decanoic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.8,289.48,0.1,liquidus,decanoic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.9,298.25,0.1,liquidus,decanoic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.9,318.55,1.2,liquidus,3-phenylpropionic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.8,309.54,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.7,301.38,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.6,295.78,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.55,291.47,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.5,288.65,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.4,288.09,0.1,liquidus,decanoic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.3,293.17,0.1,liquidus,decanoic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.2,296.38,0.1,liquidus,decanoic acid,Schaeffer2020_S6
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.1,300.44,0.1,liquidus,decanoic acid,Schaeffer2020_S6

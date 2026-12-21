@@ -1,25 +1,25 @@
 {
- "records": 864,
+ "records": 924,
  "skipped": {
-  "component not in the library": 296,
-  "crystal phase is not one pure component": 8,
+  "component not in the library": 438,
+  "crystal phase is not one pure component": 13,
   "unsupported composition": 2
  },
  "missing_components": {
-  "stearic acid": 4,
-  "myristic acid": 4,
+  "linoleic acid": 4,
+  "lunac O-CA": 4,
   "p-toluic acid": 3,
   "N,N-diethylethanolammonium chloride": 3,
   "methyltriphenylphosphonium bromide": 3,
   "dynasan 116": 3,
-  "palmitic acid": 3,
   "2-nitrobenzoic acid": 2,
   "4-carboxyphenol": 2,
   "m-toluic acid": 2,
-  "1-decanol": 2,
-  "benzyl alcohol": 2,
-  "phenol": 2,
-  "choline acetate": 2,
-  "tetramethylammonium chloride": 2
+  "1-ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide": 2,
+  "1-butyl-3-methylimidazolium triflate": 2,
+  "1-butyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide": 2,
+  "tetradecanol": 2,
+  "cetanol": 2,
+  "octadecane": 2
  }
 }

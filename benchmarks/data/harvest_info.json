@@ -1,29 +1,29 @@
 {
- "records": 834,
+ "records": 894,
  "search_failed": {},
  "skipped": {
-  "solvent component not in the library": 115,
-  "solute not in the library": 1244,
+  "solvent component not in the library": 126,
+  "solute not in the library": 1243,
   "unsupported composition variable": 2,
   "several solid phases in the data set": 27,
   "solvent composition not fully specified": 3
  },
  "missing_components": {
   "R-20": 5,
+  "1-hexanol": 3,
+  "isopentanol": 3,
+  "heptane": 3,
   "THF": 2,
   "sodium chloride": 2,
   "potassium chloride": 2,
   "potassium sulfate": 2,
   "sodium sulfate": 2,
   "diethylene glycol": 2,
-  "1-hexanol": 2,
   "amyl acetate": 2,
   "sodium dihydrogen phosphate": 2,
   "isobutyl acetate": 2,
-  "isopentanol": 2,
   "2-oxepanone": 2,
-  "R-10": 2,
-  "heptane": 2
+  "R-10": 2
  },
  "quality_control": {
   "duplicates_removed": 52,

@@ -4,28 +4,28 @@ Predicted solid solubilities (openCOSMO-RS 24a, library σ-surfaces and fusion d
 
 ## Headline
 
-* **5655 data points** from **122 papers**, 834 solute–solvent systems, 29 solutes, 273–423 K.
-* Typical error (mean |log₁₀ x_pred/x_exp|): **0.40**, i.e. a factor of **2.5**; RMSE 0.54 log units; mean bias +0.24.
+* **5877 data points** from **126 papers**, 852 solute–solvent systems, 32 solutes, 273–423 K.
+* Typical error (mean |log₁₀ x_pred/x_exp|): **0.40**, i.e. a factor of **2.5**; RMSE 0.54 log units; mean bias +0.25.
 * **51%** of points are within a factor of 2, **94%** within a factor of 10.
-* The ideal-solution model (γ = 1, same fusion data) has AAD 0.61; openCOSMO-RS is closer than ideal for **52%** of points.
+* The ideal-solution model (γ = 1, same fusion data) has AAD 0.60; openCOSMO-RS is closer than ideal for **51%** of points.
 * Removing each solute's constant offset (an error in its fusion data shifts all its solvents equally) leaves AAD **0.29** (factor 1.9): this is the error of the activity-coefficient model itself, i.e. how well it ranks and scales solvents for one solute.
-* Ranking of pure solvents for a given solute (what screening needs): median Spearman ρ = **0.40** over 236 solute/temperature groups with ≥ 4 solvents; **0.46** for the 170 groups whose measured solubilities span at least a factor of 3. Solvents within a factor of ~1.5 of each other (e.g. the C1–C4 alcohols) are often mis-ordered.
+* Ranking of pure solvents for a given solute (what screening needs): median Spearman ρ = **0.40** over 254 solute/temperature groups with ≥ 4 solvents; **0.50** for the 179 groups whose measured solubilities span at least a factor of 3. Solvents within a factor of ~1.5 of each other (e.g. the C1–C4 alcohols) are often mis-ordered.
 
 
 ## What is and is not covered
 
 * **No deep eutectic solvent was benchmarked.** ThermoML holds no solubility data of the library's compounds in choline chloride (or other) NADES: the one DES paper it lists for paracetamol (doi:10.1016/j.fluid.2018.01.017) is archived with its water data only. NADES predictions remain unvalidated by this benchmark; the known COSMO-RS over-stabilisation of salts (see README) applies.
-* No binary eutectic (two solid-formers) data matched: the measured partners of thymol, menthol and decanoic acid in ThermoML are not in the library.
-* Coverage is limited by the library: data sets of the benchmarked solutes were skipped when a solvent component was missing. Most frequent missing components (number of papers with data that adding them would unlock): R-20 (5), THF (2), sodium chloride (2), potassium chloride (2), potassium sulfate (2), sodium sulfate (2), diethylene glycol (2), 1-hexanol (2), amyl acetate (2), sodium dihydrogen phosphate (2).
-* Data per solute are uneven (adipic acid 824, benzoic acid 681, succinic acid 679, glutaric acid 354, betaine 271, salicylic acid 259, malic acid 249, indomethacin 225, naproxen 186, paraCoumaric_acid 183, sulfadiazine 173, citric acid 164, syringic acid 150, paracetamol 133, ibuprofen 131, theophylline 126, ketoprofen 125, vanillic acid 124, gallic acid 123, cinnamic acid 66, phenacetin 66, benzocaine 65, salicylamide 54, mefenamic acid 50, thymol 48, aspirin 43, urea 36, caffeine 35, oxalic acid 32 points); a few mixed-solvent studies contribute most points for betaine, malic and citric acid.
+* Phase diagrams of two solid-formers (eutectics, including the type V thymol, menthol and fatty acid systems) are scored separately in [EUTECTICS.md](EUTECTICS.md).
+* Coverage is limited by the library: data sets of the benchmarked solutes were skipped when a solvent component was missing. Most frequent missing components (number of papers with data that adding them would unlock): R-20 (5), 1-hexanol (3), isopentanol (3), heptane (3), THF (2), sodium chloride (2), potassium chloride (2), potassium sulfate (2), sodium sulfate (2), diethylene glycol (2).
+* Data per solute are uneven (adipic acid 824, benzoic acid 681, succinic acid 679, glutaric acid 354, betaine 271, salicylic acid 259, malic acid 249, indomethacin 225, naproxen 186, paraCoumaric_acid 183, sulfadiazine 173, citric acid 164, syringic acid 150, paracetamol 133, dodecanoic acid 133, ibuprofen 131, theophylline 126, ketoprofen 125, vanillic acid 124, gallic acid 123, cinnamic acid 66, phenacetin 66, benzocaine 65, salicylamide 54, coumarin 53, mefenamic acid 50, thymol 48, aspirin 43, urea 36, octadecanoic acid 36, caffeine 35, oxalic acid 32 points); a few mixed-solvent studies contribute most points for betaine, malic and citric acid.
 
 ## By solvent type
 
 | group | points | papers | systems | bias (log₁₀) | AAD (log₁₀) | RMSE (log₁₀) | within ×2 | within ×10 | ideal AAD | better than ideal |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| pure organic solvent | 2081 | 76 | 188 | +0.20 | 0.41 | 0.57 | 52% | 92% | 0.44 | 42% |
+| pure organic solvent | 2267 | 79 | 203 | +0.22 | 0.42 | 0.57 | 52% | 91% | 0.45 | 42% |
 | water | 380 | 50 | 20 | +0.09 | 0.55 | 0.73 | 45% | 86% | 1.52 | 92% |
-| organic mixtures | 1783 | 21 | 293 | +0.31 | 0.36 | 0.45 | 51% | 98% | 0.26 | 35% |
+| organic mixtures | 1819 | 22 | 296 | +0.31 | 0.35 | 0.44 | 52% | 98% | 0.26 | 35% |
 | aqueous mixtures | 1411 | 30 | 333 | +0.25 | 0.39 | 0.52 | 53% | 93% | 1.04 | 77% |
 
 ## By solute
@@ -38,8 +38,10 @@ Predicted solid solubilities (openCOSMO-RS 24a, library σ-surfaces and fusion d
 | paraCoumaric_acid | 183 | 3 | 19 | -0.01 | 0.18 | 0.27 | 79% | 100% | 0.66 | 86% |
 | glutaric acid | 354 | 8 | 37 | +0.18 | 0.18 | 0.26 | 86% | 99% | 0.16 | 20% |
 | ibuprofen | 131 | 5 | 37 | +0.20 | 0.20 | 0.24 | 86% | 100% | 0.53 | 23% |
+| octadecanoic acid | 36 | 1 | 3 | +0.23 | 0.23 | 0.32 | 75% | 100% | 0.08 | 25% |
 | vanillic acid | 124 | 2 | 17 | -0.15 | 0.24 | 0.29 | 63% | 100% | 0.61 | 73% |
 | aspirin | 43 | 1 | 4 | +0.26 | 0.26 | 0.33 | 65% | 100% | 0.08 | 16% |
+| dodecanoic acid | 133 | 2 | 9 | +0.22 | 0.27 | 0.34 | 62% | 100% | 0.18 | 11% |
 | cinnamic acid | 66 | 1 | 6 | +0.27 | 0.27 | 0.28 | 58% | 100% | 0.15 | 17% |
 | phenacetin | 66 | 1 | 6 | +0.28 | 0.28 | 0.34 | 67% | 100% | 0.27 | 47% |
 | syringic acid | 150 | 2 | 17 | +0.09 | 0.29 | 0.47 | 72% | 93% | 0.48 | 70% |
@@ -59,6 +61,7 @@ Predicted solid solubilities (openCOSMO-RS 24a, library σ-surfaces and fusion d
 | sulfadiazine | 173 | 4 | 35 | +0.46 | 0.64 | 0.86 | 29% | 80% | 0.79 | 57% |
 | ketoprofen | 125 | 2 | 25 | +0.73 | 0.74 | 0.77 | 1% | 86% | 2.30 | 82% |
 | mefenamic acid | 50 | 2 | 8 | -0.19 | 0.84 | 1.04 | 0% | 70% | 0.44 | 14% |
+| coumarin | 53 | 1 | 6 | +0.92 | 0.92 | 0.99 | 8% | 43% | 1.24 | 100% |
 | caffeine | 35 | 2 | 6 | +0.78 | 0.94 | 1.05 | 14% | 46% | 1.13 | 49% |
 | oxalic acid | 32 | 1 | 4 | +1.01 | 1.01 | 1.13 | 3% | 50% | 0.42 | 9% |
 
@@ -74,8 +77,10 @@ Log₁₀ errors: AAD 0.30 = factor 2, 1.0 = factor 10. *Bias* > 0: over-predict
 | paraCoumaric_acid | 34.30 | 494.3 | -0.01 | doi:10.1021/acs.jced.6b00361 – Measurement and Correlation of the Solubility of p-Coumaric Acid in Nine Pure a |
 | glutaric acid | 20.90 | 371.0 | +0.18 | NIST (Acree, 1991) (via Cheméo) |
 | ibuprofen | 26.65 | 348.0 | +0.20 | NIST (Gracin and Rasmuson, 2002) (via Cheméo) |
+| octadecanoic acid | 61.36 | 343.7 | +0.23 | Pontes et al., Fluid Phase Equilib. 2017 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.10 |
 | vanillic acid | 32.80 | 484.9 | -0.15 | doi:10.1021/acs.jced.5b00619 – Measurement and Correlation of the Solubility of Vanillic Acid in Eight Pure an |
 | aspirin | 31.01 | 412.7 | +0.26 | NIST (Perlovich and Bauer-Brandl, 2001) (via Cheméo) |
+| dodecanoic acid | 37.83 | 317.5 | +0.22 | Pontes et al., Fluid Phase Equilib. 2017 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.10 |
 | cinnamic acid | 22.60 | 404.8 | +0.27 | NIST (Sharma, Jamwal, et al., 2004) (via Cheméo) |
 | phenacetin | 30.00 | 409.6 | +0.28 | NIST (Vecchio and Tomassetti, 2009) (via Cheméo) |
 | syringic acid | 33.70 | 480.3 | +0.09 | NIST (Queimada, Mota, et al., 2009) (via Cheméo) |
@@ -95,6 +100,7 @@ Log₁₀ errors: AAD 0.30 = factor 2, 1.0 = factor 10. *Bias* > 0: over-predict
 | sulfadiazine | 44.30 | 532.7 | +0.46 | NIST (Martínez, Ávila, et al., 2003) (via Cheméo) |
 | ketoprofen | 28.23 | 367.4 | +0.73 | NIST (Espitalier, Biscans, et al., 1995) (via Cheméo) |
 | mefenamic acid | 38.25 | 503.6 | -0.19 | NIST (Romero, Bustamante, et al., 2004) (via Cheméo) |
+| coumarin | 18.63 | 342.3 | +0.92 | Matos et al., J. Phys. Chem. B 2009, doi:10.1021/jp9026942 (as compiled by Teixeira et al., Ind. Eng. Chem. Re |
 | caffeine | 19.44 | 509.1 | +0.78 | doi:10.1021/acs.jced.7b00065 – Measurement and Correlation of Solubility of Theobromine, Theophylline, and Caf |
 | oxalic acid | 26.24 | 464.4 | +1.01 | NIST (Wilhoit and Shiao, 1964, 2); ΔH_fus estimated from T_m (Walden's rule, ΔS_fus = 56.5 J/mol/K) (via Chemé |
 
@@ -134,26 +140,26 @@ Mean log₁₀ error per solvent after subtracting each solute's mean error, so 
 | solvent | solutes | points | mean centred error | factor |
 |---|---:|---:|---:|---:|
 | DMF | 1 | 6 | +0.74 | ×5.51 |
-| acetone | 18 | 242 | +0.41 | ×2.55 |
+| acetone | 19 | 259 | +0.38 | ×2.41 |
 | ethyl acetate | 18 | 190 | +0.31 | ×2.03 |
-| 2-propanol | 18 | 173 | +0.23 | ×1.71 |
 | acetonitrile | 7 | 42 | +0.21 | ×1.63 |
+| 2-propanol | 20 | 198 | +0.21 | ×1.61 |
 | cyclohexanone | 3 | 98 | +0.19 | ×1.55 |
 | methyl acetate | 3 | 26 | +0.15 | ×1.42 |
-| ethanol | 26 | 319 | +0.04 | ×1.11 |
+| ethanol | 28 | 339 | +0.04 | ×1.11 |
 | 1-octanol | 1 | 5 | +0.01 | ×1.03 |
-| methanol | 21 | 198 | +0.00 | ×1.01 |
-| 1-propanol | 19 | 164 | -0.02 | ×0.95 |
+| methanol | 23 | 218 | +0.00 | ×1.01 |
+| 1-propanol | 21 | 201 | -0.02 | ×0.96 |
 | water | 20 | 380 | -0.05 | ×0.88 |
 | dioxane | 2 | 14 | -0.07 | ×0.86 |
-| 1-butanol | 16 | 188 | -0.09 | ×0.82 |
+| 1-butanol | 17 | 199 | -0.08 | ×0.83 |
 | cyclohexanol | 2 | 33 | -0.17 | ×0.67 |
-| isobutanol | 6 | 60 | -0.22 | ×0.60 |
+| isobutanol | 7 | 71 | -0.19 | ×0.65 |
+| 1-pentanol | 5 | 53 | -0.24 | ×0.58 |
 | acetic acid | 7 | 141 | -0.29 | ×0.51 |
-| 1-pentanol | 4 | 42 | -0.30 | ×0.50 |
+| n-hexane | 6 | 43 | -0.53 | ×0.29 |
 | ethylene glycol | 3 | 11 | -0.63 | ×0.24 |
-| cyclohexane | 5 | 41 | -0.95 | ×0.11 |
-| n-hexane | 4 | 17 | -1.08 | ×0.08 |
+| cyclohexane | 6 | 49 | -0.77 | ×0.17 |
 | toluene | 4 | 71 | -1.31 | ×0.05 |
 
 ## Largest systematic deviations (mean log₁₀ error per solute + solvent family)
@@ -272,6 +278,24 @@ Mean log₁₀ error per solvent after subtracting each solute's mean error, so 
 | citric acid | 325 | 7 | 0.36 |
 | citric acid | 330 | 7 | 0.32 |
 | citric acid | 335 | 7 | 0.32 |
+| coumarin | 280 | 5 | 0.70 |
+| coumarin | 285 | 6 | 0.83 |
+| coumarin | 290 | 6 | 0.83 |
+| coumarin | 295 | 6 | 0.83 |
+| coumarin | 300 | 6 | 0.83 |
+| coumarin | 305 | 6 | 0.83 |
+| coumarin | 310 | 6 | 0.83 |
+| coumarin | 315 | 6 | 0.83 |
+| coumarin | 320 | 6 | 0.83 |
+| dodecanoic acid | 275 | 6 | -0.26 |
+| dodecanoic acid | 280 | 8 | 0.19 |
+| dodecanoic acid | 285 | 9 | -0.12 |
+| dodecanoic acid | 290 | 9 | -0.32 |
+| dodecanoic acid | 295 | 9 | -0.32 |
+| dodecanoic acid | 300 | 9 | -0.27 |
+| dodecanoic acid | 305 | 9 | -0.57 |
+| dodecanoic acid | 310 | 4 | -0.80 |
+| dodecanoic acid | 315 | 4 | 0.00 |
 | gallic acid | 300 | 4 | 0.40 |
 | gallic acid | 305 | 4 | 0.40 |
 | gallic acid | 310 | 4 | 0.40 |
@@ -429,8 +453,8 @@ Mean log₁₀ error per solvent after subtracting each solute's mean error, so 
 
 ## Data and method
 
-* Source: NIST/TRC ThermoML Archive, searched by InChIKey for 29 library solids (T_m ≥ 285 K); 834 records read. Points were kept when the measured property is the liquid-phase amount of a component coexisting with its own crystal, all other components are in the library, and the solvent composition is fully specified. Mass fractions and molalities were converted to mole fractions; mixed-solvent compositions on a solute-free basis.
-* Skipped data sets (counts of points/sets): solvent component not in the library: 115, solute not in the library: 1244, unsupported composition variable: 2, several solid phases in the data set: 27, solvent composition not fully specified: 3.
+* Source: NIST/TRC ThermoML Archive, searched by InChIKey for 32 library solids (T_m ≥ 285 K); 894 records read. Points were kept when the measured property is the liquid-phase amount of a component coexisting with its own crystal, all other components are in the library, and the solvent composition is fully specified. Mass fractions and molalities were converted to mole fractions; mixed-solvent compositions on a solute-free basis.
+* Skipped data sets (counts of points/sets): solvent component not in the library: 126, solute not in the library: 1243, unsupported composition variable: 2, several solid phases in the data set: 27, solvent composition not fully specified: 3.
 * Excluded by hand: 10.1021/je101167z citric acid in toluene (19 points: x = 0.057–0.09, 160× the ideal solubility: a triacid cannot be more soluble in toluene than ideal (citric acid is practically insoluble in aromatic hydrocarbons); the same paper's other solvents are kept).
 * 0 points could not be predicted (solver did not converge) and are excluded from the statistics.
 * Choline chloride is a formula unit in the data and two COSMO species (choline⁺, Cl⁻) in the model; predictions are converted to formula units before comparison.
@@ -462,36 +486,40 @@ Mean log₁₀ error per solvent after subtracting each solute's mean error, so 
 | [10.1021/acs.jced.5b00746](https://doi.org/10.1021/acs.jced.5b00746) | 2016 | 81 | aspirin, benzoic acid | Solubility of Benzoic Acid and Aspirin in Pure Solvents Using Focused Beam Reflective Measurement |
 | [10.1016/j.fluid.2015.03.046](https://doi.org/10.1016/j.fluid.2015.03.046) | 2015 | 80 | sulfadiazine | Solubility temperature dependence and preferential solvation of sulfadiazine in 1,4-dioxane + water co-solvent mixtures |
 | [10.1016/j.fluid.2011.09.033](https://doi.org/10.1016/j.fluid.2011.09.033) | 2012 | 70 | citric acid, malic acid | Solubility of citric, malonic, and malic acids in different solvents from 303.2 to  333.2 K |
-| [10.1021/acs.jced.5b00814](https://doi.org/10.1021/acs.jced.5b00814) | 2016 | 66 | cinnamic acid | Solid Liquid Phase Equilibrium of trans-Cinnamic Acid in Several Alcohols: Measurements and Thermodynamic Modeling |
+| [10.1021/je800739y](https://doi.org/10.1021/je800739y) | 2009 | 67 | dodecanoic acid | Solubilities of Lauric Acid in n-Hexane, Acetone, Propanol, 2-Propanol, 1-Bromopropane, and Trichloroethylene from (279.0 to 315.3) K |
 | [10.1021/je700209v](https://doi.org/10.1021/je700209v) | 2007 | 66 | phenacetin | Solubility of Phenacetinum in Methanol, Ethanol, 1-Propanol, 1-Butanol, 1-Pentanol, Tetrahydrofuran, Ethyl Acetate, and Benzene between 282.65 K and 333.70 K |
+| [10.1021/je500222s](https://doi.org/10.1021/je500222s) | 2014 | 66 | dodecanoic acid | Determination and Correlation of Solubilities of Lauric Acid in Eight Alcohols |
+| [10.1021/acs.jced.5b00814](https://doi.org/10.1021/acs.jced.5b00814) | 2016 | 66 | cinnamic acid | Solid Liquid Phase Equilibrium of trans-Cinnamic Acid in Several Alcohols: Measurements and Thermodynamic Modeling |
+| [10.1021/je9002866](https://doi.org/10.1021/je9002866) | 2010 | 65 | ketoprofen | Solution Thermodynamics of Ketoprofen in Ethanol + Water Cosolvent Mixtures |
 | [10.1021/acs.jced.6b00037](https://doi.org/10.1021/acs.jced.6b00037) | 2016 | 65 | benzocaine | Solubility of Ethyl p-Aminobenzoate in Six Alcohols within (283.15 to 327.15) K |
 | [10.1016/j.fluid.2011.11.001](https://doi.org/10.1016/j.fluid.2011.11.001) | 2012 | 65 | indomethacin | Solution thermodynamics of indomethacin in propylene glycol + water mixtures |
-| [10.1021/je9002866](https://doi.org/10.1021/je9002866) | 2010 | 65 | ketoprofen | Solution Thermodynamics of Ketoprofen in Ethanol + Water Cosolvent Mixtures |
 | [10.1021/je100255z](https://doi.org/10.1021/je100255z) | 2010 | 64 | ibuprofen | Solubilities of Ibuprofen in Different Pure Solvents |
-| [10.1016/j.fluid.2010.03.031](https://doi.org/10.1016/j.fluid.2010.03.031) | 2010 | 60 | ketoprofen | Thermodynamic analysis of the solubility of ketoprofen in some propylene glycol + water cosolvent mixtures |
 | [10.1016/j.jct.2012.06.022](https://doi.org/10.1016/j.jct.2012.06.022) | 2012 | 60 | gallic acid | Solubility of gallic acid in liquid mixtures of (ethanol + water) from (293.15 to 318.15) K |
-| [10.1021/je101167z](https://doi.org/10.1021/je101167z) | 2011 | 57 | citric acid | Solubilities of 3-Carboxy-3-hydroxypentanedioic Acid in Ethanol, Butan-1-ol, Water, Acetone, and Methylbenzene |
+| [10.1016/j.fluid.2010.03.031](https://doi.org/10.1016/j.fluid.2010.03.031) | 2010 | 60 | ketoprofen | Thermodynamic analysis of the solubility of ketoprofen in some propylene glycol + water cosolvent mixtures |
 | [10.1021/je900021g](https://doi.org/10.1021/je900021g) | 2009 | 57 | succinic acid | Solubility of Butanedioic Acid in Different Solvents at Temperatures between 283 K and 333 K |
+| [10.1021/je101167z](https://doi.org/10.1021/je101167z) | 2011 | 57 | citric acid | Solubilities of 3-Carboxy-3-hydroxypentanedioic Acid in Ethanol, Butan-1-ol, Water, Acetone, and Methylbenzene |
 | [10.1016/j.fluid.2014.07.013](https://doi.org/10.1016/j.fluid.2014.07.013) | 2014 | 55 | sulfadiazine | Solubility and preferential solvation of sulfadiazine inmethanol + water mixtures at several temperatures |
 | [10.1016/j.fluid.2012.02.009](https://doi.org/10.1016/j.fluid.2012.02.009) | 2012 | 55 | naproxen | Solubility of naproxen in ethyl acetate + ethanol mixtures at several temperatures and correlation with the Jouyban-Acree model |
 | [10.1021/acs.jced.8b00536](https://doi.org/10.1021/acs.jced.8b00536) | 2018 | 55 | indomethacin, naproxen | Solubilities of Organic Semiconductors and Nonsteroidal Anti-inflammatory Drugs in Pure and Mixed Organic Solvents: Measurement and Modeling with Hansen Solubility Parameter |
-| [10.1021/je060134d](https://doi.org/10.1021/je060134d) | 2006 | 54 | salicylic acid | Solubility and Melting Properties of Salicylic Acid |
 | [10.1021/je060178m](https://doi.org/10.1021/je060178m) | 2006 | 54 | salicylamide | Solubility and Melting Properties of Salicylamide |
-| [10.1021/je8008039](https://doi.org/10.1021/je8008039) | 2009 | 50 | naproxen | Solubility of (+)-(S)-2-(6-Methoxynaphthalen-2-yl) Propanoic Acid in Acetone, Methanol, Ethanol, Propan-2-ol, and Ethyl Ethanoate at Temperatures between (278 and 320) K |
-| [10.1021/acs.jced.7b00065](https://doi.org/10.1021/acs.jced.7b00065) | 2017 | 50 | caffeine, theophylline | Measurement and Correlation of Solubility of Theobromine, Theophylline, and Caffeine in Water and Organic Solvents at Various Temperatures |
+| [10.1021/je060134d](https://doi.org/10.1021/je060134d) | 2006 | 54 | salicylic acid | Solubility and Melting Properties of Salicylic Acid |
+| [10.1016/j.fluid.2015.03.022](https://doi.org/10.1016/j.fluid.2015.03.022) | 2015 | 53 | coumarin | Determination and correlation of solubility and solution thermodynamics of coumarin in different pure solvents |
 | [10.1016/j.fluid.2010.06.021](https://doi.org/10.1016/j.fluid.2010.06.021) | 2010 | 50 | benzoic acid | Solubility of benzoic acid in acetone, 2-propanol, acetic acid and cyclohexane: Experimental measurement and thermodynamic modeling |
+| [10.1021/acs.jced.7b00065](https://doi.org/10.1021/acs.jced.7b00065) | 2017 | 50 | caffeine, theophylline | Measurement and Correlation of Solubility of Theobromine, Theophylline, and Caffeine in Water and Organic Solvents at Various Temperatures |
+| [10.1021/je8008039](https://doi.org/10.1021/je8008039) | 2009 | 50 | naproxen | Solubility of (+)-(S)-2-(6-Methoxynaphthalen-2-yl) Propanoic Acid in Acetone, Methanol, Ethanol, Propan-2-ol, and Ethyl Ethanoate at Temperatures between (278 and 320) K |
 | [10.1021/je300980k](https://doi.org/10.1021/je300980k) | 2012 | 48 | salicylic acid | Solubility of 2-Hydroxybenzoic Acid in Water, 1-Propanol, 2-Propanol, and 2-Propanone at (298.2 to 338.2) K and Their Aqueous Binary Mixtures at 298.2 K |
 | [10.1016/j.jct.2015.09.010](https://doi.org/10.1016/j.jct.2015.09.010) | 2016 | 48 | thymol | Solubility and solution thermodynamics of thymol in six pure organic solvents |
 | [10.1016/j.jct.2016.12.010](https://doi.org/10.1016/j.jct.2016.12.010) | 2017 | 45 | glutaric acid, succinic acid | Determination and correlation of solid-liquid phase equilibrium and phase diagram for multicomponent system of mixed dibasic acids. (III) Ternary system of succinic acid + glutaric acid + ethanol system |
 | [10.1021/je5003785](https://doi.org/10.1021/je5003785) | 2014 | 45 | adipic acid, glutaric acid, succinic acid | Solid Liquid Equilibrium and Phase Diagram for the Ternary Succinic Acid + Glutaric Acid + Water System |
-| [10.1021/je400838e](https://doi.org/10.1021/je400838e) | 2014 | 44 | citric acid | Solubility of 2-Hydroxypropane-1,2,3-tricarboxylic Acid Monohydrate in Different Binary Solvents from (278.15 to 303.15) K |
 | [10.1021/je400714f](https://doi.org/10.1021/je400714f) | 2013 | 44 | mefenamic acid | Solubility and Dissolution Thermodynamic Data of Mefenamic Acid Crystals in Different Classes of Organic Solvents |
+| [10.1021/je400838e](https://doi.org/10.1021/je400838e) | 2014 | 44 | citric acid | Solubility of 2-Hydroxypropane-1,2,3-tricarboxylic Acid Monohydrate in Different Binary Solvents from (278.15 to 303.15) K |
 | [10.1021/je800475d](https://doi.org/10.1021/je800475d) | 2009 | 43 | salicylic acid | Solubilities of Salicylic Acid in Pure Solvents and Binary Mixtures Containing Cosolvent |
 | [10.1016/j.fluid.2013.10.003](https://doi.org/10.1016/j.fluid.2013.10.003) | 2013 | 40 | adipic acid | Measurement on the solubility of adipic acid in various solvents at high temperature and its  thermodynamics parameters. |
-| [10.1021/je800507m](https://doi.org/10.1021/je800507m) | 2008 | 40 | benzoic acid | Solubility of Benzoic Acid in Aqueous Solutions Containing Ethanol or N-Propanol |
 | [10.1016/j.fluid.2014.02.034](https://doi.org/10.1016/j.fluid.2014.02.034) | 2014 | 40 | naproxen | The determination and correlation of the solubility of naproxen in acetone and water mixtures |
 | [10.1016/j.fluid.2007.07.076](https://doi.org/10.1016/j.fluid.2007.07.076) | 2007 | 40 | ibuprofen, naproxen | Thermodynamic study of the solubility of ibuprofen and naproxen in some ethanol + propylene glycol mixtures |
+| [10.1021/je800507m](https://doi.org/10.1021/je800507m) | 2008 | 40 | benzoic acid | Solubility of Benzoic Acid in Aqueous Solutions Containing Ethanol or N-Propanol |
 | [10.1021/acs.jced.7b00255](https://doi.org/10.1021/acs.jced.7b00255) | 2017 | 37 | adipic acid, glutaric acid, succinic acid | Measurement and Correlation for Solubilities of Adipic Acid, Glutaric Acid, and Succinic Acid in Dimethyl Adipate + Methanol Mixtures |
+| [10.1021/je7006567](https://doi.org/10.1021/je7006567) | 2008 | 36 | octadecanoic acid | Solubilities of Stearic Acid in Organic Solvents and in Azeotropic Solvent Mixtures |
 | [10.1021/je400819z](https://doi.org/10.1021/je400819z) | 2014 | 36 | ibuprofen | Effect of Solvent Composition and Temperature on the Solubility of Ibuprofen in Aqueous Ethanol |
 | [10.1016/j.jct.2012.09.006](https://doi.org/10.1016/j.jct.2012.09.006) | 2013 | 36 | salicylic acid | Solubility of salicylic acid in pure alcohols at different temperatures |
 | [10.1021/je7004962](https://doi.org/10.1021/je7004962) | 2008 | 33 | salicylic acid | Solubility of Salicylic Acid in Water, Ethanol, Carbon Tetrachloride, Ethyl Acetate, and Xylene |
@@ -499,62 +527,62 @@ Mean log₁₀ error per solvent after subtracting each solute's mean error, so 
 | [10.1016/j.fluid.2015.09.036](https://doi.org/10.1016/j.fluid.2015.09.036) | 2016 | 31 | adipic acid, glutaric acid | Determination and correlation of solid-liquid phase equilibrium and phase diagram for multicomponent system of mixed dibasic acids. (I) Ternary system of adipic acid + glutaric acid + ethanol system |
 | [10.1021/je900742p](https://doi.org/10.1021/je900742p) | 2010 | 30 | sulfadiazine | Solubilities of Sulfadiazine in Methanol, Ethanol, 1-Propanol, 2-Propanol, Acetone, and Chloroform from (294.15 to 318.15) K |
 | [10.1016/j.fluid.2014.09.013](https://doi.org/10.1016/j.fluid.2014.09.013) | 2014 | 27 | benzoic acid | Solubility of (+)-Catechin in Water and Water-Ethanol Mixtures within the Temperature Range 277.6 to 331.2 K: Fundamental Data to Design Polyphenol Extraction Processes |
-| [10.1021/je8006887](https://doi.org/10.1021/je8006887) | 2009 | 26 | adipic acid | Solubility of Adipic Acid in Acetone, Chloroform, and Toluene |
 | [10.1016/j.fluid.2013.05.014](https://doi.org/10.1016/j.fluid.2013.05.014) | 2013 | 26 | citric acid | Solubility of citric acid in water, ethanol, n-propanol and in mixtures of ethanol + water |
+| [10.1021/je8006887](https://doi.org/10.1021/je8006887) | 2009 | 26 | adipic acid | Solubility of Adipic Acid in Acetone, Chloroform, and Toluene |
 | [10.1021/acs.jced.6b00177](https://doi.org/10.1021/acs.jced.6b00177) | 2016 | 24 | adipic acid | Measurement and Correlation for Solubilities of Adipic Acid in Acetic Acid + e-Caprolactone Mixtures and Cyclohexanone + e-Caprolactone Mixtures |
 | [10.1021/acs.jced.6b00031](https://doi.org/10.1021/acs.jced.6b00031) | 2016 | 24 | adipic acid, succinic acid | Determination and Correlation of Solid Liquid Phase Equilibrium and Phase Diagram for a Multicomponent System of Mixed Dibasic Acids. Ternary System of Succinic Acid + Adipic Acid + Ethanol |
-| [10.1016/j.fluid.2017.09.021](https://doi.org/10.1016/j.fluid.2017.09.021) | 2018 | 20 | caffeine, gallic acid | Thermodynamic modeling studies of aqueous solubility of caffeine, gallic acid and their cocrystal in the temperature range of 303 K-363 K |
 | [10.1021/acs.jced.7b00665](https://doi.org/10.1021/acs.jced.7b00665) | 2018 | 20 | salicylic acid | Determination and Correlation of Solubility and Thermodynamic Properties of trans-Cinnamyl Alcohol in Pure and Binary Solvents from 253.15 K to 293.15 K |
-| [10.1021/acs.jced.7b00660](https://doi.org/10.1021/acs.jced.7b00660) | 2018 | 19 | glutaric acid, succinic acid | Measurement and Correlation for Solubilities of Succinic Acid and Glutaric Acid in e-Caprolactone + Acetic Acid Mixtures and e-Caprolactone + Cyclohexanone Mixtures |
+| [10.1016/j.fluid.2017.09.021](https://doi.org/10.1016/j.fluid.2017.09.021) | 2018 | 20 | caffeine, gallic acid | Thermodynamic modeling studies of aqueous solubility of caffeine, gallic acid and their cocrystal in the temperature range of 303 K-363 K |
 | [10.1016/j.fluid.2012.06.010](https://doi.org/10.1016/j.fluid.2012.06.010) | 2012 | 19 | benzoic acid | Solubility of chlocyphos in different solvents |
-| [10.1021/acs.jced.5b00197](https://doi.org/10.1021/acs.jced.5b00197) | 2016 | 16 | benzoic acid | Solubility, Thermodynamic Properties, and Derived Excess Properties of Benzoic Acid in (Acetic Acid + Water) and (Acetic Acid + Toluene) Binary Mixtures |
+| [10.1021/acs.jced.7b00660](https://doi.org/10.1021/acs.jced.7b00660) | 2018 | 19 | glutaric acid, succinic acid | Measurement and Correlation for Solubilities of Succinic Acid and Glutaric Acid in e-Caprolactone + Acetic Acid Mixtures and e-Caprolactone + Cyclohexanone Mixtures |
 | [10.1016/j.fluid.2014.06.017](https://doi.org/10.1016/j.fluid.2014.06.017) | 2014 | 16 | malic acid | Solubility of DL-malic acid in water, ethanol and in mixtures of ethanol + water |
-| [10.1021/acs.jced.7b00585](https://doi.org/10.1021/acs.jced.7b00585) | 2017 | 13 | succinic acid | Synthesis and Solubility of 5,5-Dimethyl-2-(phenyl(phenylamino)methyl)-1,3,2-dioxaphosphinane 2-oxide in Selected Solvents between 278.15 K and 347.15 K |
+| [10.1021/acs.jced.5b00197](https://doi.org/10.1021/acs.jced.5b00197) | 2016 | 16 | benzoic acid | Solubility, Thermodynamic Properties, and Derived Excess Properties of Benzoic Acid in (Acetic Acid + Water) and (Acetic Acid + Toluene) Binary Mixtures |
 | [10.1021/je200122b](https://doi.org/10.1021/je200122b) | 2011 | 13 | urea | Solubility of Urea in Acetonitrile Water Mixtures and Liquid Liquid Phase Separation of Urea-Saturated Acetonitrile Water Mixtures |
-| [10.1021/acs.jced.6b00464](https://doi.org/10.1021/acs.jced.6b00464) | 2017 | 12 | benzoic acid | Measurement and Modeling of Solid Liquid Equilibrium of para-tert-Butylbenzoic Acid in Acetic Acid/Methanol + Water and Acetic Acid + para-tert-Butyltoluene Binary Systems at Various Temperatures |
-| [10.1021/je7004038](https://doi.org/10.1021/je7004038) | 2008 | 12 | benzoic acid | Solubility of Imidacloprid in Different Solvents |
+| [10.1021/acs.jced.7b00585](https://doi.org/10.1021/acs.jced.7b00585) | 2017 | 13 | succinic acid | Synthesis and Solubility of 5,5-Dimethyl-2-(phenyl(phenylamino)methyl)-1,3,2-dioxaphosphinane 2-oxide in Selected Solvents between 278.15 K and 347.15 K |
 | [10.1021/je800205e](https://doi.org/10.1021/je800205e) | 2008 | 12 | gallic acid, syringic acid | Solubility of Gallic Acid, Vanillin, Syringic Acid, and Protocatechuic Acid in Aqueous Sulfate Solutions from (293.15 to 318.15) K |
 | [10.1016/j.fluid.2016.05.012](https://doi.org/10.1016/j.fluid.2016.05.012) | 2016 | 12 | paracetamol | Aqueous solubility of acetaminophen in the presence of 1-hexyl-3- methyl imidazolium bromide, ionic liquid as co-solvent |
+| [10.1021/acs.jced.6b00464](https://doi.org/10.1021/acs.jced.6b00464) | 2017 | 12 | benzoic acid | Measurement and Modeling of Solid Liquid Equilibrium of para-tert-Butylbenzoic Acid in Acetic Acid/Methanol + Water and Acetic Acid + para-tert-Butyltoluene Binary Systems at Various Temperatures |
+| [10.1021/je7004038](https://doi.org/10.1021/je7004038) | 2008 | 12 | benzoic acid | Solubility of Imidacloprid in Different Solvents |
 | [10.1021/je500725e](https://doi.org/10.1021/je500725e) | 2014 | 11 | urea | Ternary Phase Diagram for Systems of Succinic Acid + Urea + Water, Glutaric Acid + Urea + Water and Adipic Acid + Urea + Water at 288.15 K and 303.15 K |
+| [10.1021/acs.jced.8b00333](https://doi.org/10.1021/acs.jced.8b00333) | 2018 | 10 | benzoic acid | Experiment and Computation of Solubility and Dissolution Properties for Enalapril Maleate and Its Intermediate in Pure Solvents |
 | [10.1021/je400029t](https://doi.org/10.1021/je400029t) | 2013 | 10 | gallic acid | Solubility of Veratric Acid in Eight Monosolvents and Ethanol + 1-Butanol at Various Temperatures |
 | [10.1021/acs.jced.6b00957](https://doi.org/10.1021/acs.jced.6b00957) | 2017 | 10 | salicylic acid | Measurement and Correlation of the Solubility of 2,6-Dihydroxybenzoic Acid in Alcohols and Binary Solvents |
 | [10.1021/acs.jced.9b00710](https://doi.org/10.1021/acs.jced.9b00710) | 2019 | 10 | benzoic acid | Solubility Data for Roflumilast and Maraviroc in Various Solvents between T = (278.2-323.2) K |
-| [10.1021/acs.jced.8b00333](https://doi.org/10.1021/acs.jced.8b00333) | 2018 | 10 | benzoic acid | Experiment and Computation of Solubility and Dissolution Properties for Enalapril Maleate and Its Intermediate in Pure Solvents |
 | [10.1016/j.fluid.2007.03.029](https://doi.org/10.1016/j.fluid.2007.03.029) | 2007 | 10 | naproxen | Solubility of naproxen in several organic solvents at different temperatures |
-| [10.1021/acs.jced.7b00206](https://doi.org/10.1021/acs.jced.7b00206) | 2017 | 9 | paracetamol | Solid Liquid Phase Equilibrium of N,N'-Piperazinebis(neopentylglycol)phosphoramidate in Selected Solvents from T = (293.15 to 333.15) K |
 | [10.1021/je900769d](https://doi.org/10.1021/je900769d) | 2010 | 9 | benzoic acid, salicylic acid | Solubility of Benzoic and Salicylic Acids in Subcritical Water at Temperatures Ranging from (298 to 473) K |
 | [10.1021/acs.jced.8b00888](https://doi.org/10.1021/acs.jced.8b00888) | 2019 | 9 | benzoic acid | Measurement and Correlation of the Solubility of Tetramethylpyrazine in Nine Monosolvents and Two Binary Solvent Systems |
-| [10.1021/acs.jced.6b01044](https://doi.org/10.1021/acs.jced.6b01044) | 2017 | 8 | paraCoumaric_acid | Determination and Thermodynamic Modeling of Solid Liquid Phase Equilibrium for Esomeprazole Sodium in Monosolvents and in the (Ethanol + Ethyl Acetate) Binary Solvent Mixtures |
-| [10.1016/j.jct.2016.06.011](https://doi.org/10.1016/j.jct.2016.06.011) | 2016 | 8 | benzoic acid | Solid-liquid equilibrium and phase diagram for the ternary (2-naphthaldehyde + o-phthalic anhydride + 1,4-dioxane) system |
-| [10.1016/j.jct.2018.02.005](https://doi.org/10.1016/j.jct.2018.02.005) | 2018 | 8 | adipic acid | Solubility and thermodynamics of vitamin C in binary liquid mixtures involving water, methanol, ethanol and isopropanol at different temperatures |
+| [10.1021/acs.jced.7b00206](https://doi.org/10.1021/acs.jced.7b00206) | 2017 | 9 | paracetamol | Solid Liquid Phase Equilibrium of N,N'-Piperazinebis(neopentylglycol)phosphoramidate in Selected Solvents from T = (293.15 to 333.15) K |
 | [10.1016/j.jct.2019.03.015](https://doi.org/10.1016/j.jct.2019.03.015) | 2019 | 8 | benzoic acid | Solubility and vapor pressure data of bioactive 6-(acetylamino)-N-(5-ethyl-1,3,4-thiadiazol-2-yl) hexanamide |
 | [10.1021/je0603978](https://doi.org/10.1021/je0603978) | 2007 | 8 | sulfadiazine | Solubilities of Sulfadiazine, Sulfamethazine, Sulfadimethoxine, Sulfamethoxydiazine, Sulfamonomethoxine, Sulfamethoxazole, and Sulfachloropyrazine in Water from (298.15 to 333.15) K |
-| [10.1016/j.jct.2016.06.014](https://doi.org/10.1016/j.jct.2016.06.014) | 2016 | 7 | benzoic acid | Solubility determination and thermodynamic models for dehydroepiandrosterone acetate in mixed solvents of (ethyl acetate + methanol), (ethyl acetate + ethanol) and (ethyl acetate + isopropanol) |
+| [10.1016/j.jct.2016.06.011](https://doi.org/10.1016/j.jct.2016.06.011) | 2016 | 8 | benzoic acid | Solid-liquid equilibrium and phase diagram for the ternary (2-naphthaldehyde + o-phthalic anhydride + 1,4-dioxane) system |
+| [10.1021/acs.jced.6b01044](https://doi.org/10.1021/acs.jced.6b01044) | 2017 | 8 | paraCoumaric_acid | Determination and Thermodynamic Modeling of Solid Liquid Phase Equilibrium for Esomeprazole Sodium in Monosolvents and in the (Ethanol + Ethyl Acetate) Binary Solvent Mixtures |
+| [10.1016/j.jct.2018.02.005](https://doi.org/10.1016/j.jct.2018.02.005) | 2018 | 8 | adipic acid | Solubility and thermodynamics of vitamin C in binary liquid mixtures involving water, methanol, ethanol and isopropanol at different temperatures |
 | [10.1021/je501111d](https://doi.org/10.1021/je501111d) | 2015 | 7 | urea | Measurement and Correlation of the Solubility for 4,4'-Diaminodiphenylmethane in Different Solvents |
-| [10.1021/je4008525](https://doi.org/10.1021/je4008525) | 2013 | 7 | paracetamol | Solubilization Behavior of Paracetamol in Transcutol Water Mixtures at (298.15 to 333.15) K |
+| [10.1016/j.jct.2016.06.014](https://doi.org/10.1016/j.jct.2016.06.014) | 2016 | 7 | benzoic acid | Solubility determination and thermodynamic models for dehydroepiandrosterone acetate in mixed solvents of (ethyl acetate + methanol), (ethyl acetate + ethanol) and (ethyl acetate + isopropanol) |
 | [10.1021/acs.jced.6b00230](https://doi.org/10.1021/acs.jced.6b00230) | 2016 | 7 | benzoic acid | Solubility Measurement and Thermodynamic Modeling of 4-Nitrophthalimide in Twelve Pure Solvents at Elevated Temperatures Ranging from (273.15 to 323.15) K |
 | [10.1021/je101163y](https://doi.org/10.1021/je101163y) | 2011 | 7 | ibuprofen | Phase Equilibria of the System Drug + Water |
-| [10.1021/acs.jced.8b00551](https://doi.org/10.1021/acs.jced.8b00551) | 2018 | 6 | mefenamic acid | Thermodynamic Study of Solubility for Imatinib Mesylate in Nine Monosolvents and Two Binary Solvent Mixtures from 278.15 to 318.15 K |
+| [10.1021/je4008525](https://doi.org/10.1021/je4008525) | 2013 | 7 | paracetamol | Solubilization Behavior of Paracetamol in Transcutol Water Mixtures at (298.15 to 333.15) K |
 | [10.1021/acs.jced.8b00170](https://doi.org/10.1021/acs.jced.8b00170) | 2018 | 6 | benzoic acid | Solid-Liquid Phase Equilibria of the Ternary System (2-Naphthaldehyde + 4-Methylphthalic Anhydride + Ethyl Acetate) at (288.15, 298.15, and 308.15) K |
-| [10.1016/j.fluid.2018.01.017](https://doi.org/10.1016/j.fluid.2018.01.017) | 2018 | 6 | paracetamol | Experimental determination and correlation of acetaminophen solubility in aqueous solutions of choline chloride based deep eutectic solvents at various temperatures |
 | [10.1016/j.jct.2016.07.023](https://doi.org/10.1016/j.jct.2016.07.023) | 2016 | 6 | benzoic acid | Solubility determination and thermodynamic modeling of 3-methyl-4- nitrobenzoic acid in twelve organic solvents from T = (283.15-318.15) K and mixing properties of solutions |
-| [10.1021/acs.jced.8b01128](https://doi.org/10.1021/acs.jced.8b01128) | 2019 | 6 | adipic acid | Phase Equilibrium Involving Xylose, Water, and Ethylene Glycol or 1,2-Propylene Glycol at Different Temperatures |
+| [10.1016/j.fluid.2018.01.017](https://doi.org/10.1016/j.fluid.2018.01.017) | 2018 | 6 | paracetamol | Experimental determination and correlation of acetaminophen solubility in aqueous solutions of choline chloride based deep eutectic solvents at various temperatures |
+| [10.1021/acs.jced.8b00551](https://doi.org/10.1021/acs.jced.8b00551) | 2018 | 6 | mefenamic acid | Thermodynamic Study of Solubility for Imatinib Mesylate in Nine Monosolvents and Two Binary Solvent Mixtures from 278.15 to 318.15 K |
 | [10.1021/acs.jced.8b00785](https://doi.org/10.1021/acs.jced.8b00785) | 2018 | 6 | theophylline | Solubility and Data Correlation of Isoniazid in Different Pure and Binary Mixed Solvent Systems from 283.15 K to 323.15 K |
-| [10.1021/acs.jced.8b00717](https://doi.org/10.1021/acs.jced.8b00717) | 2019 | 5 | succinic acid | Solubility Determination and Correlation of Glibenclamide in 11 Monosolvents and (Acetone + Acetonitrile) Binary Solvents from 283.15 K to 323.15 K |
-| [10.1016/j.fluid.2012.11.023](https://doi.org/10.1016/j.fluid.2012.11.023) | 2013 | 5 | benzoic acid | Determination and modeling of aqueous solubility of 4-position substituted  benzoic acid compounds in a high-temperature solution |
-| [10.1021/acs.jced.6b00008](https://doi.org/10.1021/acs.jced.6b00008) | 2016 | 5 | gallic acid | Differential Scanning Calorimetry Data and Solubility of Rosmarinic Acid in Different Pure Solvents and in Binary Mixtures (Methyl Acetate + Water) and (Ethyl Acetate + Water) from 293.2 to 313.2 K |
-| [10.1021/acs.jced.9b00717](https://doi.org/10.1021/acs.jced.9b00717) | 2019 | 5 | benzoic acid | Solubility Increment and Thermodynamic Analysis of Bioactive Antofloxacin Hydrochloride in Aqueous ChCl/PTS Deep Eutectic Solvent and Cosolvent Mixtures |
-| [10.1021/acs.jced.8b01181](https://doi.org/10.1021/acs.jced.8b01181) | 2019 | 5 | benzoic acid | Binary Solid-Liquid Solubility Determination and Model Correlation of Quizalofop-p-ethyl in Different Pure Solvents |
-| [10.1021/acs.jced.6b00617](https://doi.org/10.1021/acs.jced.6b00617) | 2017 | 5 | salicylic acid | Solubility of 4-Methylsulfonylacetophenone in Nine Pure Solvents and (Ethyl Acetate + n-Hexane) Binary Solvent Mixtures from 278.15 K to 328.15 K |
+| [10.1021/acs.jced.8b01128](https://doi.org/10.1021/acs.jced.8b01128) | 2019 | 6 | adipic acid | Phase Equilibrium Involving Xylose, Water, and Ethylene Glycol or 1,2-Propylene Glycol at Different Temperatures |
 | [10.1021/je400602s](https://doi.org/10.1021/je400602s) | 2013 | 5 | benzoic acid | Solubility of 2,2',6,6'-Tetrabromo-4,4'-isopropylidene Phenol in Aqueous Pollutant Solutions |
-| [10.1021/acs.jced.9b00190](https://doi.org/10.1021/acs.jced.9b00190) | 2019 | 4 | benzoic acid | Solubility Determination and Thermodynamic Modeling of 2-Mercaptobenzimidazole in 12 Solvents from T = 278.15 K to T = 318.15 K |
-| [10.1021/acs.jced.8b00192](https://doi.org/10.1021/acs.jced.8b00192) | 2018 | 4 | benzoic acid | Solubility Measurement and Modeling of 1-(3-nitrophenyl)Ethanone and 1-(4-nitrophenyl)Ethenone in Nine Pure Organic Solvents from T = (278.15 to 318.15) K and Mixing Properties of Solutions |
-| [10.1016/j.fluid.2015.02.018](https://doi.org/10.1016/j.fluid.2015.02.018) | 2015 | 4 | indomethacin | Solubility of pharmaceuticals in water and alcohols |
+| [10.1021/acs.jced.8b00717](https://doi.org/10.1021/acs.jced.8b00717) | 2019 | 5 | succinic acid | Solubility Determination and Correlation of Glibenclamide in 11 Monosolvents and (Acetone + Acetonitrile) Binary Solvents from 283.15 K to 323.15 K |
+| [10.1021/acs.jced.6b00008](https://doi.org/10.1021/acs.jced.6b00008) | 2016 | 5 | gallic acid | Differential Scanning Calorimetry Data and Solubility of Rosmarinic Acid in Different Pure Solvents and in Binary Mixtures (Methyl Acetate + Water) and (Ethyl Acetate + Water) from 293.2 to 313.2 K |
+| [10.1021/acs.jced.8b01181](https://doi.org/10.1021/acs.jced.8b01181) | 2019 | 5 | benzoic acid | Binary Solid-Liquid Solubility Determination and Model Correlation of Quizalofop-p-ethyl in Different Pure Solvents |
+| [10.1016/j.fluid.2012.11.023](https://doi.org/10.1016/j.fluid.2012.11.023) | 2013 | 5 | benzoic acid | Determination and modeling of aqueous solubility of 4-position substituted  benzoic acid compounds in a high-temperature solution |
+| [10.1021/acs.jced.9b00717](https://doi.org/10.1021/acs.jced.9b00717) | 2019 | 5 | benzoic acid | Solubility Increment and Thermodynamic Analysis of Bioactive Antofloxacin Hydrochloride in Aqueous ChCl/PTS Deep Eutectic Solvent and Cosolvent Mixtures |
+| [10.1021/acs.jced.6b00617](https://doi.org/10.1021/acs.jced.6b00617) | 2017 | 5 | salicylic acid | Solubility of 4-Methylsulfonylacetophenone in Nine Pure Solvents and (Ethyl Acetate + n-Hexane) Binary Solvent Mixtures from 278.15 K to 328.15 K |
 | [10.1016/j.jct.2013.02.013](https://doi.org/10.1016/j.jct.2013.02.013) | 2013 | 4 | paraCoumaric_acid | Solubilities of p-coumaric and caffeic acid in ionic liquids and organic solvents |
+| [10.1016/j.fluid.2015.02.018](https://doi.org/10.1016/j.fluid.2015.02.018) | 2015 | 4 | indomethacin | Solubility of pharmaceuticals in water and alcohols |
+| [10.1021/acs.jced.9b00190](https://doi.org/10.1021/acs.jced.9b00190) | 2019 | 4 | benzoic acid | Solubility Determination and Thermodynamic Modeling of 2-Mercaptobenzimidazole in 12 Solvents from T = 278.15 K to T = 318.15 K |
+| [10.1016/j.jct.2018.12.035](https://doi.org/10.1016/j.jct.2018.12.035) | 2019 | 4 | benzoic acid | Solubility parameter of lenalidomide for predicting the type of solubility profile and application of thermodynamic model |
+| [10.1021/je5011455](https://doi.org/10.1021/je5011455) | 2015 | 4 | ibuprofen | Solid-Liquid Phase Equilibrium and Ternary Phase Diagrams of Ibuprofen-Nicotinamide Cocrystals in Ethanol and Ethanol/Water Mixtures at (298.15 and 313.15) K |
+| [10.1021/acs.jced.8b00192](https://doi.org/10.1021/acs.jced.8b00192) | 2018 | 4 | benzoic acid | Solubility Measurement and Modeling of 1-(3-nitrophenyl)Ethanone and 1-(4-nitrophenyl)Ethenone in Nine Pure Organic Solvents from T = (278.15 to 318.15) K and Mixing Properties of Solutions |
 | [10.1021/acs.jced.8b01226](https://doi.org/10.1021/acs.jced.8b01226) | 2019 | 4 | benzoic acid | Solubility, Model Correlation, and Solvent Effect of 2-Amino-3-methylbenzoic Acid in 12 Pure Solvents |
 | [10.1021/acs.jced.7b00238](https://doi.org/10.1021/acs.jced.7b00238) | 2017 | 4 | salicylic acid | Solubility of Benzoin in Six Monosolvents and in Some Binary Solvent Mixtures at Various Temperatures |
-| [10.1021/je5011455](https://doi.org/10.1021/je5011455) | 2015 | 4 | ibuprofen | Solid-Liquid Phase Equilibrium and Ternary Phase Diagrams of Ibuprofen-Nicotinamide Cocrystals in Ethanol and Ethanol/Water Mixtures at (298.15 and 313.15) K |
-| [10.1016/j.jct.2018.12.035](https://doi.org/10.1016/j.jct.2018.12.035) | 2019 | 4 | benzoic acid | Solubility parameter of lenalidomide for predicting the type of solubility profile and application of thermodynamic model |
 | [10.1021/acs.jced.5b00293](https://doi.org/10.1021/acs.jced.5b00293) | 2015 | 3 | urea | (Solid + Liquid) Phase Equilibrium in the Aqueous Ternary System NaH2PO4 + CO(NH2)2 + H2O at (308.15, 328.15, and 348.15) K |
 | [10.1021/acs.jced.8b01265](https://doi.org/10.1021/acs.jced.8b01265) | 2019 | 3 | benzoic acid | Equilibrium Solubility, Model Correlation, and Solvent Effect of Indole-3-acetic Acid in Twelve Pure Solvents |
 | [10.1016/j.jct.2015.01.015](https://doi.org/10.1016/j.jct.2015.01.015) | 2015 | 2 | indomethacin | (Solid + liquid) phase diagram for (indomethacin + nicotinamide)- methanol or methanol/ethyl acetate mixture and solubility behavior of 1:1 (indomethacin + nicotinamide) co-crystal at T = (298.15 and 313.15) K |

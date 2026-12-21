@@ -12,6 +12,151 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008285,313.16,0.5,liquidus,benzoic acid,5,ThermoML,246.09921554672255,171.71968878386687,,dilute,0.0008285,0.00585169726455471,0.23924587563060143,aqueous
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008354,313.18,0.5,liquidus,benzoic acid,5,ThermoML,246.37913613064418,171.83329978221042,,dilute,0.0008354,0.0058552448883146145,0.23935099214261288,aqueous
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008752,314.65,0.5,liquidus,benzoic acid,5,ThermoML,247.95193274532107,172.4736412791086,,dilute,0.0008752,0.00612281143872158,0.24716706466271687,aqueous
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,308.45,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,309.98,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,312.05,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,315.15,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,316.18,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,313.35,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,315.1,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,316.85,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,319.45,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,320.6,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,317.55,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,318.85,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,321.35,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,323.95,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,325.17,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,322.32,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,323.95,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,326.15,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,328.15,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,329.76,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,324.32,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,325.48,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,328.45,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,330.15,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,331.86,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,326.29,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,327.78,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,330.35,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,332.05,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,334.1,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,328.45,1.24,liquidus,dodecanoic acid,7,ThermoML,309.73276815441767,309.7774730536581,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,329.95,1.24,liquidus,dodecanoic acid,7,ThermoML,311.2154131011107,311.245961742791,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,332.05,1.24,liquidus,dodecanoic acid,7,ThermoML,312.585488614578,312.6050368148347,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,334.35,1.24,liquidus,dodecanoic acid,7,ThermoML,315.17807505152007,315.1827022732944,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,336.1,1.24,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,327.5,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,325.58,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,324.08,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,321.01,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,317.19,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,311.95,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,310.19,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,308.49,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,332.3,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,330.23,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,328.32,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,325.66,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,321.12,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,316.5,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,314.37,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,312.85,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,337.25,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,334.76,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,333.07,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,330.31,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,326.29,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,320.92,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,318.49,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,317.18,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,342.31,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,339.97,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,337.35,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,334.74,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,330.37,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,325.15,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,322.42,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,321.4,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,344.68,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,342.25,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,339.97,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,336.75,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,332.65,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,327.07,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,324.37,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,323.28,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,346.55,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,344.89,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,342.53,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,339.22,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,334.89,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,330.0,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,326.41,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,325.04,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,348.93,1.24,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,347.03,1.24,liquidus,tetradecanoic acid,8,ThermoML,324.75096582735864,324.7553442435822,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,345.35,1.24,liquidus,tetradecanoic acid,8,ThermoML,322.3655161235977,322.3827131771512,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,341.22,1.24,liquidus,tetradecanoic acid,8,ThermoML,319.4074104015252,319.44845315709654,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,337.27,1.24,liquidus,tetradecanoic acid,8,ThermoML,316.60087093295226,316.67071019100723,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,332.45,1.24,liquidus,tetradecanoic acid,8,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,329.53,1.24,liquidus,tetradecanoic acid,8,ThermoML,308.12622638057815,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,326.75,1.24,liquidus,tetradecanoic acid,8,ThermoML,305.8467688294857,306.04926828792793,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,287.35,1.24,liquidus,octanoic acid,9,ThermoML,287.85014187153587,287.83779926154716,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,289.86,1.24,liquidus,octanoic acid,9,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,291.75,1.24,liquidus,octanoic acid,9,ThermoML,287.85014187153587,287.83779926154716,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,294.52,1.24,liquidus,octanoic acid,9,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,295.95,1.24,liquidus,octanoic acid,9,ThermoML,287.85014187153587,287.83779926154716,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,299.35,1.24,liquidus,octanoic acid,9,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,300.55,1.24,liquidus,octanoic acid,9,ThermoML,287.85014187153587,287.83779926154716,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,303.85,1.24,liquidus,octanoic acid,9,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,304.85,1.24,liquidus,octanoic acid,9,ThermoML,287.85014187153587,287.83779926154716,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,308.09,1.24,liquidus,octanoic acid,9,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,306.55,1.24,liquidus,octanoic acid,9,ThermoML,287.85014187153587,287.83779926154716,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,309.98,1.24,liquidus,octanoic acid,9,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,327.5,1.24,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,324.18,1.24,liquidus,tetradecanoic acid,10,ThermoML,322.25396533166594,322.236391104213,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,318.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,316.4512290762193,316.3532823863608,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,310.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,308.60343434438954,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,299.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,296.5570284336836,295.8485636462323,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,293.15,1.24,liquidus,tetradecanoic acid,10,ThermoML,291.5494997762374,290.6883494073665,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,285.53,1.24,liquidus,tetradecanoic acid,10,ThermoML,285.04235105490324,284.01942287972605,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,332.3,1.24,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,329.07,1.24,liquidus,tetradecanoic acid,10,ThermoML,322.25396533166594,322.236391104213,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,322.31,1.24,liquidus,tetradecanoic acid,10,ThermoML,316.4512290762193,316.3532823863608,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,314.95,1.24,liquidus,tetradecanoic acid,10,ThermoML,308.60343434438954,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,303.64,1.24,liquidus,tetradecanoic acid,10,ThermoML,296.5570284336836,295.8485636462323,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,297.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,291.5494997762374,290.6883494073665,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,289.53,1.24,liquidus,tetradecanoic acid,10,ThermoML,285.04235105490324,284.01942287972605,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,337.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,334.15,1.24,liquidus,tetradecanoic acid,10,ThermoML,322.25396533166594,322.236391104213,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,326.55,1.24,liquidus,tetradecanoic acid,10,ThermoML,316.4512290762193,316.3532823863608,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,319.45,1.24,liquidus,tetradecanoic acid,10,ThermoML,308.60343434438954,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,308.2,1.24,liquidus,tetradecanoic acid,10,ThermoML,296.5570284336836,295.8485636462323,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,301.45,1.24,liquidus,tetradecanoic acid,10,ThermoML,291.5494997762374,290.6883494073665,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,294.15,1.24,liquidus,tetradecanoic acid,10,ThermoML,285.04235105490324,284.01942287972605,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,342.31,1.24,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,338.91,1.24,liquidus,tetradecanoic acid,10,ThermoML,322.25396533166594,322.236391104213,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,330.79,1.24,liquidus,tetradecanoic acid,10,ThermoML,316.4512290762193,316.3532823863608,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,323.6,1.24,liquidus,tetradecanoic acid,10,ThermoML,308.60343434438954,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,312.45,1.24,liquidus,tetradecanoic acid,10,ThermoML,296.5570284336836,295.8485636462323,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,305.75,1.24,liquidus,tetradecanoic acid,10,ThermoML,291.5494997762374,290.6883494073665,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,298.5,1.24,liquidus,tetradecanoic acid,10,ThermoML,285.04235105490324,284.01942287972605,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,346.55,1.24,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,343.37,1.24,liquidus,tetradecanoic acid,10,ThermoML,322.25396533166594,322.236391104213,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,335.35,1.24,liquidus,tetradecanoic acid,10,ThermoML,316.4512290762193,316.3532823863608,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,328.05,1.24,liquidus,tetradecanoic acid,10,ThermoML,308.60343434438954,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,317.0,1.24,liquidus,tetradecanoic acid,10,ThermoML,296.5570284336836,295.8485636462323,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,310.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,291.5494997762374,290.6883494073665,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,302.65,1.24,liquidus,tetradecanoic acid,10,ThermoML,285.04235105490324,284.01942287972605,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,348.93,1.24,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,345.4,1.24,liquidus,tetradecanoic acid,10,ThermoML,322.25396533166594,322.236391104213,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,337.15,1.24,liquidus,tetradecanoic acid,10,ThermoML,316.4512290762193,316.3532823863608,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,329.95,1.24,liquidus,tetradecanoic acid,10,ThermoML,308.60343434438954,308.2996980370211,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,318.89,1.24,liquidus,tetradecanoic acid,10,ThermoML,296.5570284336836,295.8485636462323,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,312.25,1.24,liquidus,tetradecanoic acid,10,ThermoML,291.5494997762374,290.6883494073665,,concentrated,,,,non-ionic
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,304.15,1.24,liquidus,tetradecanoic acid,10,ThermoML,285.04235105490324,284.01942287972605,,concentrated,,,,non-ionic
 10.1016/j.fluid.2007.02.011,adipic acid,water,0.7856,416.3,0.7,liquidus,adipic acid,4,ThermoML,414.8852540699686,415.32601799727627,,concentrated,,,,aqueous
 10.1016/j.fluid.2007.02.011,adipic acid,water,0.5542,404.7,0.7,liquidus,adipic acid,4,ThermoML,399.47917630899616,401.44642769576285,,concentrated,,,,aqueous
 10.1016/j.fluid.2007.02.011,adipic acid,water,0.4588,398.4,0.7,liquidus,adipic acid,4,ThermoML,391.5360354240907,394.31203761858495,,concentrated,,,,aqueous
@@ -143,6 +288,18 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.05,387.88,0.5,liquidus,benzoic acid,16,ThermoML,391.741398685008,391.68245756993144,,concentrated,,,,non-ionic
 10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.1,384.12,0.5,liquidus,benzoic acid,16,ThermoML,388.09286030364586,387.869235443177,,concentrated,,,,non-ionic
 10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.15,377.98,0.5,liquidus,benzoic acid,16,ThermoML,384.3958187573437,383.9179129399737,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,,332.4,1.81,eutectic,,18,ThermoML,,,,,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.4,333.88,0.5,liquidus,octadecanoic acid,19,ThermoML,335.7199197666728,335.71326019885566,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.30000000000000004,335.78,0.5,liquidus,octadecanoic acid,19,ThermoML,338.05773848454174,338.0840192475967,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.19999999999999996,338.18,0.5,liquidus,octadecanoic acid,19,ThermoML,340.1436086839658,340.16489595498524,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.09999999999999998,340.12,0.5,liquidus,octadecanoic acid,19,ThermoML,342.0146220476113,342.0217372228063,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.0,341.78,0.5,liquidus,octadecanoic acid,19,ThermoML,343.7,343.7,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,1.0,396.28,0.5,liquidus,benzoic acid,20,ThermoML,395.37,395.37,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.9,384.35,0.5,liquidus,benzoic acid,20,ThermoML,388.59209147471205,387.869235443177,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.8,371.48,0.5,liquidus,benzoic acid,20,ThermoML,381.87600339678954,379.81401077524,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.7,360.25,0.5,liquidus,benzoic acid,20,ThermoML,374.47734717877506,371.0771154861607,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.6,346.4,0.5,liquidus,benzoic acid,20,ThermoML,365.9890153835044,361.4780243374293,,concentrated,,,,non-ionic
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.5,343.35,0.5,liquidus,benzoic acid,20,ThermoML,356.05376877362437,350.74672895330315,,concentrated,,,,non-ionic
 10.1016/j.fluid.2019.06.0055,choline chloride,urea,,289.15,6.0,eutectic,,2,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
 10.1016/j.fluid.2019.06.0055,benzoic acid,choline chloride,,351.15,4.0,eutectic,,12,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
 10.1016/j.fluid.2019.06.0055,choline chloride,salicylic acid,,334.15,12.0,eutectic,,14,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
@@ -220,6 +377,20 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9937,352.1,5.9,liquidus,theophylline,10,ThermoML,391.5537203336925,303.85239418609586,,dilute,0.006299999999999972,0.0018845142880801532,0.03023940641103292,non-ionic
 10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9931,355.3,5.7,liquidus,theophylline,10,ThermoML,394.82862096499014,306.2864640934614,,dilute,0.006900000000000017,0.002097543722970906,0.033053181292774694,non-ionic
 10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.992,364.5,8.4,liquidus,theophylline,10,ThermoML,400.2385708754063,310.3286176474717,,dilute,0.008000000000000007,0.0028249794958268236,0.04231789755401084,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,,251.7,0.7,eutectic,,9,ThermoML,,,,,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,1.0,258.7,0.7,liquidus,1-octanol,11,ThermoML,258.6,258.6,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.8974,256.2,0.7,liquidus,1-octanol,11,ThermoML,255.7747975150689,256.08498394089713,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.8503,253.4,0.7,liquidus,1-octanol,11,ThermoML,254.1621481187523,254.8506154429561,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.799,252.9,0.7,liquidus,1-octanol,11,ThermoML,252.14254774459758,253.44056235230698,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.6511,257.0,0.7,liquidus,octanoic acid,13,ThermoML,239.46267576563463,258.8178842299307,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.602,264.3,0.7,liquidus,octanoic acid,13,ThermoML,246.51514263689864,262.29392456640926,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.5499,268.8,0.7,liquidus,octanoic acid,13,ThermoML,253.12853711456626,265.62707506474607,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.5036,270.4,0.7,liquidus,octanoic acid,13,ThermoML,258.3512011642624,268.34115883505945,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.4065,275.0,0.7,liquidus,octanoic acid,13,ThermoML,267.591138853479,273.4390418442128,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.2987,280.1,0.7,liquidus,octanoic acid,13,ThermoML,275.59776680272125,278.3796108854172,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.1977,282.2,0.7,liquidus,octanoic acid,13,ThermoML,281.416828128213,282.49439705774734,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.1064,285.7,0.7,liquidus,octanoic acid,13,ThermoML,285.60054068350877,285.87924828248174,,concentrated,,,,non-ionic
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.0,289.7,0.7,liquidus,octanoic acid,13,ThermoML,289.5,289.5,,concentrated,,,,non-ionic
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,,256.3,1.1,eutectic,,20,ThermoML,,,,,,,,non-ionic
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,1.0,258.7,0.7,liquidus,1-octanol,21,ThermoML,258.6,258.6,,concentrated,,,,non-ionic
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.9639,256.7,0.7,liquidus,1-octanol,21,ThermoML,257.7012288757305,257.74026742248356,,concentrated,,,,non-ionic
@@ -233,6 +404,22 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0491,303.3,0.7,liquidus,decanoic acid,23,ThermoML,303.84760575185754,303.8930415080831,,concentrated,,,,non-ionic
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0,305.3,0.7,liquidus,decanoic acid,23,ThermoML,305.28,305.28,,concentrated,,,,non-ionic
 10.1016/j.jct.2015.04.021,choline chloride,levulinic acid,,262.7,1.3,eutectic,,1,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,,339.77,2.03,eutectic,,11,ThermoML,,,,,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,1.0,423.32,2.03,liquidus,adipic acid,12,ThermoML,425.5,425.5,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.946,424.24,2.03,liquidus,adipic acid,12,ThermoML,423.72593035044963,423.11558187319423,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.886,422.88,2.03,liquidus,adipic acid,12,ThermoML,422.74464586624464,420.335245394206,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.8200000000000001,422.5,2.03,liquidus,adipic acid,12,ThermoML,422.4072896060413,417.09724983783394,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.745,422.23,2.03,liquidus,adipic acid,12,ThermoML,422.5172006325348,413.15367514316154,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.661,421.58,2.03,liquidus,adipic acid,12,ThermoML,422.81378274059387,408.3385795496316,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.565,421.4,2.03,liquidus,adipic acid,12,ThermoML,422.8780122917484,402.18987409585185,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.45499999999999996,420.07,2.03,liquidus,adipic acid,12,ThermoML,421.93092415119673,394.00376372301173,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.32699999999999996,415.15,2.03,liquidus,adipic acid,12,ThermoML,418.2244493315985,382.13763299112463,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.17800000000000005,405.01,2.03,liquidus,adipic acid,12,ThermoML,406.4943149097357,362.06223513018085,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.14500000000000002,399.84,2.03,liquidus,adipic acid,12,ThermoML,401.68117039585223,355.7609052063172,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.11099999999999999,385.75,2.03,liquidus,adipic acid,12,ThermoML,395.0508756704861,347.87138594356384,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.07499999999999996,340.0,2.03,liquidus,adipic acid,12,ThermoML,384.90353123964,336.9092364385677,,dilute,0.07499999999999996,0.013014138731496757,0.08398035395233437,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.038000000000000034,340.6,2.03,liquidus,octadecanoic acid,13,ThermoML,343.1079735229419,343.0809953239936,,concentrated,,,,non-ionic
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.0,342.0,2.03,liquidus,octadecanoic acid,13,ThermoML,343.7,343.7,,concentrated,,,,non-ionic
 10.1016/j.jct.2019.06.033,succinic acid,water,0.0091,295.95,4.74,liquidus,succinic acid,5,ThermoML,282.8990489800872,296.38140938806316,,dilute,0.0091,0.01474172796551908,0.008924346300756154,aqueous
 10.1016/j.jct.2019.06.033,succinic acid,water,0.0106,299.85,5.3,liquidus,succinic acid,5,ThermoML,286.99817035114336,299.8024747773283,,dilute,0.0106,0.01699889350203356,0.010622231410548286,aqueous
 10.1016/j.jct.2019.06.033,succinic acid,water,0.0129,305.45,5.36,liquidus,succinic acid,5,ThermoML,292.3140694325491,304.3234471734838,,dilute,0.0129,0.020834967295495492,0.013534684534563739,aqueous
@@ -263,6 +450,40 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.jct.2019.06.033,adipic acid,water,0.0176,325.65,4.15,liquidus,adipic acid,9,ThermoML,328.33485288790985,301.7502093964035,,dilute,0.0176,0.015211150621923374,0.048781173187759735,aqueous
 10.1016/j.jct.2019.06.033,adipic acid,water,0.023,331.35,4.44,liquidus,adipic acid,9,ThermoML,332.95959490450423,307.67745831147334,,dilute,0.023,0.020897332226150686,0.0608711055670734,aqueous
 10.1016/j.jct.2019.06.033,adipic acid,water,0.0291,336.75,5.16,liquidus,adipic acid,9,ThermoML,336.6743830181419,313.08383377437775,,dilute,0.0291,0.02924625183462073,0.07456007872214464,aqueous
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.1003,341.47,0.5,liquidus,dodecanoic acid,7,ThermoML,273.6540061146093,273.59621253840845,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.1994,339.38,0.5,liquidus,dodecanoic acid,7,ThermoML,285.5098899778744,285.38838936079856,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.2999,337.16,0.5,liquidus,dodecanoic acid,7,ThermoML,293.0291329446791,292.8862661297958,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.4005,334.86,0.5,liquidus,dodecanoic acid,7,ThermoML,298.58346537948006,298.44344408018026,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.4999,331.93,0.5,liquidus,dodecanoic acid,7,ThermoML,302.9696155714766,302.847351878399,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.6007,328.53,0.5,liquidus,dodecanoic acid,7,ThermoML,306.69082708106225,306.5959404591907,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.6477,327.3,0.5,liquidus,dodecanoic acid,7,ThermoML,308.2405844559159,308.1602412208839,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.7002,322.13,0.5,liquidus,dodecanoic acid,7,ThermoML,309.8591940027908,309.79555470712313,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.7999,316.17,0.5,liquidus,dodecanoic acid,7,ThermoML,312.662375064445,312.6292178354631,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.8485,312.31,0.5,liquidus,dodecanoic acid,7,ThermoML,313.9221183843636,313.9014026527276,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.8999,313.04,0.5,liquidus,octadecanoic acid,8,ThermoML,310.661187323382,310.4254067449829,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.9499,316.23,0.5,liquidus,octadecanoic acid,8,ThermoML,301.90557970965665,301.6432909884521,,dilute,0.05010000000000003,0.15258721335153627,0.15486402434588323,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.10009999999999997,284.6,0.5,liquidus,octanoic acid,9,ThermoML,230.84163654652556,229.92234962230782,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.0,328.88,0.5,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.1,325.55,0.5,liquidus,tetradecanoic acid,10,ThermoML,324.7802182664223,324.77659368748897,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.2001,323.27,0.5,liquidus,tetradecanoic acid,10,ThermoML,322.3084971237155,322.2913663100457,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.2999,320.31,0.5,liquidus,tetradecanoic acid,10,ThermoML,319.5741498638936,319.5278752499231,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.3998,317.62,0.5,liquidus,tetradecanoic acid,10,ThermoML,316.4907904132512,316.3936199005586,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.5,313.86,0.5,liquidus,tetradecanoic acid,10,ThermoML,312.93253571053674,312.7540411455749,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.6,307.57,0.5,liquidus,tetradecanoic acid,10,ThermoML,308.7198213194601,308.4197433776383,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.6991,303.61,0.5,liquidus,tetradecanoic acid,10,ThermoML,303.5337746067535,303.06141784866384,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.7996,297.88,0.5,liquidus,tetradecanoic acid,10,ThermoML,296.4382352731521,295.7259141215943,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.1207,334.41,0.5,liquidus,decanoic acid,11,ThermoML,256.4180838449982,256.17667263904883,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.1981,331.28,0.5,liquidus,decanoic acid,11,ThermoML,266.5518452694298,266.2101697076965,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.2993,328.95,0.5,liquidus,decanoic acid,11,ThermoML,275.57016233114314,275.18728392206134,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.3991,326.1,0.5,liquidus,decanoic acid,11,ThermoML,282.1815060887644,281.814118576054,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.5032,322.74,0.5,liquidus,decanoic acid,11,ThermoML,287.702221276404,287.38823158892546,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.5998,319.51,0.5,liquidus,decanoic acid,11,ThermoML,292.0047189719481,291.7606072886649,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.7043,313.43,0.5,liquidus,decanoic acid,11,ThermoML,296.0368540665282,295.87762247034794,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.7496,305.79,0.5,liquidus,decanoic acid,11,ThermoML,297.62985086647825,297.50699244395713,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.7937,304.69,0.5,liquidus,decanoic acid,11,ThermoML,299.1064973549256,299.0170928450367,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.8484,299.37,0.5,liquidus,decanoic acid,11,ThermoML,300.84942722316043,300.7971102991637,,concentrated,,,,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.9009,298.41,0.5,liquidus,hexadecanoic acid,12,ThermoML,299.44142875084947,298.87907952303084,,dilute,0.09909999999999997,0.09223194227146908,0.09595277138864859,non-ionic
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.9502,302.9,0.5,liquidus,hexadecanoic acid,12,ThermoML,289.8140403281845,289.1867467652917,,dilute,0.049799999999999955,0.12568783305837147,0.13014818072000436,non-ionic
 10.1016/j.tca.2011.10.010,choline chloride,glycerol,0.33,237.0,2.03,liquidus,choline chloride,2,ThermoML,,228.06257319624723,below 155 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
 10.1016/j.tca.2011.10.010,choline chloride,ethylene glycol,0.33,207.14,2.03,liquidus,choline chloride,5,ThermoML,,228.06257319624723,below 100 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
 10.1016/j.tca.2012.09.024,caffeine,paracetamol,,411.61,0.01,eutectic,,9,ThermoML,,,,,,,,non-ionic
@@ -286,6 +507,7 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.6,410.55,0.5,liquidus,citric acid,16,ThermoML,412.6308900059982,412.33051848719293,,concentrated,,,,non-ionic
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.19999999999999996,431.85,0.5,liquidus,paracetamol,17,ThermoML,429.89119844263615,430.52507450531505,,concentrated,,,,non-ionic
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.09999999999999998,436.75,0.5,liquidus,paracetamol,17,ThermoML,437.1519450656058,437.3289174989803,,concentrated,,,,non-ionic
+10.1016/j.tca.2018.11.002,decanoic acid,tetradecanoic acid,,299.17,2.85,eutectic,,3,ThermoML,,,,,,,,non-ionic
 10.1016/j.tca.2019.02.007,aspirin,caffeine,,379.9,1.1,eutectic,,9,ThermoML,,,,,,,,non-ionic
 10.1016/j.tca.2019.02.007,aspirin,caffeine,1.0,412.4,2.0,liquidus,aspirin,10,ThermoML,412.7,412.7,,concentrated,,,,non-ionic
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.954,411.5,2.0,liquidus,aspirin,10,ThermoML,410.37045923396226,410.56062116311944,,concentrated,,,,non-ionic
@@ -304,6 +526,31 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.11099999999999999,496.2,4.0,liquidus,caffeine,11,ThermoML,495.75050469809526,496.3546263929174,,concentrated,,,,non-ionic
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.05400000000000005,504.5,4.0,liquidus,caffeine,11,ThermoML,502.85368786591965,502.9905030817492,,concentrated,,,,non-ionic
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.0,508.4,4.0,liquidus,caffeine,11,ThermoML,509.07,509.07,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.0,335.75,4.0,liquidus,hexadecanoic acid,8,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.4111653773773259,327.95,4.0,liquidus,hexadecanoic acid,8,ThermoML,316.77467363387694,327.2862937937315,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.5697114193693135,318.35,4.0,liquidus,hexadecanoic acid,8,ThermoML,302.56798638419286,321.9005837063107,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.7816139234155409,309.05,4.0,liquidus,hexadecanoic acid,8,ThermoML,278.9384241505366,310.84180098764864,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.8369383303445311,303.95,4.0,liquidus,hexadecanoic acid,8,ThermoML,270.7849737171534,306.3088831602397,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.0,332.15,4.0,liquidus,hexadecanoic acid,9,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.4111653773773259,322.15,4.0,liquidus,hexadecanoic acid,9,ThermoML,316.77467363387694,327.2862937937315,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.5697114193693135,320.15,4.0,liquidus,hexadecanoic acid,9,ThermoML,302.56798638419286,321.9005837063107,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.7816139234155409,313.15,4.0,liquidus,hexadecanoic acid,9,ThermoML,278.9384241505366,310.84180098764864,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.8369383303445311,303.15,4.0,liquidus,hexadecanoic acid,9,ThermoML,270.7849737171534,306.3088831602397,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.0,334.25,4.0,liquidus,hexadecanoic acid,10,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.4111653773773259,324.95,4.0,liquidus,hexadecanoic acid,10,ThermoML,316.77467363387694,327.2862937937315,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.5697114193693135,314.75,4.0,liquidus,hexadecanoic acid,10,ThermoML,302.56798638419286,321.9005837063107,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.7816139234155409,303.15,4.0,liquidus,hexadecanoic acid,10,ThermoML,278.9384241505366,310.84180098764864,,concentrated,,,,non-ionic
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.8369383303445311,301.15,4.0,liquidus,hexadecanoic acid,10,ThermoML,270.7849737171534,306.3088831602397,,concentrated,,,,non-ionic
+10.1021/acs.jced.5b00371,decanoic acid,dodecanoic acid,,296.11,2.03,eutectic,,11,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,decanoic acid,tetradecanoic acid,,298.27,2.03,eutectic,,13,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,decanoic acid,hexadecanoic acid,,300.66,2.03,eutectic,,15,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,decanoic acid,octadecanoic acid,,303.33,2.03,eutectic,,17,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,dodecanoic acid,tetradecanoic acid,,308.94,2.03,eutectic,,19,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,dodecanoic acid,hexadecanoic acid,,310.16,4.02,eutectic,,21,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,dodecanoic acid,octadecanoic acid,,312.64,8.01,eutectic,,23,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,hexadecanoic acid,tetradecanoic acid,,320.0,4.02,eutectic,,25,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,octadecanoic acid,tetradecanoic acid,,320.28,2.03,eutectic,,27,ThermoML,,,,,,,,non-ionic
+10.1021/acs.jced.5b00371,hexadecanoic acid,octadecanoic acid,,329.86,8.01,eutectic,,29,ThermoML,,,,,,,,non-ionic
 10.1021/acs.jced.7b00288,paracetamol,water,0.00132,288.24,4.0,liquidus,paracetamol,3,ThermoML,294.3686128468933,233.18449918432765,,dilute,0.00132,0.0010093337677150437,0.019057318705376847,aqueous
 10.1021/acs.jced.7b00288,paracetamol,water,0.00153,293.62,4.0,liquidus,paracetamol,3,ThermoML,297.7890097049922,235.67374648054334,,dilute,0.00153,0.0012777857423033176,0.023444721322085672,aqueous
 10.1021/acs.jced.7b00288,paracetamol,water,0.00181,298.66,4.0,liquidus,paracetamol,3,ThermoML,301.7190955800621,238.5728192835848,,dilute,0.00181,0.0015882767507890032,0.02827487141056283,aqueous
@@ -327,12 +574,162 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1021/acs.jced.8b00496,glutaric acid,water,0.2612,313.35,12.74,liquidus,glutaric acid,3,ThermoML,293.58558066656946,309.64734082605554,,concentrated,,,,aqueous
 10.1021/acs.jced.8b00496,glutaric acid,water,0.281,315.85,14.82,liquidus,glutaric acid,3,ThermoML,297.25664523381283,312.4597478116004,,concentrated,,,,aqueous
 10.1021/acs.jced.8b00496,glutaric acid,water,0.2918,317.65,18.48,liquidus,glutaric acid,3,ThermoML,299.2005475068304,313.93144687132497,,concentrated,,,,aqueous
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.9203,276.14,1.5,liquidus,dodecanoic acid,7,ThermoML,245.80560134035306,269.8655412934912,,dilute,0.0797,0.2661629112428136,0.11690484780649782,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.8364,286.46,1.23,liquidus,dodecanoic acid,7,ThermoML,262.43996076189694,281.8894741847415,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.7162999999999999,295.65,0.96,liquidus,dodecanoic acid,7,ThermoML,278.1070562890655,291.8430183432452,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.5896,301.55,0.84,liquidus,dodecanoic acid,7,ThermoML,290.1735263785047,298.9222258027848,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.4829,305.93,0.79,liquidus,dodecanoic acid,7,ThermoML,298.05660061653043,303.53079643351737,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.40249999999999997,307.86,0.76,liquidus,dodecanoic acid,7,ThermoML,302.9079415851579,306.48562762349064,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.2892,311.34,0.77,liquidus,dodecanoic acid,7,ThermoML,308.43297987452246,310.1128106382241,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.22209999999999996,313.27,0.75,liquidus,dodecanoic acid,7,ThermoML,311.0974714539269,312.0312822291071,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.11099999999999999,316.02,0.73,liquidus,dodecanoic acid,7,ThermoML,314.7034867945285,314.9144332070793,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.0,317.71,0.7,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.8701,284.96,1.19,liquidus,dodecanoic acid,8,ThermoML,265.0744433642023,277.91788295175735,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.7744,293.48,1.05,liquidus,dodecanoic acid,8,ThermoML,277.69988969945,287.61548998516946,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.6828000000000001,298.68,0.88,liquidus,dodecanoic acid,8,ThermoML,286.53041936104506,293.9474751942461,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.593,302.61,0.82,liquidus,dodecanoic acid,8,ThermoML,293.43225386801714,298.75893800113056,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.47240000000000004,306.97,0.78,liquidus,dodecanoic acid,8,ThermoML,300.81521751786505,303.93839109750104,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.40269999999999995,308.84,0.75,liquidus,dodecanoic acid,8,ThermoML,304.32157445700807,306.47871611161895,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.30500000000000005,311.2,0.75,liquidus,dodecanoic acid,8,ThermoML,308.49064324901116,309.63840024261896,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.2508,312.65,0.75,liquidus,dodecanoic acid,8,ThermoML,310.48551322973805,311.22891815002936,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.12760000000000005,315.61,0.73,liquidus,dodecanoic acid,8,ThermoML,314.3299791463795,314.5041254703906,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.0,317.71,0.7,liquidus,dodecanoic acid,8,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.0623,277.62,1.83,liquidus,dodecanoic acid,9,ThermoML,248.74053335881857,265.97981014170773,,dilute,0.0623,0.24474141089605572,0.12763806135175385,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.1304,288.32,1.31,liquidus,dodecanoic acid,9,ThermoML,262.8990671694236,277.98311471523425,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.2329,295.59,0.94,liquidus,dodecanoic acid,9,ThermoML,276.34264216213427,288.1956499468518,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.3479,301.05,0.86,liquidus,dodecanoic acid,9,ThermoML,287.3003370885872,295.71240430084794,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.4509,305.7,0.81,liquidus,dodecanoic acid,9,ThermoML,295.0354658896331,300.78199413520775,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.5318,308.05,0.75,liquidus,dodecanoic acid,9,ThermoML,300.086546162028,304.09946331972526,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.6814,311.55,0.74,liquidus,dodecanoic acid,9,ThermoML,307.5296905674452,309.2225258722472,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.7288,312.8,0.74,liquidus,dodecanoic acid,9,ThermoML,309.45567054854365,310.6423051311669,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.86,315.92,0.72,liquidus,dodecanoic acid,9,ThermoML,313.9063793390189,314.1932174549507,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,1.0,317.71,0.7,liquidus,dodecanoic acid,9,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.911,305.41,1.08,liquidus,hexadecanoic acid,10,ThermoML,287.25313573890077,297.3224066395147,,dilute,0.08899999999999997,0.24720836722601774,0.15372529679288863,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.7883,314.74,0.97,liquidus,hexadecanoic acid,10,ThermoML,302.27282327366987,310.35295733045757,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.6854,319.42,0.84,liquidus,hexadecanoic acid,10,ThermoML,310.6002578060592,316.69800169452117,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.6218,322.04,0.84,liquidus,hexadecanoic acid,10,ThermoML,314.80010545801986,319.7363303924279,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.5096,327.15,0.8,liquidus,hexadecanoic acid,10,ThermoML,320.9641395109449,324.12399154536547,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.4327,328.87,0.72,liquidus,hexadecanoic acid,10,ThermoML,324.45433468934607,326.63721667172825,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.3204,330.71,0.71,liquidus,hexadecanoic acid,10,ThermoML,328.69389595731593,329.80807768981964,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.21020000000000005,331.76,0.73,liquidus,hexadecanoic acid,10,ThermoML,332.0493037095771,332.4935832857966,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.12560000000000004,334.48,0.73,liquidus,hexadecanoic acid,10,ThermoML,334.18795155192197,334.33703109140583,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.0,336.13,0.7,liquidus,hexadecanoic acid,10,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.911,306.51,1.1,liquidus,hexadecanoic acid,11,ThermoML,291.09240436065096,297.3224066395147,,dilute,0.08899999999999997,0.22642926494468743,0.16521921439876278,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.7883,316.21,0.99,liquidus,hexadecanoic acid,11,ThermoML,305.27204317198397,310.35295733045757,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.6855,320.95,0.83,liquidus,hexadecanoic acid,11,ThermoML,312.8728786692681,316.6928054741006,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.6218,323.24,0.78,liquidus,hexadecanoic acid,11,ThermoML,316.65560590252034,319.7363303924279,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.5097,326.67,0.76,liquidus,hexadecanoic acid,11,ThermoML,322.15617719647304,324.12050010015287,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.4325,328.41,0.74,liquidus,hexadecanoic acid,11,ThermoML,325.2898951089121,326.64334544959104,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.3204,331.2,0.74,liquidus,hexadecanoic acid,11,ThermoML,329.1157632707564,329.80807768981964,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.20999999999999996,333.55,0.73,liquidus,hexadecanoic acid,11,ThermoML,332.22153822768047,332.4981449583764,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.12560000000000004,334.95,0.71,liquidus,hexadecanoic acid,11,ThermoML,334.2436983936666,334.33703109140583,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.0,336.13,0.7,liquidus,hexadecanoic acid,11,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.9318,307.27,1.28,liquidus,hexadecanoic acid,12,ThermoML,288.54908688016104,293.53642888715643,,dilute,0.06820000000000004,0.24189727562661326,0.17360632697129422,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.8867,311.76,1.06,liquidus,hexadecanoic acid,12,ThermoML,295.2467871085432,300.84125918191467,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.7966,317.46,0.91,liquidus,hexadecanoic acid,12,ThermoML,304.2228855210774,309.7264284051277,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.7156,320.97,0.82,liquidus,hexadecanoic acid,12,ThermoML,310.3016098097033,315.0570087995384,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.6343,324.04,0.77,liquidus,hexadecanoic acid,12,ThermoML,315.3599261413399,319.1773660127859,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.41759999999999997,330.06,0.74,liquidus,hexadecanoic acid,12,ThermoML,325.5154635171465,327.0945998166697,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.21009999999999995,334.39,0.72,liquidus,hexadecanoic acid,12,ThermoML,332.1359374603086,332.49586425081554,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.1372,334.98,0.71,liquidus,hexadecanoic acid,12,ThermoML,333.9470527212463,334.0939274783851,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.09689999999999999,335.59,0.7,liquidus,hexadecanoic acid,12,ThermoML,334.85487243702715,334.926373355231,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.0,336.13,0.7,liquidus,hexadecanoic acid,12,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.9,315.69,1.04,liquidus,octadecanoic acid,13,ThermoML,300.87678547830706,310.41235621837296,,dilute,0.09999999999999998,0.2486722366575228,0.14880375284964928,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.7999,322.81,0.95,liquidus,octadecanoic acid,13,ThermoML,311.7495514641462,319.74113719790626,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.6982999999999999,327.67,0.85,liquidus,octadecanoic acid,13,ThermoML,319.4349581610354,325.5324551646944,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.5999,331.9,0.8,liquidus,octadecanoic acid,13,ThermoML,325.2653333732013,329.63696452218085,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.5,334.82,0.75,liquidus,octadecanoic acid,13,ThermoML,330.05874326695147,332.95181305847484,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.4,337.0,0.73,liquidus,octadecanoic acid,13,ThermoML,333.9719470539915,335.71326019885566,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.29990000000000006,339.14,0.73,liquidus,octadecanoic acid,13,ThermoML,337.1734268567189,338.0862316896383,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.19999999999999996,340.75,0.72,liquidus,octadecanoic acid,13,ThermoML,339.7883646595302,340.16489595498524,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.09989999999999999,342.82,0.72,liquidus,octadecanoic acid,13,ThermoML,341.9365421095863,342.02349835457665,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.0,344.08,0.7,liquidus,octadecanoic acid,13,ThermoML,343.7,343.7,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.9,320.28,0.94,liquidus,octadecanoic acid,14,ThermoML,304.81665088968055,310.41235621837296,,dilute,0.09999999999999998,0.290096995838497,0.20802333271367482,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.8,326.15,0.88,liquidus,octadecanoic acid,14,ThermoML,314.14888019678693,319.7342125465507,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.7,330.09,0.77,liquidus,octadecanoic acid,14,ThermoML,320.8768768400507,325.4513349210931,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.5999,332.33,0.76,liquidus,octadecanoic acid,14,ThermoML,326.25924886067463,329.63696452218085,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.49939999999999996,335.58,0.75,liquidus,octadecanoic acid,14,ThermoML,330.68864079183066,332.9698289559143,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.4001,337.51,0.72,liquidus,octadecanoic acid,14,ThermoML,334.3084554652464,335.7107147318288,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.30000000000000004,339.08,0.72,liquidus,octadecanoic acid,14,ThermoML,337.3375294912039,338.0840192475967,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.19999999999999996,340.69,0.72,liquidus,octadecanoic acid,14,ThermoML,339.85306058211125,340.16489595498524,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.09999999999999998,342.27,0.72,liquidus,octadecanoic acid,14,ThermoML,341.94869915738883,342.0217372228063,,concentrated,,,,non-ionic
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.0,344.08,0.7,liquidus,octadecanoic acid,14,ThermoML,343.7,343.7,,concentrated,,,,non-ionic
 10.1021/acs.jced.9b00474,choline chloride,urea,,305.3,3.0,eutectic,,3,ThermoML,,,,,,,,"ionic HBA (ChCl, betaine)"
 10.1021/acs.jced.9b00474,choline chloride,urea,0.101,398.25,3.01,liquidus,urea,4,ThermoML,364.9064289459232,386.7708309023881,,concentrated,,,,"ionic HBA (ChCl, betaine)"
 10.1021/acs.jced.9b00474,choline chloride,urea,0.203,376.95,3.01,liquidus,urea,4,ThermoML,,368.9297522234081,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
 10.1021/acs.jced.9b00474,choline chloride,urea,0.301,350.75,3.02,liquidus,urea,4,ThermoML,,352.62554723359676,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
 10.1021/acs.jced.9b00474,choline chloride,urea,0.352,314.55,3.05,liquidus,choline chloride,5,ThermoML,,238.1732692319487,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
 10.1021/acs.jced.9b00474,choline chloride,urea,0.403,341.75,3.05,liquidus,choline chloride,5,ThermoML,,261.878426679273,below 122 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.0,316.94,1.16,liquidus,dodecanoic acid,7,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.101,314.86,1.16,liquidus,dodecanoic acid,7,ThermoML,315.1596326107421,315.15843125343775,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.1993,311.94,1.16,liquidus,dodecanoic acid,7,ThermoML,312.6551856963396,312.6506923823445,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.2999,308.8,1.16,liquidus,dodecanoic acid,7,ThermoML,309.8032725041514,309.79254202790685,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.4001,304.61,1.16,liquidus,dodecanoic acid,7,ThermoML,306.5879465676602,306.5684100064593,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.4457,302.8,1.16,liquidus,dodecanoic acid,7,ThermoML,304.96852238668555,304.9440388319609,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.5002,299.06,1.16,liquidus,dodecanoic acid,7,ThermoML,302.87450690818764,302.84331914115035,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.7516,294.35,1.16,liquidus,decanoic acid,8,ThermoML,297.59012292250975,297.5770402348979,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.7998,298.15,1.16,liquidus,decanoic acid,8,ThermoML,299.22918676875366,299.2205033612532,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.9,301.94,1.16,liquidus,decanoic acid,8,ThermoML,302.3941747474118,302.3918320097278,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,dodecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,8,ThermoML,305.28,305.28,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.0,327.48,1.16,liquidus,tetradecanoic acid,10,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.0986,325.01,1.16,liquidus,tetradecanoic acid,10,ThermoML,324.8087842328947,324.8096116946513,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.1968,322.49,1.16,liquidus,tetradecanoic acid,10,ThermoML,322.3745476954604,322.37750269388084,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.2997,319.72,1.16,liquidus,tetradecanoic acid,10,ThermoML,319.52908758698834,319.5337477452392,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.3985,316.49,1.16,liquidus,tetradecanoic acid,10,ThermoML,316.43231177443863,316.43723953915634,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.4979,312.27,1.16,liquidus,tetradecanoic acid,10,ThermoML,312.83461286986744,312.8366161633443,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.5986,307.94,1.16,liquidus,tetradecanoic acid,10,ThermoML,308.49283318178743,308.4866820397783,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.649,305.12,1.16,liquidus,tetradecanoic acid,10,ThermoML,305.9496432783122,305.9368003838367,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.8475,298.2,1.16,liquidus,decanoic acid,11,ThermoML,300.7789180517254,300.76859653137603,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.9013,301.1,1.16,liquidus,decanoic acid,11,ThermoML,302.43597843017983,302.4310296508404,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.9503,302.31,1.16,liquidus,decanoic acid,11,ThermoML,303.8770912547334,303.8757335280886,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,tetradecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,11,ThermoML,305.28,305.28,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.0,335.44,1.16,liquidus,hexadecanoic acid,12,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.1207,332.87,1.16,liquidus,hexadecanoic acid,12,ThermoML,334.44207743750167,334.43885900593983,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.1981,331.23,1.16,liquidus,hexadecanoic acid,12,ThermoML,332.777890103869,332.76772853057605,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.2993,328.87,1.16,liquidus,hexadecanoic acid,12,ThermoML,330.3782764160977,330.3509571159088,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.3991,326.06,1.16,liquidus,hexadecanoic acid,12,ThermoML,327.69820868646184,327.6407439293605,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.5032,322.75,1.16,liquidus,hexadecanoic acid,12,ThermoML,324.4537338669665,324.34613040481685,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.5998,320.07,1.16,liquidus,hexadecanoic acid,12,ThermoML,320.85733424559595,320.6810971540071,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.7043,313.38,1.16,liquidus,hexadecanoic acid,12,ThermoML,315.9687272458772,315.688550774527,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.7496,310.15,1.16,liquidus,hexadecanoic acid,12,ThermoML,313.34684674197933,313.0108191779015,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.7937,304.68,1.16,liquidus,hexadecanoic acid,12,ThermoML,310.34469199628825,309.94790609501155,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.8484,299.28,1.16,liquidus,hexadecanoic acid,12,ThermoML,305.6778994482759,305.1985278274067,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.9009,300.2,1.16,liquidus,decanoic acid,13,ThermoML,302.44335211899903,302.4189737811291,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.9502,303.08,1.16,liquidus,decanoic acid,13,ThermoML,303.8794626220383,303.872847994113,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,hexadecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,13,ThermoML,305.28,305.28,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.0,341.91,1.16,liquidus,octadecanoic acid,14,ThermoML,343.7,343.7,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.1013,340.66,1.16,liquidus,octadecanoic acid,14,ThermoML,342.0021980587714,341.9988263387634,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.1989,338.62,1.16,liquidus,octadecanoic acid,14,ThermoML,340.20169993445484,340.186441605939,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.2967,336.62,1.16,liquidus,octadecanoic acid,14,ThermoML,338.1960748510049,338.1568787018584,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.395,334.28,1.16,liquidus,octadecanoic acid,14,ThermoML,335.9207352437436,335.84004443370463,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.5032,330.81,1.16,liquidus,octadecanoic acid,14,ThermoML,333.00936679698793,332.85539480617325,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.5972,327.79,1.16,liquidus,octadecanoic acid,14,ThermoML,329.98516905390557,329.73602149981645,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.7044,324.43,1.16,liquidus,octadecanoic acid,14,ThermoML,325.64457242235386,325.2394139452883,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.8012,317.93,1.16,liquidus,octadecanoic acid,14,ThermoML,320.25245518045824,319.6508691422115,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.9002,305.78,1.16,liquidus,octadecanoic acid,14,ThermoML,311.25244641654666,310.3862192677202,,dilute,0.0998,0.06458225040491629,0.06975591764705279,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.95,301.72,1.16,liquidus,decanoic acid,15,ThermoML,303.878432623413,303.86707617946274,,concentrated,,,,non-ionic
+10.1021/je060146z,decanoic acid,octadecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,15,ThermoML,305.28,305.28,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.0,327.48,1.16,liquidus,tetradecanoic acid,17,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.1004,325.72,1.16,liquidus,tetradecanoic acid,17,ThermoML,324.7628167615584,324.7671517715216,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.1997,323.24,1.16,liquidus,tetradecanoic acid,17,ThermoML,322.28409385141646,322.30182353538106,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.3002,319.37,1.16,liquidus,tetradecanoic acid,17,ThermoML,319.47868660459994,319.5190637656146,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.4001,316.37,1.16,liquidus,tetradecanoic acid,17,ThermoML,316.31047847118253,316.3835421239518,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.5002,310.96,1.16,liquidus,tetradecanoic acid,17,ThermoML,312.62955048127753,312.7461610572686,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.7996,310.61,1.16,liquidus,dodecanoic acid,18,ThermoML,312.60172737785064,312.6211601040089,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.8996,315.03,1.16,liquidus,dodecanoic acid,18,ThermoML,315.1683319677439,315.1729966545114,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,1.0,316.94,1.16,liquidus,dodecanoic acid,18,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.0,335.44,1.16,liquidus,hexadecanoic acid,20,ThermoML,336.8,336.8,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.1001,333.95,1.16,liquidus,hexadecanoic acid,20,ThermoML,334.8598227934137,334.8614960213917,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.2,331.76,1.16,liquidus,hexadecanoic acid,20,ThermoML,332.7186729920403,332.7249260765815,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.3,329.19,1.16,liquidus,hexadecanoic acid,20,ThermoML,330.31934857244346,330.33318232729425,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.4,326.06,1.16,liquidus,hexadecanoic acid,20,ThermoML,327.59117381131784,327.614524663727,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.5,321.88,1.16,liquidus,hexadecanoic acid,20,ThermoML,324.4215294492261,324.4562417381904,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.5999,314.39,1.16,liquidus,hexadecanoic acid,20,ThermoML,320.6288729401735,320.67690910300837,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.8481,310.64,1.16,liquidus,dodecanoic acid,21,ThermoML,313.8940017591657,313.8911913591879,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.8968,313.5,1.16,liquidus,dodecanoic acid,21,ThermoML,315.1066619942194,315.10495303508975,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,1.0,316.94,1.16,liquidus,dodecanoic acid,21,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,octadecanoic acid,0.0,341.91,1.16,liquidus,octadecanoic acid,22,ThermoML,343.7,343.7,,concentrated,,,,non-ionic
+10.1021/je060146z,dodecanoic acid,octadecanoic acid,1.0,316.94,1.16,liquidus,dodecanoic acid,23,ThermoML,317.5,317.5,,concentrated,,,,non-ionic
 10.1021/je100749m,adipic acid,benzoic acid,,378.0,0.4,eutectic,,7,ThermoML,,,,,,,,non-ionic
 10.1021/je100749m,adipic acid,benzoic acid,0.0,396.08,0.81,liquidus,benzoic acid,9,ThermoML,395.37,395.37,,concentrated,,,,non-ionic
 10.1021/je100749m,adipic acid,benzoic acid,0.0493,391.84,0.88,liquidus,benzoic acid,9,ThermoML,391.79226540262465,391.7349237556417,,concentrated,,,,non-ionic
@@ -442,6 +839,58 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1021/je7005693,2-propanol,aspirin,0.857,325.8,0.8,liquidus,aspirin,4,ThermoML,305.0622305510046,339.61151648878456,,concentrated,,,,non-ionic
 10.1021/je7005693,2-propanol,aspirin,0.847,327.7,0.8,liquidus,aspirin,4,ThermoML,308.2589188203776,341.71472394631866,,concentrated,,,,non-ionic
 10.1021/je7005693,2-propanol,aspirin,0.833,330.2,0.8,liquidus,aspirin,4,ThermoML,312.5083775404764,344.47811995114216,,concentrated,,,,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9958,291.95,2.17,liquidus,octadecanoic acid,1,ThermoML,259.6217150238752,273.8917644569509,,dilute,0.0041999999999999815,0.059909405825499334,0.022236028445751073,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9945,294.75,1.73,liquidus,octadecanoic acid,1,ThermoML,262.5790443059428,276.66060151938825,,dilute,0.005499999999999949,0.07336774752282837,0.028271214836464074,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9923,298.05,1.35,liquidus,octadecanoic acid,1,ThermoML,266.3592429882756,280.19491968323524,,dilute,0.00770000000000004,0.09254649219419984,0.037302584570746485,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9897,301.15,0.92,liquidus,octadecanoic acid,1,ThermoML,269.71404759676284,283.32439815673075,,dilute,0.010299999999999976,0.11419902703656462,0.04813192186687982,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9848,304.85,0.69,liquidus,octadecanoic acid,1,ThermoML,274.33549562528066,287.62147242096387,,dilute,0.015199999999999991,0.1449837276751803,0.06480449472611309,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9796,307.65,0.45,liquidus,octadecanoic acid,1,ThermoML,277.9367186015862,290.9580517385,,dilute,0.020399999999999974,0.17194586192646572,0.08077771561674324,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9687,311.05,0.35,liquidus,octadecanoic acid,1,ThermoML,283.34600935547604,295.9529900298002,,dilute,0.031299999999999994,0.20894237328787388,0.10499443317915301,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9544,313.95,0.3,liquidus,octadecanoic acid,1,ThermoML,288.27099456063235,300.48739242915525,,dilute,0.045599999999999974,0.24421060761842908,0.13072108193518336,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9362,316.45,0.28,liquidus,octadecanoic acid,1,ThermoML,292.8125061515216,304.653405478263,,dilute,0.06379999999999997,0.27744039402527537,0.1573970759783171,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.9155,319.05,0.26,liquidus,octadecanoic acid,1,ThermoML,296.7440478278959,308.2288656090942,,dilute,0.08450000000000002,0.314945448260635,0.19034126718407987,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.8941,320.35,0.25,liquidus,octadecanoic acid,1,ThermoML,300.0228695782132,311.1626301141286,,concentrated,,,,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.874,321.55,0.25,liquidus,octadecanoic acid,1,ThermoML,302.64766072851177,313.4594879221967,,concentrated,,,,non-ionic
+10.1021/je7006567,acetone,octadecanoic acid,0.8525,322.55,0.25,liquidus,octadecanoic acid,1,ThermoML,305.1259283133525,315.57120505946307,,concentrated,,,,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9975,291.45,2.64,liquidus,octadecanoic acid,2,ThermoML,266.19369489777404,268.71785173272366,,dilute,0.0024999999999999467,0.029391003144706246,0.02129235205309047,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9969,294.95,1.9,liquidus,octadecanoic acid,2,ThermoML,268.31887979780413,270.8392408000124,,dilute,0.0030999999999999917,0.04100864774415229,0.028755292780660382,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9943,299.85,1.36,liquidus,octadecanoic acid,2,ThermoML,274.44795593552055,277.03154993466296,,dilute,0.005700000000000038,0.06472960568015966,0.04328044144608279,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9897,304.85,0.8,liquidus,octadecanoic acid,2,ThermoML,280.5278909614076,283.32439815673075,,dilute,0.010299999999999976,0.10027868513860504,0.06480449472611309,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.982,309.45,0.48,liquidus,octadecanoic acid,2,ThermoML,286.3298498019867,289.52932807884605,,dilute,0.018000000000000016,0.1441552507524357,0.09287308802512859,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.972,312.35,0.34,liquidus,octadecanoic acid,2,ThermoML,290.9426579759479,294.6365642882669,,dilute,0.028000000000000025,0.17731181335804613,0.11589146185842503,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9594,314.75,0.3,liquidus,octadecanoic acid,2,ThermoML,294.844218632942,299.0731202979176,,dilute,0.04059999999999997,0.20795138128135882,0.13876928666003888,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9502,316.25,0.28,liquidus,octadecanoic acid,2,ThermoML,297.0128603778402,301.569259472648,,dilute,0.049799999999999955,0.22859871478374227,0.15509275197073805,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.944,316.85,0.26,liquidus,octadecanoic acid,2,ThermoML,298.27304714442226,303.02218792313056,,dilute,0.05600000000000005,0.23718817928695896,0.16209988907790576,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9269000000000001,318.55,0.26,liquidus,octadecanoic acid,2,ThermoML,301.19764274689675,306.37442695196256,,dilute,0.07309999999999994,0.26258219924496884,0.18355458117401474,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.9074,319.95,0.25,liquidus,octadecanoic acid,2,ThermoML,303.9048139273123,309.4117942922776,,dilute,0.09260000000000002,0.28471344720512193,0.2031377681684761,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.8759,321.95,0.25,liquidus,octadecanoic acid,2,ThermoML,307.4855155306497,313.25732116561335,,concentrated,,,,non-ionic
+10.1021/je7006567,ethanol,octadecanoic acid,0.8454,323.65,0.25,liquidus,octadecanoic acid,2,ThermoML,310.40415139545604,316.2068800375327,,concentrated,,,,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9966,293.75,1.12,liquidus,octadecanoic acid,4,ThermoML,301.5287672707019,271.7605244150156,,dilute,0.0033999999999999586,0.0007598996735888336,0.025961348785922194,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9955,294.95,1.24,liquidus,octadecanoic acid,4,ThermoML,302.83085618143815,274.59487637286094,,dilute,0.0044999999999999485,0.0009444797441525466,0.028755292780660382,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9927,298.45,1.01,liquidus,octadecanoic acid,4,ThermoML,304.94790341709165,279.6285600125363,,dilute,0.007299999999999973,0.0018246550399948728,0.03856126498409598,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9897,300.65,0.62,liquidus,octadecanoic acid,4,ThermoML,306.3578622066314,283.32439815673075,,dilute,0.010299999999999976,0.0028316211863234973,0.04620975717894446,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9839,303.55,0.41,liquidus,octadecanoic acid,4,ThermoML,308.08997490412014,288.26774255640936,,dilute,0.016100000000000003,0.005281421266857878,0.05842237792878541,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9705,307.25,0.33,liquidus,octadecanoic acid,4,ThermoML,310.36682696807026,295.2517126291378,,dilute,0.02949999999999997,0.01292565796204425,0.07829406670774713,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.954,310.05,0.29,liquidus,octadecanoic acid,4,ThermoML,312.1323201387292,300.59428636899,,dilute,0.04600000000000004,0.027133854954666692,0.09725970951512948,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.929,313.45,0.28,liquidus,octadecanoic acid,4,ThermoML,314.1278598728481,306.00413463768746,,dilute,0.07099999999999995,0.06183478859985452,0.12591023885325384,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9144,315.05,0.26,liquidus,octadecanoic acid,4,ThermoML,315.1271893162145,308.395457760269,,dilute,0.08560000000000001,0.08443322759119198,0.1419024121155516,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.8924,316.75,0.25,liquidus,octadecanoic acid,4,ThermoML,316.50829936282906,311.3717068115865,,concentrated,,,,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.8577,319.05,0.25,liquidus,octadecanoic acid,4,ThermoML,318.4909801115352,315.08763529635183,,concentrated,,,,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.8127,321.55,0.25,liquidus,octadecanoic acid,4,ThermoML,320.82280045523885,318.8279869339752,,concentrated,,,,non-ionic
+10.1021/je7006567,n-hexane,octadecanoic acid,0.7603,323.55,0.25,liquidus,octadecanoic acid,4,ThermoML,323.2859734309413,322.2623217844356,,concentrated,,,,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9901,292.35,1.38,liquidus,octadecanoic acid,5,ThermoML,273.16828591168985,282.8942161220154,,dilute,0.00990000000000002,0.05249633400309264,0.02301853626740383,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9876,295.75,1.01,liquidus,octadecanoic acid,5,ThermoML,275.61244466519685,285.35716977841025,,dilute,0.012399999999999967,0.06852773045177529,0.030768856906916504,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9828,299.65,0.64,liquidus,octadecanoic acid,5,ThermoML,279.2324674152367,289.0138476756338,,dilute,0.017199999999999993,0.09161308716994739,0.04257527396586848,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9769,302.15,0.45,liquidus,octadecanoic acid,5,ThermoML,282.57033246246147,292.3909199459642,,dilute,0.02310000000000001,0.10930011061996794,0.05219831700334737,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9718,303.75,0.37,liquidus,octadecanoic acid,5,ThermoML,284.8734429583648,294.72031163421525,,dilute,0.028200000000000003,0.12186719923813152,0.059365123667657636,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9548,308.35,0.33,liquidus,octadecanoic acid,5,ThermoML,290.4994503103042,300.3796336852618,,dilute,0.04520000000000002,0.1636382567879325,0.08529855005690384,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9375,311.25,0.28,liquidus,octadecanoic acid,5,ThermoML,294.55843365209864,304.3947168625115,,dilute,0.0625,0.19443256015444432,0.10660738944747773,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9186,313.35,0.27,liquidus,octadecanoic acid,5,ThermoML,298.03363057376794,307.7484535733148,,dilute,0.08140000000000003,0.21898248370553808,0.12496773380444212,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8973,315.45,0.26,liquidus,octadecanoic acid,5,ThermoML,301.25518166295467,310.7605968803716,,concentrated,,,,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8777,317.15,0.26,liquidus,octadecanoic acid,5,ThermoML,303.8029400702971,313.06316483388287,,concentrated,,,,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8565,318.75,0.25,liquidus,octadecanoic acid,5,ThermoML,306.24851413846176,315.20064581368865,,concentrated,,,,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8210999999999999,321.05,0.25,liquidus,octadecanoic acid,5,ThermoML,309.8287890325784,318.19722019887195,,concentrated,,,,non-ionic
+10.1021/je7006567,2-propanol,octadecanoic acid,0.7899,321.95,0.25,liquidus,octadecanoic acid,5,ThermoML,312.60889007062315,320.4181312118455,,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.8335,295.3,1.01,liquidus,benzoic acid,1,ThermoML,,297.4827299959275,below 100 K,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.8199,297.65,1.02,liquidus,benzoic acid,1,ThermoML,,300.7438022751359,below 100 K,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.8078,300.15,1.02,liquidus,benzoic acid,1,ThermoML,,303.4990966278139,below 100 K,concentrated,,,,non-ionic
@@ -455,6 +904,62 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1021/je700677d,1-octanol,benzoic acid,0.7207,317.15,1.04,liquidus,benzoic acid,1,ThermoML,284.06357618193005,320.36961778971914,,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.7102999999999999,320.85,1.03,liquidus,benzoic acid,1,ThermoML,287.67232664025096,322.12111136575186,,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.7,322.15,1.01,liquidus,benzoic acid,1,ThermoML,291.1152521307397,323.8128455468362,,concentrated,,,,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.9881,292.85,0.6,liquidus,hexadecanoic acid,2,ThermoML,256.63813390134874,270.91068965400035,,dilute,0.011900000000000022,0.132179044073582,0.0649387639902589,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.98,297.25,0.48,liquidus,hexadecanoic acid,2,ThermoML,263.72669881565446,277.2661390727368,,dilute,0.020000000000000018,0.16922864158330345,0.08855369273434412,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.9672,301.65,0.39,liquidus,hexadecanoic acid,2,ThermoML,270.82651800847304,283.60547531908287,,dilute,0.03280000000000005,0.2134223908310957,0.1196684509575438,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.9571,304.05,0.32,liquidus,hexadecanoic acid,2,ThermoML,274.8234596100774,287.1683246963306,,dilute,0.04290000000000005,0.240613449032098,0.1405125449095103,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.9434,306.55,0.28,liquidus,hexadecanoic acid,2,ThermoML,279.0573187023729,290.941708765669,,dilute,0.056599999999999984,0.2713101264618599,0.1656513780323936,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.914,310.25,0.27,liquidus,hexadecanoic acid,2,ThermoML,285.6727381436574,296.82925121217835,,dilute,0.08599999999999997,0.3213757262285648,0.21031550078569597,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.8904,312.05,0.25,liquidus,hexadecanoic acid,2,ThermoML,289.6616773573407,300.35235504229905,,concentrated,,,,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.8351,315.45,0.25,liquidus,hexadecanoic acid,2,ThermoML,296.77618178454463,306.4803937858117,,concentrated,,,,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.7779,317.95,0.25,liquidus,hexadecanoic acid,2,ThermoML,302.4372577686501,311.1075580136659,,concentrated,,,,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.6885,321.05,0.25,liquidus,hexadecanoic acid,2,ThermoML,309.5527805637727,316.5362257261229,,concentrated,,,,non-ionic
+10.1021/je8005979,acetone,hexadecanoic acid,0.6232,322.95,0.25,liquidus,hexadecanoic acid,2,ThermoML,313.9097995029389,319.67455644334615,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9872,292.15,0.8,liquidus,hexadecanoic acid,3,ThermoML,268.53816536562164,271.7855002180626,,dilute,0.012800000000000034,0.09017622431035319,0.06175895680620446,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.983,295.35,0.59,liquidus,hexadecanoic acid,3,ThermoML,271.84619735974377,275.24491795216466,,dilute,0.017000000000000015,0.11414031060266559,0.07754110334537048,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9768,297.85,0.41,liquidus,hexadecanoic acid,3,ThermoML,275.5036127294297,279.1381232004523,,dilute,0.0232,0.13588170646795664,0.09231385093022353,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9607,302.75,0.38,liquidus,hexadecanoic acid,3,ThermoML,281.78324186499697,285.9952446318485,,dilute,0.0393,0.18624595566384808,0.12884838689343373,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9546,304.15,0.32,liquidus,hexadecanoic acid,3,ThermoML,283.5266211121885,287.93153615904674,,dilute,0.045399999999999996,0.20252749467985412,0.1414480156685304,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9435,306.25,0.29,liquidus,hexadecanoic acid,3,ThermoML,286.2020589655091,290.91731736197846,,dilute,0.056499999999999995,0.22855090184675111,0.16243479972241073,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9321,307.65,0.27,liquidus,hexadecanoic acid,3,ThermoML,288.49350112315204,293.4745389566926,,dilute,0.06789999999999996,0.24698987714493195,0.17794189167680666,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9071,310.05,0.26,liquidus,hexadecanoic acid,3,ThermoML,292.54457133035226,297.9415352665586,,dilute,0.09289999999999998,0.2807076551873193,0.20764927737262637,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.879,312.35,0.26,liquidus,hexadecanoic acid,3,ThermoML,296.17264588267653,301.8141757941069,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.8575,313.75,0.25,liquidus,hexadecanoic acid,3,ThermoML,298.5554636527156,304.26174582868816,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.8358,315.15,0.25,liquidus,hexadecanoic acid,3,ThermoML,300.72625886413033,306.41528978642566,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.7947,317.05,0.25,liquidus,hexadecanoic acid,3,ThermoML,304.38122789976217,309.87185244706444,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.7486999999999999,319.25,0.25,liquidus,hexadecanoic acid,3,ThermoML,307.9680318879155,313.06811471406,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.6759,321.55,0.25,liquidus,hexadecanoic acid,3,ThermoML,312.8796264478579,317.18501455481936,,concentrated,,,,non-ionic
+10.1021/je8005979,ethanol,hexadecanoic acid,0.605,323.65,0.25,liquidus,hexadecanoic acid,3,ThermoML,316.98709302681044,320.46206550262093,,concentrated,,,,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0154,293.75,0.41,liquidus,hexadecanoic acid,5,ThermoML,301.0722017486542,274.02993712760184,,dilute,0.0154,0.0026771282879793647,0.06924447446609266,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0257,297.15,0.37,liquidus,hexadecanoic acid,5,ThermoML,302.84353687559764,280.4436882249476,,dilute,0.0257,0.0056372287079395405,0.08794062612983708,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0379,299.95,0.3,liquidus,hexadecanoic acid,5,ThermoML,304.1804698374129,285.5125570757128,,dilute,0.0379,0.011326692734121312,0.10663715486389677,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0663,304.15,0.27,liquidus,hexadecanoic acid,5,ThermoML,306.33134941130527,293.14022260822446,,dilute,0.0663,0.037570926765581776,0.1414480156685304,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0947,306.75,0.26,liquidus,hexadecanoic acid,5,ThermoML,308.0383214727562,298.21940655722926,,dilute,0.0947,0.07288592783443532,0.16782749652694454,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.1284,309.55,0.25,liquidus,hexadecanoic acid,5,ThermoML,309.850399182161,302.69793833774537,,concentrated,,,,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.1658,311.35,0.25,liquidus,hexadecanoic acid,5,ThermoML,311.71405636632795,306.563734379122,,concentrated,,,,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.22,314.25,0.25,liquidus,hexadecanoic acid,5,ThermoML,314.22662461279424,310.95778355221904,,concentrated,,,,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.2846,317.05,0.25,liquidus,hexadecanoic acid,5,ThermoML,316.9874303952079,315.0683807625912,,concentrated,,,,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.3561,319.65,0.25,liquidus,hexadecanoic acid,5,ThermoML,319.78687285513615,318.736336802188,,concentrated,,,,non-ionic
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.4384,322.75,0.25,liquidus,hexadecanoic acid,5,ThermoML,322.7152267512854,322.21625733675177,,concentrated,,,,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.973,291.75,0.42,liquidus,hexadecanoic acid,6,ThermoML,270.58973562552995,281.07758195478505,,dilute,0.027000000000000024,0.1180258309677625,0.060005838433167626,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9675,293.65,0.39,liquidus,hexadecanoic acid,6,ThermoML,273.01139120809955,283.4850882930985,,dilute,0.03249999999999997,0.1321932816847454,0.06875363474848732,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9584,296.25,0.35,liquidus,hexadecanoic acid,6,ThermoML,276.31331933267296,286.75537918927796,,dilute,0.04159999999999997,0.15349302676700916,0.08259310420274224,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9419,299.95,0.3,liquidus,hexadecanoic acid,6,ThermoML,280.9514285636812,291.3029748838878,,dilute,0.05810000000000004,0.1877439176319478,0.10663715486389677,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9111,304.25,0.27,liquidus,hexadecanoic acid,6,ThermoML,287.2358158324882,297.30621169566007,,dilute,0.08889999999999998,0.23364443492099438,0.14238909329640315,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.8865,306.65,0.26,liquidus,hexadecanoic acid,6,ThermoML,291.10806695995353,300.86727414018316,,concentrated,,,,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.8475,309.85,0.26,liquidus,hexadecanoic acid,6,ThermoML,296.1346089743533,305.2884038462022,,concentrated,,,,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.7897000000000001,313.85,0.25,liquidus,hexadecanoic acid,6,ThermoML,302.1420980844825,310.2488438501503,,concentrated,,,,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.7383,316.75,0.25,liquidus,hexadecanoic acid,6,ThermoML,306.6021498348858,313.71716197833257,,concentrated,,,,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.6832,319.35,0.25,liquidus,hexadecanoic acid,6,ThermoML,310.7557519578826,316.8119454314657,,concentrated,,,,non-ionic
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.6199,321.75,0.25,liquidus,hexadecanoic acid,6,ThermoML,314.9168384749036,319.8198396394314,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,,316.9,1.0,eutectic,,7,ThermoML,,,,,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.0,326.2,2.0,liquidus,tetradecanoic acid,8,ThermoML,327.03,327.03,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.055059669110618166,327.2,2.0,liquidus,tetradecanoic acid,8,ThermoML,325.821833129882,325.8148743996043,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.21677506558989137,322.8,2.0,liquidus,tetradecanoic acid,8,ThermoML,321.9658739966662,321.8513267756257,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.5254117576686199,316.9,2.0,liquidus,ibuprofen,9,ThermoML,326.5447829132833,325.2720241380554,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.9087908089114721,344.9,2.0,liquidus,ibuprofen,9,ThermoML,344.48383003518836,344.42356606998806,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.9546170449477926,347.2,2.0,liquidus,ibuprofen,9,ThermoML,346.26931843165806,346.2539763185661,,concentrated,,,,non-ionic
+10.1021/je900342a,ibuprofen,tetradecanoic acid,1.0,347.6,2.0,liquidus,ibuprofen,9,ThermoML,348.0,348.0,,concentrated,,,,non-ionic
 10.1039/C9CC04846D,menthol,thymol,0.463,265.4,,liquidus,thymol,Abranches2019_S1,literature,293.04047254625766,301.0874895732413,,concentrated,,,,non-ionic
 10.1039/C9CC04846D,menthol,thymol,0.398,278.3,,liquidus,thymol,Abranches2019_S1,literature,299.74867087146123,305.05184201063986,,concentrated,,,,non-ionic
 10.1039/C9CC04846D,menthol,thymol,0.3,281.3,,liquidus,thymol,Abranches2019_S1,literature,307.89403562540286,310.44748489190965,,concentrated,,,,non-ionic
@@ -537,3 +1042,186 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1016/j.ejps.2020.105583,paracetamol,thymol,0.2,401.7,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,384.5529627976759,363.891811060289,,concentrated,,,,non-ionic
 10.1016/j.ejps.2020.105583,paracetamol,thymol,0.16,348.0,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,375.254317174444,355.0466263303772,,concentrated,,,,non-ionic
 10.1016/j.ejps.2020.105583,paracetamol,thymol,0.1,324.5,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,353.67401806941876,337.7543393902036,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.84,301.09,0.1,liquidus,menthol,Martins2018_S1,literature,304.7575192461055,305.01305638822373,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.8,295.81,0.1,liquidus,menthol,Martins2018_S1,literature,301.736790718785,302.0996008835718,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.69,285.87,0.1,liquidus,menthol,Martins2018_S1,literature,292.89946560880963,293.59728957945487,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.61,275.8,0.1,liquidus,menthol,Martins2018_S1,literature,285.87353923154785,286.871054307706,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.56,265.57,0.1,liquidus,menthol,Martins2018_S1,literature,281.14961251398194,282.38143895394995,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.53,267.57,0.1,liquidus,octanoic acid,Martins2018_S1,literature,267.35457968762597,266.819503070872,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.5,268.65,0.1,liquidus,octanoic acid,Martins2018_S1,literature,269.1417676374757,268.5436608493323,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.4,273.22,0.1,liquidus,octanoic acid,Martins2018_S1,literature,274.34868145510814,273.75612712238063,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.3,277.54,0.1,liquidus,octanoic acid,Martins2018_S1,literature,278.7437229957667,278.3237051383339,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.2,281.42,0.1,liquidus,octanoic acid,Martins2018_S1,literature,282.62134468102414,282.4053286872237,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octanoic acid,0.1,284.76,0.1,liquidus,octanoic acid,Martins2018_S1,literature,286.1661432228328,286.10624661825426,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.1,306.18,0.1,liquidus,menthol,Martins2018_S1,literature,308.923025093359,309.23013788105226,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.15,303.47,0.1,liquidus,menthol,Martins2018_S1,literature,305.08027306477715,305.72822732425044,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.2,296.83,0.1,liquidus,menthol,Martins2018_S1,literature,301.0155623544397,302.0996008835718,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.25,289.49,0.1,liquidus,menthol,Martins2018_S1,literature,296.72888097777013,298.33018644899835,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.31,291.54,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,292.10354418847055,293.51209456728026,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.4,296.17,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,297.6494073709164,298.41899147895157,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.5,301.12,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,302.4715782703296,302.85138391639066,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.6,306.65,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,306.3961207199683,306.5718530496246,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.7,308.19,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,309.7170802738086,309.78952897694546,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.8,312.62,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,312.60792820261844,312.6319031666771,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,menthol,0.9,315.27,0.1,liquidus,dodecanoic acid,Martins2018_S1,literature,315.1782913195565,315.1827022732944,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.9,306.35,0.1,liquidus,menthol,Martins2018_S1,literature,308.909595517747,309.23013788105226,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.8,296.17,0.1,liquidus,menthol,Martins2018_S1,literature,300.9697585979092,302.0996008835718,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.7,303.76,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,301.34354345620346,303.00602651204053,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.6,310.93,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,307.4351341141769,308.4197433776383,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.5,314.17,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,312.1782479251146,312.7540411455749,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.4,317.1,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,316.06644382007596,316.38690187134216,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.3,319.74,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,319.3644053579278,319.5249384540964,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.2,322.84,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,322.22914418633195,322.29398104291636,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,tetradecanoic acid,0.1,324.97,0.1,liquidus,tetradecanoic acid,Martins2018_S1,literature,324.7617695514479,324.77659368748897,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.1,308.53,0.1,liquidus,menthol,Martins2018_S1,literature,308.86224699361185,309.23013788105226,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.2,308.61,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,306.9417491562462,309.46312031781116,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.3,317.07,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,314.3296656991127,315.9231964050253,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.4,322.82,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,319.661255224906,320.6727201145581,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.5,325.36,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,323.83126277800443,324.4562417381904,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.59,327.3,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,326.93600272094835,327.3208112676586,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.7,329.91,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,330.14535387151693,330.33318232729425,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.8,332.2,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,332.64759762343687,332.7249260765815,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,menthol,0.9,333.43,0.1,liquidus,hexadecanoic acid,Martins2018_S1,literature,334.84540877681764,334.86352654671316,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.9,308.6,0.1,liquidus,menthol,Martins2018_S1,literature,308.7046182364231,309.23013788105226,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.8,316.14,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,316.89930168635914,319.7342125465507,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.7,322.99,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,323.614863782673,325.4513349210931,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.6,330.76,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,328.4549620943561,329.63328406707006,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.5,332.85,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,332.22163018389784,332.95181305847484,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.4,335.17,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,335.28989058372036,335.71326019885566,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.31,336.77,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,337.6264284083584,337.8613118571764,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.2,338.68,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,340.0754900289638,340.16489595498524,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,menthol,octadecanoic acid,0.1,340.88,0.1,liquidus,octadecanoic acid,Martins2018_S1,literature,342.00093912276344,342.0217372228063,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.09,318.49,0.1,liquidus,thymol,Martins2018_S2,literature,320.01212804712566,320.3027342092823,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.2,312.05,0.1,liquidus,thymol,Martins2018_S2,literature,313.6888239421329,315.3863661154025,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.3,302.51,0.1,liquidus,thymol,Martins2018_S2,literature,306.1266351245415,310.44748489190965,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.4,296.95,0.1,liquidus,thymol,Martins2018_S2,literature,296.2932999225188,304.9349053038944,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.5,284.16,0.1,liquidus,thymol,Martins2018_S2,literature,283.3665694075438,298.6624167410716,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.59,274.98,0.1,liquidus,thymol,Martins2018_S2,literature,267.91765442289636,292.1219010284534,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.7,275.45,0.1,liquidus,octanoic acid,Martins2018_S2,literature,274.62218119430844,278.3237051383339,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.8,280.16,0.1,liquidus,octanoic acid,Martins2018_S2,literature,280.99765245962095,282.4053286872237,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octanoic acid,thymol,0.9,285.13,0.1,liquidus,octanoic acid,Martins2018_S2,literature,285.79982623613273,286.10624661825426,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.1,318.22,0.1,liquidus,thymol,Martins2018_S2,literature,319.4307705257269,319.8750620186145,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.21,311.6,0.1,liquidus,thymol,Martins2018_S2,literature,312.7191585363034,314.91442457119547,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.3,306.96,0.1,liquidus,thymol,Martins2018_S2,literature,305.5992628529418,310.44748489190965,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.4,303.22,0.1,liquidus,thymol,Martins2018_S2,literature,295.53567094768096,304.9349053038944,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.45,301.54,0.1,liquidus,thymol,Martins2018_S2,literature,289.45552419749345,301.9088754753486,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.6,304.76,0.1,liquidus,dodecanoic acid,Martins2018_S2,literature,303.1089768652977,306.5718530496246,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.7,309.36,0.1,liquidus,dodecanoic acid,Martins2018_S2,literature,308.0829779495649,309.78952897694546,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.8,311.51,0.1,liquidus,dodecanoic acid,Martins2018_S2,literature,311.9602840298742,312.6319031666771,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,dodecanoic acid,thymol,0.9,314.17,0.1,liquidus,dodecanoic acid,Martins2018_S2,literature,315.0326776348957,315.1827022732944,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.1,318.44,0.1,liquidus,thymol,Martins2018_S2,literature,319.3070390816394,319.8750620186145,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.2,312.3,0.1,liquidus,thymol,Martins2018_S2,literature,312.7744559019871,315.3863661154025,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.3,309.05,0.1,liquidus,thymol,Martins2018_S2,literature,303.87958819386256,310.44748489190965,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.35,309.05,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,290.5962620043326,305.88303674092396,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.4,312.14,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,296.558423635371,308.4197433776383,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.5,313.95,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,305.83343158912254,312.7540411455749,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.6,317.42,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,312.60293180449816,316.38690187134216,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.7,319.51,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,317.6795471160579,319.5249384540964,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.8,322.41,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,321.5738812572892,322.29398104291636,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,tetradecanoic acid,thymol,0.9,325.83,0.1,liquidus,tetradecanoic acid,Martins2018_S2,literature,324.6168800759703,324.77659368748897,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.1,317.7,0.1,liquidus,thymol,Martins2018_S2,literature,319.3179667710623,319.8750620186145,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.2,311.83,0.1,liquidus,thymol,Martins2018_S2,literature,312.7760625447251,315.3863661154025,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.3,318.25,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,301.5585613346877,315.9231964050253,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.4,320.48,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,311.698314361287,320.6727201145581,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.5,324.31,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,319.1173163193726,324.4562417381904,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.6,327.45,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,324.657821569199,327.614524663727,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.7,329.0,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,328.8790666453061,330.33318232729425,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.79,331.72,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,331.86134474272586,332.4981449583764,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,hexadecanoic acid,thymol,0.89,334.1,0.1,liquidus,hexadecanoic acid,Martins2018_S2,literature,334.50406449990356,334.6594720442956,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.1,316.71,0.1,liquidus,thymol,Martins2018_S2,literature,319.2758998319002,319.8750620186145,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.2,322.48,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,304.06649670401185,319.7342125465507,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.3,325.51,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,315.10620103182947,325.4513349210931,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.4,329.42,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,323.0874477685647,329.63328406707006,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.5,332.62,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,329.01901900459677,332.95181305847484,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.6,334.71,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,333.51932220330895,335.71326019885566,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.7,337.45,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,336.99933423734035,338.0840192475967,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.8,339.37,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,339.7378751360767,340.16489595498524,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,octadecanoic acid,thymol,0.9,341.05,0.1,liquidus,octadecanoic acid,Martins2018_S2,literature,341.9263823838705,342.0217372228063,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.88,402.2,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,406.4426294317011,406.943673331536,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.8,396.7,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,401.27723936443755,402.75528198738584,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.7,389.7,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,393.43236405033076,397.0302146328569,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.6,383.6,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,383.67047969591476,390.62024212875,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.5,378.2,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,371.4439911985184,383.30101617089923,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.4,368.6,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,355.9551956818118,374.7079213472647,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.3,351.9,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,335.91396993199703,364.1820836746009,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.2,333.7,0.6,liquidus,aspirin,Martins2021_aspirin_coumarin,literature,308.7411899241326,350.31260162350895,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,coumarin,0.1,338.2,0.6,liquidus,coumarin,Martins2021_aspirin_coumarin,literature,336.11867394043514,336.87776342840857,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.1,342.0,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin,literature,343.7245393761215,344.0641949087166,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.21,338.8,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin,literature,337.7959992099969,339.3159713146766,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.3,330.7,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin,literature,331.89076747014747,335.0261887832041,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.41,325.7,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin,literature,323.21363209188985,329.1446436204257,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.5,326.1,0.6,liquidus,ibuprofen,Martins2021_ibuprofen_coumarin,literature,314.7250743659622,323.6438293744042,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.59,328.9,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin,literature,308.95122871334667,316.76710591118166,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.7,331.5,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin,literature,320.6606374978912,324.61251477436184,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.8,334.4,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin,literature,329.33800362949586,331.01603822307084,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ibuprofen,0.9,338.7,0.6,liquidus,coumarin,Martins2021_ibuprofen_coumarin,literature,336.4746896670016,336.87776342840857,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.12,366.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,362.03039635748627,362.3872094037095,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.2,365.4,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,357.6768541807895,358.7378830995659,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.3,361.7,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,351.136208507606,353.74700799829054,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.41,354.4,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,342.14435378505857,347.556442245553,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.5,350.0,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,332.9550159837258,341.76597828781325,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.6,344.7,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,320.13716184725916,334.2580798449861,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.7,334.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen_coumarin,literature,303.4573181004323,325.0520798798781,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.8,335.6,0.6,liquidus,coumarin,Martins2021_ketoprofen_coumarin,literature,327.8794110540979,331.01603822307084,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,ketoprofen,0.9,339.0,0.6,liquidus,coumarin,Martins2021_ketoprofen_coumarin,literature,336.0796221176293,336.87776342840857,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.09,336.5,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin,literature,335.29820086863276,335.2389294206047,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.2,323.3,0.1,liquidus,lidocaine,Martins2021_lidocaine_coumarin,literature,328.40176439357185,328.0557109949143,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.2,323.1,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin,literature,328.40176439357185,328.0557109949143,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.3,315.4,0.1,liquidus,lidocaine,Martins2021_lidocaine_coumarin,literature,321.8347159426898,320.92833964052375,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.4,313.7,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin,literature,314.9544984914826,313.07609611024054,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.41,313.2,0.6,liquidus,lidocaine,Martins2021_lidocaine_coumarin,literature,314.2474051743174,312.2431317910422,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.5,301.9,0.1,liquidus,coumarin,Martins2021_lidocaine_coumarin,literature,316.57554751269373,309.5245412621846,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.6,314.3,0.6,liquidus,coumarin,Martins2021_lidocaine_coumarin,literature,322.87479404480314,317.52155141063196,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.7,319.4,0.1,liquidus,coumarin,Martins2021_lidocaine_coumarin,literature,328.3025535050895,324.61251477436184,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.8,329.3,0.1,liquidus,coumarin,Martins2021_lidocaine_coumarin,literature,333.128122294788,331.01603822307084,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,lidocaine,0.9,339.5,0.6,liquidus,coumarin,Martins2021_lidocaine_coumarin,literature,337.62258846455126,336.87776342840857,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.9,335.6,0.6,liquidus,lidocaine,Martins2021_lidocaine_thymol,literature,333.7453806696982,334.61052357364855,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.8,323.7,0.1,liquidus,lidocaine,Martins2021_lidocaine_thymol,literature,323.8686045104162,328.0557109949143,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.7,322.6,0.1,liquidus,lidocaine,Martins2021_lidocaine_thymol,literature,309.0344563062667,320.92833964052375,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,lidocaine,thymol,0.2,310.4,0.1,liquidus,thymol,Martins2021_lidocaine_thymol,literature,295.15165170764476,315.3863661154025,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.1,438.3,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,437.15336531498934,437.3289174989803,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.2,434.2,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,429.7472680473967,430.52507450531505,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.3,428.4,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,421.1102433693523,423.0631319175885,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.4,422.5,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,410.85576851266353,414.76430152863156,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.5,409.4,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,398.40813213735686,405.35960571081233,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.6,400.4,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,382.85685100381704,394.4139454112028,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.7,386.0,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,362.61469827102815,381.14547905198646,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.8,374.0,0.6,liquidus,paracetamol,Martins2021_paracetamol_coumarin,literature,334.40528300575306,363.89181106028894,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,coumarin,paracetamol,0.9,339.5,0.6,liquidus,coumarin,Martins2021_paracetamol_coumarin,literature,336.39808764265706,336.87776342840857,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.1,340.3,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl,literature,331.63667660765014,329.2864616657399,,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.2,339.3,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl,literature,330.6512142630826,318.40076038749925,,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.3,338.5,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl,literature,336.0100360644678,307.7895036097945,,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.39,337.3,0.6,liquidus,lidocaine,Martins2021_lidocaine_ChCl,literature,,298.2686838807113,activity ≥ 1 at T_m (liquid–liquid demixing likely),concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.5,336.1,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl,literature,,308.35139560498146,below 102 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.6,405.7,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl,literature,,358.7362018145546,below 102 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.7,458.0,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl,literature,,412.2214686599149,below 102 K,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.8,501.9,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl,literature,288.4699254185821,469.3664513830033,,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1016/j.ejps.2020.105583,choline chloride,lidocaine,0.9,551.3,0.6,liquidus,choline chloride,Martins2021_lidocaine_ChCl,literature,494.32205001940025,530.748884327113,,concentrated,,,,"ionic HBA (ChCl, betaine)"
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.1,323.92,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,324.05530698340164,324.30422624967173,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.2,321.98,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,321.32087517165576,322.53870216540014,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.3,313.77,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,317.0901577936529,320.5602237997712,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.4,303.33,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,310.0651983733806,318.30620959512794,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.5,279.62,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,296.8015782354381,315.6808558013392,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.6,264.87,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,262.5895349912557,312.5260310241034,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.7,260.0,0.1,liquidus,thymol,Schaeffer2020_S6,literature,255.4874931250031,310.44748489190965,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.8,276.24,0.1,liquidus,thymol,Schaeffer2020_S6,literature,299.9373908846963,315.3863661154025,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,thymol,trioctylphosphine oxide,0.9,312.55,0.1,liquidus,thymol,Schaeffer2020_S6,literature,316.91605458632483,319.8750620186145,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.1,324.65,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,324.08366789873605,324.30422624967173,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.2,322.9,1.2,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,321.47354551084754,322.53870216540014,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.3,313.78,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,317.5853199459608,320.5602237997712,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.4,304.34,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,311.4858329825188,318.30620959512794,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.5,284.08,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,301.2295179721841,315.6808558013392,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.6,261.78,0.1,liquidus,trioctylphosphine oxide,Schaeffer2020_S6,literature,282.781319183088,312.5260310241034,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.7,280.02,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,281.9038995479857,295.71850909282665,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.8,289.48,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,294.9332371293922,299.22715092945185,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,decanoic acid,trioctylphosphine oxide,0.9,298.25,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,301.62745479785764,302.3918320097278,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.9,318.55,1.2,liquidus,3-phenylpropionic acid,Schaeffer2020_S6,literature,315.61954248138454,315.49909865520044,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.8,309.54,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6,literature,309.8221505404537,309.4024283378536,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.7,301.38,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6,literature,303.58657187430526,302.7694694897787,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.6,295.78,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6,literature,296.70197679856057,295.4573965058258,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.55,291.47,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6,literature,292.93415317842647,291.48389303947636,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.5,288.65,0.1,liquidus,3-phenylpropionic acid,Schaeffer2020_S6,literature,288.89422558394256,287.25228466060275,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.4,288.09,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,292.0228934055206,291.7690346796687,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.3,293.17,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,295.844641854723,295.71850909282665,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.2,296.38,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,299.276429089629,299.22715092945185,,concentrated,,,,non-ionic
+10.1039/D0GC00793E,3-phenylpropionic acid,decanoic acid,0.1,300.44,0.1,liquidus,decanoic acid,Schaeffer2020_S6,literature,302.40268438876603,302.3918320097278,,concentrated,,,,non-ionic

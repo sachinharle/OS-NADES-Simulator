@@ -134,7 +134,7 @@ if DEMO:
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "
-         "area parameter refitted to 5655 measured solubilities of 29 solutes (×0.897): solubility is a little "
+         "area parameter refitted to 5877 measured solubilities of 32 solutes (×0.893): solubility is a little "
          "less over-predicted (typical error a factor of 2.4 instead of 2.5) and eutectics of aqueous mixtures "
          "come out closer, but gallic and vanillic acid, caffeine and paracetamol get somewhat worse. "
          "Results already shown are not recomputed when you switch.")
@@ -161,14 +161,14 @@ def _has_ions(species, lib: Library) -> bool:
 def solubility_accuracy(species, lib: Library) -> None:
     """Expected error of solubility results; ``species`` are the solvent species shown."""
     if parameter_set() == "openCOSMORS24a_sol":
-        typical = ("factor of 2.4 (95% within a factor of 10) with the solubility-tuned parameters, and solubility "
+        typical = ("factor of 2.4 (94% within a factor of 10) with the solubility-tuned parameters, and solubility "
                    "is still somewhat over-predicted; gallic and vanillic acid, caffeine and paracetamol come out "
                    f"somewhat worse than with 24a ([refit]({REPO}/REFIT.md)). Ranking solvents ")
     else:
         typical = ("factor of 2.5 (94% within a factor of 10), and solubility tends to be over-predicted. "
                    "Ranking solvents ")
     st.caption(
-        ":material/fact_check: **Expected accuracy:** against 5655 measured solubilities of 29 solutes the typical error is a "
+        ":material/fact_check: **Expected accuracy:** against 5877 measured solubilities of 32 solutes the typical error is a "
         + typical +
         "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
         f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")
@@ -184,8 +184,9 @@ def eutectic_accuracy(species, lib: Library) -> None:
     """Expected error of a phase diagram; ``species`` are all COSMO species of its components."""
     if _has_ions(species, lib):
         st.warning(
-            "In the benchmark the predicted liquidus of choline chloride mixtures was 80–250 K below the measured "
-            "one at 18 of 19 points, and no predicted ChCl eutectic was within 100 K. Treating ChCl as an ion pair "
+            "In the benchmark the predicted liquidus of choline chloride mixtures was 55–250 K below the measured "
+            "one wherever ChCl crystallises (lidocaine + ChCl included), and no predicted ChCl eutectic was "
+            "within 100 K. Treating ChCl as an ion pair "
             "does not help. For freezing temperatures, read the dotted ideal-solution curve; use this prediction "
             f"only to see that the mixture is deep. [Benchmark]({REPO}/EUTECTICS.md)",
             title="Freezing temperatures of salt mixtures are not reliable", icon=":material/warning:")
@@ -194,10 +195,10 @@ def eutectic_accuracy(species, lib: Library) -> None:
             alcohol = ("10–37 K too low where a drug or acid crystallises from an alcohol, and paracetamol from "
                        f"water 10 K too high with the solubility-tuned parameters ([refit]({REPO}/REFIT.md)). ")
         else:
-            alcohol = "10–40 K too low where a drug or acid crystallises from an alcohol. "
+            alcohol = "10–40 K too low where a drug or acid crystallises from an alcohol (fatty acids 4–19 K). "
         st.caption(
             ":material/fact_check: **Expected accuracy:** within 1–5 K for most mixtures of two solid-formers "
-            "(e.g. 1-octanol + decanoic acid, aspirin + caffeine) and for thymol or menthol with decanoic acid, "
+            "(e.g. 1-octanol + decanoic acid, aspirin + caffeine) and for thymol or menthol with C8–C18 fatty acids, "
             "ibuprofen or ketoprofen; thymol + menthol 7 K too high (it forms cocrystals, which are not modelled); "
             + alcohol + f"[Benchmark]({REPO}/EUTECTICS.md)")
 

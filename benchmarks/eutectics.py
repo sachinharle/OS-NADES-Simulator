@@ -91,7 +91,11 @@ def load_measured() -> pd.DataFrame:
     lib = _lib()
     no_fus = {c for c in set(df.A) | set(df.B)
               if c not in SALTS and not (lib.has(c) and lib.get(c).dh_fus and lib.get(c).t_fus)}
-    return df[~(df.A.isin(no_fus) | df.B.isin(no_fus))].reset_index(drop=True)
+    df = df[~(df.A.isin(no_fus) | df.B.isin(no_fus))]
+    # a liquidus point at which the crystallising component is absent (a pure-component melting point filed
+    # under the other solid) is not a measurement of this mixture
+    absent = (df.kind == "liquidus") & (((df.crystal == df.A) & (df.x_A == 0)) | ((df.crystal == df.B) & (df.x_A == 1)))
+    return df[~absent].reset_index(drop=True)
 
 
 # --------------------------------------------------------------------------- predict
@@ -224,7 +228,7 @@ def figures(liq: pd.DataFrame, eut: pd.DataFrame, meas: pd.DataFrame) -> list[st
 
 def _type_v(liq_all: pd.DataFrame) -> str:
     """Headline bullet for the hand-transcribed (literature) phase diagrams: type V mixtures."""
-    lit = liq_all[liq_all.source == "literature"]
+    lit = liq_all[(liq_all.source == "literature") & (liq_all.category != "ionic HBA (ChCl, betaine)")]
     if not len(lit):
         return ""
     e, ei = lit.T_pred - lit.T_exp, lit.T_ideal - lit.T_exp
@@ -232,7 +236,7 @@ def _type_v(liq_all: pd.DataFrame) -> str:
            .groupby("sys").agg(n=("e", "size"), aad=("e", "mean"), ideal=("ei", "mean")))
     parts = ", ".join(f"{k} {r.aad:.1f} K (ideal {r.ideal:.1f}, {int(r.n)} point{'s' if r.n > 1 else ''})" for k, r in per.iterrows())
     return (f"* **Type V (non-ionic) mixtures from the literature: {len(lit)} liquidus points of thymol, menthol, "
-            f"decanoic acid and drugs, {np.isfinite(lit.T_pred).sum()} predicted; mean absolute error "
+            f"fatty acids, coumarin, lidocaine, trioctylphosphine oxide and drugs, {np.isfinite(lit.T_pred).sum()} predicted; mean absolute error "
             f"{e.abs().mean():.1f} K (bias {e.mean():+.1f} K), ideal solution {ei.abs().mean():.1f} K.** By system: "
             f"{parts}.")
 
@@ -256,6 +260,10 @@ def cmd_report():
     by_sys["crystals"] = liq.groupby(["A", "B", "region"]).crystal.agg(lambda s: ", ".join(sorted(set(s))))
     by_sys.to_csv(DATA / "sle_stats_by_system.csv")
     ion = liq_all[liq_all.category == "ionic HBA (ChCl, betaine)"]
+    ion_below = ion.note.fillna("").str.extract(r"^below (\d+)", expand=False).astype(float)
+    n_demix = int(ion.note.fillna("").str.contains("demixing").sum())
+    io = ion[np.isfinite(ion.T_pred) & (ion.crystal != "choline chloride")]
+    ion_other = (io.T_pred - io.T_exp).abs()
 
     def f(v, d=1):
         return "–" if not np.isfinite(v) else f"{v:.{d}f}"
@@ -271,9 +279,12 @@ def cmd_report():
          + (f", {res[res.source == 'literature'].doi.nunique()} hand-transcribed" if (res.source == "literature").any() else "")
          + ").",
          f"* **Choline chloride mixtures (ionic HBA): {len(ion)} liquidus points, {int(np.isfinite(ion.T_pred).sum())} "
-         "predicted inside the solver's range; all others are predicted more than "
-         f"{(ion.T_exp - ion.note.fillna('below 0').str.split().str[1].astype(float)).where(~np.isfinite(ion.T_pred)).min():.0f} K "
-         "too low**, and no predicted ChCl eutectic lies within 100 K of the measured one. COSMO-RS with the salt "
+         f"predicted inside the solver's range; {int(ion_below.notna().sum())} others are predicted more than "
+         f"{(ion.T_exp - ion_below).min():.0f} K too low"
+         + (f" and {n_demix} to demix into two liquids" if n_demix else "")
+         + "**. Where the other component crystallises the predictions inside the range are closer (mean error "
+         f"{ion_other.mean():.0f} K on {len(ion_other)} points, e.g. lidocaine + ChCl), "
+         "but no predicted ChCl eutectic lies within 100 K of the measured one. COSMO-RS with the salt "
          "split into ions over-stabilises these liquids: the app's ChCl eutectics show that a mixture is deep, "
          "not at what temperature it freezes.",
          f"* Non-ionic and aqueous mixtures in the eutectic region (crystallising component ≥ {DILUTE:g} mole "
@@ -285,7 +296,7 @@ def cmd_report():
           f"{(dil.T_pred - dil.T_exp).abs().mean():.0f} K where predicted), so they are scored as solubility: "
           f"mean |log₁₀ x_pred/x_exp| = {dil.err_x.abs().mean():.2f} (factor {10 ** dil.err_x.abs().mean():.1f}), "
           f"ideal {dil.err_x_ideal.abs().mean():.2f}." if len(dil) else ""),
-         (f"* {len(failed)} points had no prediction ({', '.join(sorted(set(failed.note.fillna('').replace('', 'no root'))))})."
+         (f"* {len(failed)} point{'s' if len(failed) != 1 else ''} had no prediction ({', '.join(sorted(set(failed.note.fillna('').replace('', 'no root'))))})."
           if len(failed) else ""),
          "",
          f"## Eutectic region by type of mixture (crystallising component ≥ {DILUTE:g})\n",

@@ -12,6 +12,151 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008285,313.16,0.5,liquidus,benzoic acid,5
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008354,313.18,0.5,liquidus,benzoic acid,5
 10.1016/j.fluid.2006.10.014,benzoic acid,water,0.0008752,314.65,0.5,liquidus,benzoic acid,5
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,308.45,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,309.98,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,312.05,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,315.15,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,316.18,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,313.35,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,315.1,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,316.85,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,319.45,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,320.6,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,317.55,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,318.85,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,321.35,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,323.95,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,325.17,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,322.32,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,323.95,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,326.15,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,328.15,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,329.76,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,324.32,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,325.48,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,328.45,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,330.15,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,331.86,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,326.29,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,327.78,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,330.35,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,332.05,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,334.1,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6996,328.45,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.7498,329.95,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.799,332.05,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.9,334.35,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,1.0,336.1,1.24,liquidus,dodecanoic acid,7
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,327.5,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,325.58,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,324.08,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,321.01,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,317.19,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,311.95,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,310.19,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,308.49,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,332.3,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,330.23,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,328.32,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,325.66,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,321.12,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,316.5,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,314.37,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,312.85,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,337.25,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,334.76,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,333.07,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,330.31,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,326.29,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,320.92,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,318.49,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,317.18,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,342.31,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,339.97,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,337.35,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,334.74,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,330.37,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,325.15,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,322.42,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,321.4,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,344.68,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,342.25,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,339.97,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,336.75,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,332.65,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,327.07,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,324.37,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,323.28,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,346.55,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,344.89,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,342.53,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,339.22,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,334.89,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,330.0,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,326.41,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,325.04,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.0,348.93,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1009,347.03,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.1966,345.35,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3026,341.22,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.3915,337.27,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.5002,332.45,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6025,329.53,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,dodecanoic acid,tetradecanoic acid,0.6469,326.75,1.24,liquidus,tetradecanoic acid,8
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,287.35,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,289.86,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,291.75,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,294.52,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,295.95,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,299.35,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,300.55,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,303.85,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,304.85,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,308.09,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.95,306.55,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,1.0,309.98,1.24,liquidus,octanoic acid,9
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,327.5,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,324.18,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,318.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,310.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,299.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,293.15,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,285.53,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,332.3,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,329.07,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,322.31,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,314.95,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,303.64,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,297.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,289.53,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,337.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,334.15,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,326.55,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,319.45,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,308.2,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,301.45,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,294.15,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,342.31,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,338.91,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,330.79,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,323.6,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,312.45,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,305.75,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,298.5,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,346.55,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,343.37,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,335.35,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,328.05,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,317.0,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,310.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,302.65,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.0,348.93,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.2022,345.4,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.401,337.15,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.6025,329.95,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.7982,318.89,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8502,312.25,1.24,liquidus,tetradecanoic acid,10
+10.1016/j.fluid.2007.02.007,octanoic acid,tetradecanoic acid,0.8997,304.15,1.24,liquidus,tetradecanoic acid,10
 10.1016/j.fluid.2007.02.011,adipic acid,water,0.7856,416.3,0.7,liquidus,adipic acid,4
 10.1016/j.fluid.2007.02.011,adipic acid,water,0.5542,404.7,0.7,liquidus,adipic acid,4
 10.1016/j.fluid.2007.02.011,adipic acid,water,0.4588,398.4,0.7,liquidus,adipic acid,4
@@ -143,6 +288,18 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.05,387.88,0.5,liquidus,benzoic acid,16
 10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.1,384.12,0.5,liquidus,benzoic acid,16
 10.1016/j.fluid.2015.12.021,adipic acid,benzoic acid,0.15,377.98,0.5,liquidus,benzoic acid,16
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,,332.4,1.81,eutectic,,18
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.4,333.88,0.5,liquidus,octadecanoic acid,19
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.30000000000000004,335.78,0.5,liquidus,octadecanoic acid,19
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.19999999999999996,338.18,0.5,liquidus,octadecanoic acid,19
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.09999999999999998,340.12,0.5,liquidus,octadecanoic acid,19
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.0,341.78,0.5,liquidus,octadecanoic acid,19
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,1.0,396.28,0.5,liquidus,benzoic acid,20
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.9,384.35,0.5,liquidus,benzoic acid,20
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.8,371.48,0.5,liquidus,benzoic acid,20
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.7,360.25,0.5,liquidus,benzoic acid,20
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.6,346.4,0.5,liquidus,benzoic acid,20
+10.1016/j.fluid.2015.12.021,benzoic acid,octadecanoic acid,0.5,343.35,0.5,liquidus,benzoic acid,20
 10.1016/j.fluid.2019.06.0055,choline chloride,urea,,289.15,6.0,eutectic,,2
 10.1016/j.fluid.2019.06.0055,benzoic acid,choline chloride,,351.15,4.0,eutectic,,12
 10.1016/j.fluid.2019.06.0055,choline chloride,salicylic acid,,334.15,12.0,eutectic,,14
@@ -220,6 +377,20 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9937,352.1,5.9,liquidus,theophylline,10
 10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.9931,355.3,5.7,liquidus,theophylline,10
 10.1016/j.jct.2014.05.005,1-octanol,theophylline,0.992,364.5,8.4,liquidus,theophylline,10
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,,251.7,0.7,eutectic,,9
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,1.0,258.7,0.7,liquidus,1-octanol,11
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.8974,256.2,0.7,liquidus,1-octanol,11
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.8503,253.4,0.7,liquidus,1-octanol,11
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.799,252.9,0.7,liquidus,1-octanol,11
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.6511,257.0,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.602,264.3,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.5499,268.8,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.5036,270.4,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.4065,275.0,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.2987,280.1,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.1977,282.2,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.1064,285.7,0.7,liquidus,octanoic acid,13
+10.1016/j.jct.2014.06.011,1-octanol,octanoic acid,0.0,289.7,0.7,liquidus,octanoic acid,13
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,,256.3,1.1,eutectic,,20
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,1.0,258.7,0.7,liquidus,1-octanol,21
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.9639,256.7,0.7,liquidus,1-octanol,21
@@ -233,6 +404,22 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0491,303.3,0.7,liquidus,decanoic acid,23
 10.1016/j.jct.2014.06.011,1-octanol,decanoic acid,0.0,305.3,0.7,liquidus,decanoic acid,23
 10.1016/j.jct.2015.04.021,choline chloride,levulinic acid,,262.7,1.3,eutectic,,1
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,,339.77,2.03,eutectic,,11
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,1.0,423.32,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.946,424.24,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.886,422.88,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.8200000000000001,422.5,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.745,422.23,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.661,421.58,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.565,421.4,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.45499999999999996,420.07,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.32699999999999996,415.15,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.17800000000000005,405.01,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.14500000000000002,399.84,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.11099999999999999,385.75,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.07499999999999996,340.0,2.03,liquidus,adipic acid,12
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.038000000000000034,340.6,2.03,liquidus,octadecanoic acid,13
+10.1016/j.jct.2018.01.008,adipic acid,octadecanoic acid,0.0,342.0,2.03,liquidus,octadecanoic acid,13
 10.1016/j.jct.2019.06.033,succinic acid,water,0.0091,295.95,4.74,liquidus,succinic acid,5
 10.1016/j.jct.2019.06.033,succinic acid,water,0.0106,299.85,5.3,liquidus,succinic acid,5
 10.1016/j.jct.2019.06.033,succinic acid,water,0.0129,305.45,5.36,liquidus,succinic acid,5
@@ -293,6 +480,45 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9543,336.25,7.13,liquidus,succinic acid,12
 10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9486,340.35,6.6,liquidus,succinic acid,12
 10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9405,345.15,7.06,liquidus,succinic acid,12
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.0,343.98,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.1003,341.47,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.1994,339.38,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.2999,337.16,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.4005,334.86,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.4999,331.93,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.6007,328.53,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.6477,327.3,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.7002,322.13,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.7999,316.17,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.8485,312.31,0.5,liquidus,dodecanoic acid,7
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.8999,313.04,0.5,liquidus,octadecanoic acid,8
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,0.9499,316.23,0.5,liquidus,octadecanoic acid,8
+10.1016/j.tca.2009.06.018,dodecanoic acid,octadecanoic acid,1.0,318.07,0.5,liquidus,octadecanoic acid,8
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.10009999999999997,284.6,0.5,liquidus,octanoic acid,9
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.0,289.63,0.5,liquidus,octanoic acid,9
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.0,328.88,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.1,325.55,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.2001,323.27,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.2999,320.31,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.3998,317.62,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.5,313.86,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.6,307.57,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.6991,303.61,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,octanoic acid,tetradecanoic acid,0.7996,297.88,0.5,liquidus,tetradecanoic acid,10
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.0,337.22,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.1207,334.41,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.1981,331.28,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.2993,328.95,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.3991,326.1,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.5032,322.74,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.5998,319.51,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.7043,313.43,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.7496,305.79,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.7937,304.69,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.8484,299.37,0.5,liquidus,decanoic acid,11
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.9009,298.41,0.5,liquidus,hexadecanoic acid,12
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,0.9502,302.9,0.5,liquidus,hexadecanoic acid,12
+10.1016/j.tca.2009.06.018,decanoic acid,hexadecanoic acid,1.0,305.46,0.5,liquidus,hexadecanoic acid,12
 10.1016/j.tca.2011.10.010,choline chloride,glycerol,0.33,237.0,2.03,liquidus,choline chloride,2
 10.1016/j.tca.2011.10.010,choline chloride,ethylene glycol,0.33,207.14,2.03,liquidus,choline chloride,5
 10.1016/j.tca.2012.09.024,caffeine,paracetamol,,411.61,0.01,eutectic,,9
@@ -316,6 +542,7 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.6,410.55,0.5,liquidus,citric acid,16
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.19999999999999996,431.85,0.5,liquidus,paracetamol,17
 10.1016/j.tca.2012.09.024,citric acid,paracetamol,0.09999999999999998,436.75,0.5,liquidus,paracetamol,17
+10.1016/j.tca.2018.11.002,decanoic acid,tetradecanoic acid,,299.17,2.85,eutectic,,3
 10.1016/j.tca.2019.02.007,aspirin,caffeine,,379.9,1.1,eutectic,,9
 10.1016/j.tca.2019.02.007,aspirin,caffeine,1.0,412.4,2.0,liquidus,aspirin,10
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.954,411.5,2.0,liquidus,aspirin,10
@@ -334,6 +561,31 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.11099999999999999,496.2,4.0,liquidus,caffeine,11
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.05400000000000005,504.5,4.0,liquidus,caffeine,11
 10.1016/j.tca.2019.02.007,aspirin,caffeine,0.0,508.4,4.0,liquidus,caffeine,11
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.0,335.75,4.0,liquidus,hexadecanoic acid,8
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.4111653773773259,327.95,4.0,liquidus,hexadecanoic acid,8
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.5697114193693135,318.35,4.0,liquidus,hexadecanoic acid,8
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.7816139234155409,309.05,4.0,liquidus,hexadecanoic acid,8
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.8369383303445311,303.95,4.0,liquidus,hexadecanoic acid,8
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.0,332.15,4.0,liquidus,hexadecanoic acid,9
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.4111653773773259,322.15,4.0,liquidus,hexadecanoic acid,9
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.5697114193693135,320.15,4.0,liquidus,hexadecanoic acid,9
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.7816139234155409,313.15,4.0,liquidus,hexadecanoic acid,9
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.8369383303445311,303.15,4.0,liquidus,hexadecanoic acid,9
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.0,334.25,4.0,liquidus,hexadecanoic acid,10
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.4111653773773259,324.95,4.0,liquidus,hexadecanoic acid,10
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.5697114193693135,314.75,4.0,liquidus,hexadecanoic acid,10
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.7816139234155409,303.15,4.0,liquidus,hexadecanoic acid,10
+10.1016/j.tca.2019.178309,DMF,hexadecanoic acid,0.8369383303445311,301.15,4.0,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.5b00371,decanoic acid,dodecanoic acid,,296.11,2.03,eutectic,,11
+10.1021/acs.jced.5b00371,decanoic acid,tetradecanoic acid,,298.27,2.03,eutectic,,13
+10.1021/acs.jced.5b00371,decanoic acid,hexadecanoic acid,,300.66,2.03,eutectic,,15
+10.1021/acs.jced.5b00371,decanoic acid,octadecanoic acid,,303.33,2.03,eutectic,,17
+10.1021/acs.jced.5b00371,dodecanoic acid,tetradecanoic acid,,308.94,2.03,eutectic,,19
+10.1021/acs.jced.5b00371,dodecanoic acid,hexadecanoic acid,,310.16,4.02,eutectic,,21
+10.1021/acs.jced.5b00371,dodecanoic acid,octadecanoic acid,,312.64,8.01,eutectic,,23
+10.1021/acs.jced.5b00371,hexadecanoic acid,tetradecanoic acid,,320.0,4.02,eutectic,,25
+10.1021/acs.jced.5b00371,octadecanoic acid,tetradecanoic acid,,320.28,2.03,eutectic,,27
+10.1021/acs.jced.5b00371,hexadecanoic acid,octadecanoic acid,,329.86,8.01,eutectic,,29
 10.1021/acs.jced.7b00288,paracetamol,water,0.00132,288.24,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00153,293.62,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00181,298.66,4.0,liquidus,paracetamol,3
@@ -402,12 +654,162 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/acs.jced.8b00496,glutaric acid,water,0.2612,313.35,12.74,liquidus,glutaric acid,3
 10.1021/acs.jced.8b00496,glutaric acid,water,0.281,315.85,14.82,liquidus,glutaric acid,3
 10.1021/acs.jced.8b00496,glutaric acid,water,0.2918,317.65,18.48,liquidus,glutaric acid,3
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.9203,276.14,1.5,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.8364,286.46,1.23,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.7162999999999999,295.65,0.96,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.5896,301.55,0.84,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.4829,305.93,0.79,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.40249999999999997,307.86,0.76,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.2892,311.34,0.77,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.22209999999999996,313.27,0.75,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.11099999999999999,316.02,0.73,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,2-propanol,dodecanoic acid,0.0,317.71,0.7,liquidus,dodecanoic acid,7
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.8701,284.96,1.19,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.7744,293.48,1.05,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.6828000000000001,298.68,0.88,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.593,302.61,0.82,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.47240000000000004,306.97,0.78,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.40269999999999995,308.84,0.75,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.30500000000000005,311.2,0.75,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.2508,312.65,0.75,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.12760000000000005,315.61,0.73,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,1-propanol,dodecanoic acid,0.0,317.71,0.7,liquidus,dodecanoic acid,8
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.0623,277.62,1.83,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.1304,288.32,1.31,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.2329,295.59,0.94,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.3479,301.05,0.86,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.4509,305.7,0.81,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.5318,308.05,0.75,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.6814,311.55,0.74,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.7288,312.8,0.74,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,0.86,315.92,0.72,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,dodecanoic acid,ethanol,1.0,317.71,0.7,liquidus,dodecanoic acid,9
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.911,305.41,1.08,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.7883,314.74,0.97,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.6854,319.42,0.84,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.6218,322.04,0.84,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.5096,327.15,0.8,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.4327,328.87,0.72,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.3204,330.71,0.71,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.21020000000000005,331.76,0.73,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.12560000000000004,334.48,0.73,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,2-propanol,hexadecanoic acid,0.0,336.13,0.7,liquidus,hexadecanoic acid,10
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.911,306.51,1.1,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.7883,316.21,0.99,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.6855,320.95,0.83,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.6218,323.24,0.78,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.5097,326.67,0.76,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.4325,328.41,0.74,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.3204,331.2,0.74,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.20999999999999996,333.55,0.73,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.12560000000000004,334.95,0.71,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,1-propanol,hexadecanoic acid,0.0,336.13,0.7,liquidus,hexadecanoic acid,11
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.9318,307.27,1.28,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.8867,311.76,1.06,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.7966,317.46,0.91,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.7156,320.97,0.82,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.6343,324.04,0.77,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.41759999999999997,330.06,0.74,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.21009999999999995,334.39,0.72,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.1372,334.98,0.71,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.09689999999999999,335.59,0.7,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,ethanol,hexadecanoic acid,0.0,336.13,0.7,liquidus,hexadecanoic acid,12
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.9,315.69,1.04,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.7999,322.81,0.95,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.6982999999999999,327.67,0.85,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.5999,331.9,0.8,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.5,334.82,0.75,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.4,337.0,0.73,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.29990000000000006,339.14,0.73,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.19999999999999996,340.75,0.72,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.09989999999999999,342.82,0.72,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,2-propanol,octadecanoic acid,0.0,344.08,0.7,liquidus,octadecanoic acid,13
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.9,320.28,0.94,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.8,326.15,0.88,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.7,330.09,0.77,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.5999,332.33,0.76,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.49939999999999996,335.58,0.75,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.4001,337.51,0.72,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.30000000000000004,339.08,0.72,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.19999999999999996,340.69,0.72,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.09999999999999998,342.27,0.72,liquidus,octadecanoic acid,14
+10.1021/acs.jced.8b01044,ethanol,octadecanoic acid,0.0,344.08,0.7,liquidus,octadecanoic acid,14
 10.1021/acs.jced.9b00474,choline chloride,urea,,305.3,3.0,eutectic,,3
 10.1021/acs.jced.9b00474,choline chloride,urea,0.101,398.25,3.01,liquidus,urea,4
 10.1021/acs.jced.9b00474,choline chloride,urea,0.203,376.95,3.01,liquidus,urea,4
 10.1021/acs.jced.9b00474,choline chloride,urea,0.301,350.75,3.02,liquidus,urea,4
 10.1021/acs.jced.9b00474,choline chloride,urea,0.352,314.55,3.05,liquidus,choline chloride,5
 10.1021/acs.jced.9b00474,choline chloride,urea,0.403,341.75,3.05,liquidus,choline chloride,5
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.0,316.94,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.101,314.86,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.1993,311.94,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.2999,308.8,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.4001,304.61,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.4457,302.8,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.5002,299.06,1.16,liquidus,dodecanoic acid,7
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.7516,294.35,1.16,liquidus,decanoic acid,8
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.7998,298.15,1.16,liquidus,decanoic acid,8
+10.1021/je060146z,decanoic acid,dodecanoic acid,0.9,301.94,1.16,liquidus,decanoic acid,8
+10.1021/je060146z,decanoic acid,dodecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,8
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.0,327.48,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.0986,325.01,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.1968,322.49,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.2997,319.72,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.3985,316.49,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.4979,312.27,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.5986,307.94,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.649,305.12,1.16,liquidus,tetradecanoic acid,10
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.8475,298.2,1.16,liquidus,decanoic acid,11
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.9013,301.1,1.16,liquidus,decanoic acid,11
+10.1021/je060146z,decanoic acid,tetradecanoic acid,0.9503,302.31,1.16,liquidus,decanoic acid,11
+10.1021/je060146z,decanoic acid,tetradecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,11
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.0,335.44,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.1207,332.87,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.1981,331.23,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.2993,328.87,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.3991,326.06,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.5032,322.75,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.5998,320.07,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.7043,313.38,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.7496,310.15,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.7937,304.68,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.8484,299.28,1.16,liquidus,hexadecanoic acid,12
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.9009,300.2,1.16,liquidus,decanoic acid,13
+10.1021/je060146z,decanoic acid,hexadecanoic acid,0.9502,303.08,1.16,liquidus,decanoic acid,13
+10.1021/je060146z,decanoic acid,hexadecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,13
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.0,341.91,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.1013,340.66,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.1989,338.62,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.2967,336.62,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.395,334.28,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.5032,330.81,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.5972,327.79,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.7044,324.43,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.8012,317.93,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.9002,305.78,1.16,liquidus,octadecanoic acid,14
+10.1021/je060146z,decanoic acid,octadecanoic acid,0.95,301.72,1.16,liquidus,decanoic acid,15
+10.1021/je060146z,decanoic acid,octadecanoic acid,1.0,304.42,1.16,liquidus,decanoic acid,15
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.0,327.48,1.16,liquidus,tetradecanoic acid,17
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.1004,325.72,1.16,liquidus,tetradecanoic acid,17
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.1997,323.24,1.16,liquidus,tetradecanoic acid,17
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.3002,319.37,1.16,liquidus,tetradecanoic acid,17
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.4001,316.37,1.16,liquidus,tetradecanoic acid,17
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.5002,310.96,1.16,liquidus,tetradecanoic acid,17
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.7996,310.61,1.16,liquidus,dodecanoic acid,18
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,0.8996,315.03,1.16,liquidus,dodecanoic acid,18
+10.1021/je060146z,dodecanoic acid,tetradecanoic acid,1.0,316.94,1.16,liquidus,dodecanoic acid,18
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.0,335.44,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.1001,333.95,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.2,331.76,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.3,329.19,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.4,326.06,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.5,321.88,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.5999,314.39,1.16,liquidus,hexadecanoic acid,20
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.8481,310.64,1.16,liquidus,dodecanoic acid,21
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,0.8968,313.5,1.16,liquidus,dodecanoic acid,21
+10.1021/je060146z,dodecanoic acid,hexadecanoic acid,1.0,316.94,1.16,liquidus,dodecanoic acid,21
+10.1021/je060146z,dodecanoic acid,octadecanoic acid,0.0,341.91,1.16,liquidus,octadecanoic acid,22
+10.1021/je060146z,dodecanoic acid,octadecanoic acid,1.0,316.94,1.16,liquidus,dodecanoic acid,23
 10.1021/je100749m,adipic acid,benzoic acid,,378.0,0.4,eutectic,,7
 10.1021/je100749m,adipic acid,benzoic acid,0.0,396.08,0.81,liquidus,benzoic acid,9
 10.1021/je100749m,adipic acid,benzoic acid,0.0493,391.84,0.88,liquidus,benzoic acid,9
@@ -517,6 +919,58 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/je7005693,2-propanol,aspirin,0.857,325.8,0.8,liquidus,aspirin,4
 10.1021/je7005693,2-propanol,aspirin,0.847,327.7,0.8,liquidus,aspirin,4
 10.1021/je7005693,2-propanol,aspirin,0.833,330.2,0.8,liquidus,aspirin,4
+10.1021/je7006567,acetone,octadecanoic acid,0.9958,291.95,2.17,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9945,294.75,1.73,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9923,298.05,1.35,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9897,301.15,0.92,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9848,304.85,0.69,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9796,307.65,0.45,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9687,311.05,0.35,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9544,313.95,0.3,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9362,316.45,0.28,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.9155,319.05,0.26,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.8941,320.35,0.25,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.874,321.55,0.25,liquidus,octadecanoic acid,1
+10.1021/je7006567,acetone,octadecanoic acid,0.8525,322.55,0.25,liquidus,octadecanoic acid,1
+10.1021/je7006567,ethanol,octadecanoic acid,0.9975,291.45,2.64,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9969,294.95,1.9,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9943,299.85,1.36,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9897,304.85,0.8,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.982,309.45,0.48,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.972,312.35,0.34,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9594,314.75,0.3,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9502,316.25,0.28,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.944,316.85,0.26,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9269000000000001,318.55,0.26,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.9074,319.95,0.25,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.8759,321.95,0.25,liquidus,octadecanoic acid,2
+10.1021/je7006567,ethanol,octadecanoic acid,0.8454,323.65,0.25,liquidus,octadecanoic acid,2
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9966,293.75,1.12,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9955,294.95,1.24,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9927,298.45,1.01,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9897,300.65,0.62,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9839,303.55,0.41,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9705,307.25,0.33,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.954,310.05,0.29,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.929,313.45,0.28,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.9144,315.05,0.26,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.8924,316.75,0.25,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.8577,319.05,0.25,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.8127,321.55,0.25,liquidus,octadecanoic acid,4
+10.1021/je7006567,n-hexane,octadecanoic acid,0.7603,323.55,0.25,liquidus,octadecanoic acid,4
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9901,292.35,1.38,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9876,295.75,1.01,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9828,299.65,0.64,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9769,302.15,0.45,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9718,303.75,0.37,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9548,308.35,0.33,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9375,311.25,0.28,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.9186,313.35,0.27,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8973,315.45,0.26,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8777,317.15,0.26,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8565,318.75,0.25,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.8210999999999999,321.05,0.25,liquidus,octadecanoic acid,5
+10.1021/je7006567,2-propanol,octadecanoic acid,0.7899,321.95,0.25,liquidus,octadecanoic acid,5
 10.1021/je700677d,1-octanol,benzoic acid,0.8335,295.3,1.01,liquidus,benzoic acid,1
 10.1021/je700677d,1-octanol,benzoic acid,0.8199,297.65,1.02,liquidus,benzoic acid,1
 10.1021/je700677d,1-octanol,benzoic acid,0.8078,300.15,1.02,liquidus,benzoic acid,1
@@ -530,3 +984,59 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/je700677d,1-octanol,benzoic acid,0.7207,317.15,1.04,liquidus,benzoic acid,1
 10.1021/je700677d,1-octanol,benzoic acid,0.7102999999999999,320.85,1.03,liquidus,benzoic acid,1
 10.1021/je700677d,1-octanol,benzoic acid,0.7,322.15,1.01,liquidus,benzoic acid,1
+10.1021/je8005979,acetone,hexadecanoic acid,0.9881,292.85,0.6,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.98,297.25,0.48,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.9672,301.65,0.39,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.9571,304.05,0.32,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.9434,306.55,0.28,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.914,310.25,0.27,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.8904,312.05,0.25,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.8351,315.45,0.25,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.7779,317.95,0.25,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.6885,321.05,0.25,liquidus,hexadecanoic acid,2
+10.1021/je8005979,acetone,hexadecanoic acid,0.6232,322.95,0.25,liquidus,hexadecanoic acid,2
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9872,292.15,0.8,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.983,295.35,0.59,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9768,297.85,0.41,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9607,302.75,0.38,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9546,304.15,0.32,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9435,306.25,0.29,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9321,307.65,0.27,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.9071,310.05,0.26,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.879,312.35,0.26,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.8575,313.75,0.25,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.8358,315.15,0.25,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.7947,317.05,0.25,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.7486999999999999,319.25,0.25,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.6759,321.55,0.25,liquidus,hexadecanoic acid,3
+10.1021/je8005979,ethanol,hexadecanoic acid,0.605,323.65,0.25,liquidus,hexadecanoic acid,3
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0154,293.75,0.41,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0257,297.15,0.37,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0379,299.95,0.3,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0663,304.15,0.27,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.0947,306.75,0.26,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.1284,309.55,0.25,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.1658,311.35,0.25,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.22,314.25,0.25,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.2846,317.05,0.25,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.3561,319.65,0.25,liquidus,hexadecanoic acid,5
+10.1021/je8005979,hexadecanoic acid,n-hexane,0.4384,322.75,0.25,liquidus,hexadecanoic acid,5
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.973,291.75,0.42,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9675,293.65,0.39,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9584,296.25,0.35,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9419,299.95,0.3,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.9111,304.25,0.27,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.8865,306.65,0.26,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.8475,309.85,0.26,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.7897000000000001,313.85,0.25,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.7383,316.75,0.25,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.6832,319.35,0.25,liquidus,hexadecanoic acid,6
+10.1021/je8005979,2-propanol,hexadecanoic acid,0.6199,321.75,0.25,liquidus,hexadecanoic acid,6
+10.1021/je900342a,ibuprofen,tetradecanoic acid,,316.9,1.0,eutectic,,7
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.0,326.2,2.0,liquidus,tetradecanoic acid,8
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.055059669110618166,327.2,2.0,liquidus,tetradecanoic acid,8
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.21677506558989137,322.8,2.0,liquidus,tetradecanoic acid,8
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.5254117576686199,316.9,2.0,liquidus,ibuprofen,9
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.9087908089114721,344.9,2.0,liquidus,ibuprofen,9
+10.1021/je900342a,ibuprofen,tetradecanoic acid,0.9546170449477926,347.2,2.0,liquidus,ibuprofen,9
+10.1021/je900342a,ibuprofen,tetradecanoic acid,1.0,347.6,2.0,liquidus,ibuprofen,9

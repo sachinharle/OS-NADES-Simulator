@@ -140,13 +140,13 @@ def _conformer_energy(path: Path) -> float:
 
 
 # Parameter sets offered in the app and CLI: name → label. The tuned set is openCOSMO-RS 24a with the combinatorial
-# area parameter refitted to the ThermoML solubility benchmark (benchmarks/refit.py: ×0.897 on 29 solutes, checked on held-out
+# area parameter refitted to the ThermoML solubility benchmark (benchmarks/refit.py: ×0.893 on 32 solutes, checked on held-out
 # solutes; see benchmarks/REFIT.md). It lowers the over-prediction of solubility but is worse for paracetamol.
 PARAMETER_SETS = {
     "openCOSMORS24a": "openCOSMO-RS 24a (default)",
     "openCOSMORS24a_sol": "24a, solubility-tuned (experimental)",
 }
-_TUNED = {"openCOSMORS24a_sol": ("openCOSMORS24a", {"comb_sg_a_std": 37.321192})}
+_TUNED = {"openCOSMORS24a_sol": ("openCOSMORS24a", {"comb_sg_a_std": 37.158010})}
 
 
 def make_parameterization(name: str):

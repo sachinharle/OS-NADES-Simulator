@@ -4,21 +4,21 @@ Predicted liquidus temperatures of binary mixtures compared with measured phase 
 
 ## Headline
 
-* **518 measured liquidus points** and 20 eutectic temperatures from **29 papers**, 49 binary systems (25 papers from ThermoML, 4 hand-transcribed).
-* **Choline chloride mixtures (ionic HBA): 19 liquidus points, 1 predicted inside the solver's range; all others are predicted more than 82 K too low**, and no predicted ChCl eutectic lies within 100 K of the measured one. COSMO-RS with the salt split into ions over-stabilises these liquids: the app's ChCl eutectics show that a mixture is deep, not at what temperature it freezes.
-* Non-ionic and aqueous mixtures in the eutectic region (crystallising component ≥ 0.1 mole fraction): **281 points**, mean absolute error **7.6 K** (bias -3.6 K), 73% within 10 K; ideal solution 5.3 K.
-* **Type V (non-ionic) mixtures from the literature: 82 liquidus points of thymol, menthol, decanoic acid and drugs, 82 predicted; mean absolute error 7.5 K (bias +3.4 K), ideal solution 9.2 K.** By system: aspirin + thymol 13.4 K (ideal 12.5, 9 points), decanoic acid + menthol 3.1 K (ideal 3.6, 11 points), decanoic acid + thymol 3.4 K (ideal 3.2, 10 points), ibuprofen + thymol 3.4 K (ideal 4.3, 9 points), ketoprofen + thymol 4.5 K (ideal 7.1, 9 points), menthol + salicylic acid 51.7 K (ideal 40.3, 1 point), menthol + thymol 7.3 K (ideal 10.2, 22 points), paracetamol + thymol 13.1 K (ideal 18.8, 11 points).
-* Dilute points (a solid below 0.1 mole fraction, i.e. solubility data): 206 points; the liquidus is so flat there that temperature errors look large (mean 29 K where predicted), so they are scored as solubility: mean |log₁₀ x_pred/x_exp| = 0.44 (factor 2.7), ideal 0.67.
-
+* **1191 measured liquidus points** and 35 eutectic temperatures from **41 papers**, 97 binary systems (36 papers from ThermoML, 5 hand-transcribed).
+* **Choline chloride mixtures (ionic HBA): 28 liquidus points, 6 predicted inside the solver's range; 21 others are predicted more than 82 K too low and 1 to demix into two liquids**. Where the other component crystallises the predictions inside the range are closer (mean error 13 K on 4 points, e.g. lidocaine + ChCl), but no predicted ChCl eutectic lies within 100 K of the measured one. COSMO-RS with the salt split into ions over-stabilises these liquids: the app's ChCl eutectics show that a mixture is deep, not at what temperature it freezes.
+* Non-ionic and aqueous mixtures in the eutectic region (crystallising component ≥ 0.1 mole fraction): **871 points**, mean absolute error **7.8 K** (bias -5.3 K), 69% within 10 K; ideal solution 6.5 K.
+* **Type V (non-ionic) mixtures from the literature: 256 liquidus points of thymol, menthol, fatty acids, coumarin, lidocaine, trioctylphosphine oxide and drugs, 256 predicted; mean absolute error 5.9 K (bias -0.0 K), ideal solution 6.2 K.** By system: 3-phenylpropionic acid + decanoic acid 2.0 K (ideal 1.7, 10 points), aspirin + coumarin 8.3 K (ideal 7.4, 9 points), aspirin + thymol 13.4 K (ideal 12.5, 9 points), coumarin + ibuprofen 6.2 K (ideal 4.1, 9 points), coumarin + ketoprofen 13.2 K (ideal 6.7, 9 points), coumarin + lidocaine 5.3 K (ideal 3.5, 11 points), coumarin + paracetamol 13.2 K (ideal 5.0, 9 points), decanoic acid + menthol 3.1 K (ideal 3.6, 11 points), decanoic acid + thymol 3.4 K (ideal 3.2, 10 points), decanoic acid + trioctylphosphine oxide 6.9 K (ideal 14.8, 9 points), dodecanoic acid + menthol 1.9 K (ideal 2.5, 11 points), dodecanoic acid + thymol 3.1 K (ideal 1.7, 9 points), hexadecanoic acid + menthol 1.3 K (ideal 0.9, 9 points), hexadecanoic acid + thymol 4.1 K (ideal 1.2, 9 points), ibuprofen + thymol 3.4 K (ideal 4.3, 9 points), ketoprofen + thymol 4.5 K (ideal 7.1, 9 points), lidocaine + thymol 7.7 K (ideal 3.0, 4 points), menthol + octadecanoic acid 0.9 K (ideal 1.4, 9 points), menthol + octanoic acid 4.4 K (ideal 4.6, 11 points), menthol + salicylic acid 51.7 K (ideal 40.3, 1 point), menthol + tetradecanoic acid 1.9 K (ideal 1.7, 9 points), menthol + thymol 7.3 K (ideal 10.2, 22 points), octadecanoic acid + thymol 4.9 K (ideal 1.1, 9 points), octanoic acid + thymol 2.0 K (ideal 6.5, 9 points), paracetamol + thymol 13.1 K (ideal 18.8, 11 points), tetradecanoic acid + thymol 5.7 K (ideal 1.6, 10 points), thymol + trioctylphosphine oxide 7.0 K (ideal 22.6, 9 points).
+* Dilute points (a solid below 0.1 mole fraction, i.e. solubility data): 280 points; the liquidus is so flat there that temperature errors look large (mean 26 K where predicted), so they are scored as solubility: mean |log₁₀ x_pred/x_exp| = 0.49 (factor 3.1), ideal 0.62.
+* 1 point had no prediction (activity ≥ 1 at T_m (liquid–liquid demixing likely)).
 
 ## Eutectic region by type of mixture (crystallising component ≥ 0.1)
 
 | type | points | papers | MAE / K | bias / K | within 10 K | ideal MAE / K | better than ideal |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | aqueous | 50 | 4 | 12.8 | -12.8 | 46% | 4.5 | 22% |
-| ionic HBA (ChCl, betaine) | 1 | 1 | 33.3 | -33.3 | 0% | 11.5 | 0% |
-| non-ionic | 231 | 13 | 6.4 | -1.6 | 79% | 5.5 | 57% |
-| ionic HBA, predicted below range | 18 | 5 | > 80 | < −80 | 0% | – | 0% |
+| ionic HBA (ChCl, betaine) | 6 | 2 | 53.9 | -53.9 | 50% | 21.2 | 50% |
+| non-ionic | 821 | 23 | 7.5 | -4.9 | 70% | 6.6 | 40% |
+| ionic HBA, predicted below range | 22 | 6 | > 80 | < −80 | 0% | – | 0% |
 
 ## By system
 
@@ -26,15 +26,30 @@ Points predicted inside the solver's range only.
 
 | system | region | crystallising | points | MAE / K | bias / K | ideal MAE / K |
 |---|---|---|---:|---:|---:|---:|
-| 1-octanol + mefenamic acid | concentrated | mefenamic acid | 1 | 0.5 | +0.5 | 0.5 |
+| hexadecanoic acid + n-hexane | concentrated | hexadecanoic acid | 6 | 0.2 | +0.1 | 3.1 |
+| n-hexane + octadecanoic acid | concentrated | octadecanoic acid | 4 | 0.4 | -0.4 | 3.3 |
 | ethanol + mefenamic acid | concentrated | mefenamic acid | 1 | 0.5 | +0.5 | 0.5 |
+| 1-octanol + mefenamic acid | concentrated | mefenamic acid | 1 | 0.5 | +0.5 | 0.5 |
+| decanoic acid + tetradecanoic acid | concentrated | decanoic acid, tetradecanoic acid | 12 | 0.8 | +0.6 | 0.8 |
+| menthol + octadecanoic acid | concentrated | menthol, octadecanoic acid | 9 | 0.9 | +0.2 | 1.4 |
 | adipic acid + benzoic acid | concentrated | adipic acid, benzoic acid | 32 | 1.0 | +0.1 | 1.9 |
 | DMSO + water | concentrated | DMSO, water | 10 | 1.1 | -0.8 | 2.3 |
+| hexadecanoic acid + menthol | concentrated | hexadecanoic acid, menthol | 9 | 1.3 | -0.8 | 0.9 |
 | citric acid + paracetamol | concentrated | citric acid, paracetamol | 7 | 1.4 | +0.0 | 1.2 |
+| decanoic acid + dodecanoic acid | concentrated | decanoic acid, dodecanoic acid | 11 | 1.5 | +1.5 | 1.5 |
+| decanoic acid + octadecanoic acid | concentrated | decanoic acid, octadecanoic acid | 11 | 1.7 | +1.7 | 1.6 |
 | 1-octanol + decanoic acid | concentrated | 1-octanol, decanoic acid | 11 | 1.9 | -1.0 | 1.9 |
+| dodecanoic acid + menthol | concentrated | dodecanoic acid, menthol | 11 | 1.9 | +1.8 | 2.5 |
+| menthol + tetradecanoic acid | concentrated | menthol, tetradecanoic acid | 9 | 1.9 | -0.3 | 1.7 |
+| 3-phenylpropionic acid + decanoic acid | concentrated | 3-phenylpropionic acid, decanoic acid | 10 | 2.0 | +1.4 | 1.7 |
+| octanoic acid + thymol | concentrated | octanoic acid, thymol | 9 | 2.0 | -0.1 | 6.5 |
+| adipic acid + octadecanoic acid | concentrated | adipic acid, octadecanoic acid | 14 | 2.0 | +1.9 | 17.2 |
 | benzoic acid + glutaric acid | concentrated | benzoic acid, glutaric acid | 19 | 2.0 | +1.9 | 1.4 |
 | adipic acid + glutaric acid | concentrated | adipic acid, glutaric acid | 19 | 2.0 | +1.9 | 2.2 |
+| dodecanoic acid + hexadecanoic acid | concentrated | dodecanoic acid, hexadecanoic acid | 10 | 2.0 | +2.0 | 2.0 |
+| ibuprofen + tetradecanoic acid | concentrated | ibuprofen, tetradecanoic acid | 7 | 2.1 | +1.0 | 1.9 |
 | paracetamol + water | dilute | paracetamol | 8 | 2.5 | +1.7 | 62.7 |
+| dodecanoic acid + thymol | concentrated | dodecanoic acid, thymol | 9 | 3.1 | -2.3 | 1.7 |
 | decanoic acid + menthol | concentrated | decanoic acid, menthol | 11 | 3.1 | +2.9 | 3.6 |
 | 1,2-propanediol + aspirin | concentrated | aspirin | 3 | 3.2 | -3.2 | 5.2 |
 | aspirin + caffeine | concentrated | aspirin, caffeine | 17 | 3.3 | -3.0 | 2.0 |
@@ -42,25 +57,68 @@ Points predicted inside the solver's range only.
 | ibuprofen + thymol | concentrated | ibuprofen, thymol | 9 | 3.4 | +0.1 | 4.3 |
 | caffeine + paracetamol | concentrated | caffeine, paracetamol | 12 | 3.7 | -2.8 | 4.6 |
 | 1-octanol + mefenamic acid | dilute | mefenamic acid | 7 | 3.8 | -3.8 | 14.4 |
+| hexadecanoic acid + thymol | concentrated | hexadecanoic acid, thymol | 9 | 4.1 | -3.4 | 1.2 |
+| hexadecanoic acid + n-hexane | dilute | hexadecanoic acid | 5 | 4.1 | +4.1 | 14.1 |
+| 1-propanol + hexadecanoic acid | concentrated | hexadecanoic acid | 9 | 4.2 | -4.1 | 2.4 |
+| n-hexane + octadecanoic acid | dilute | octadecanoic acid | 9 | 4.3 | +4.3 | 14.4 |
+| menthol + octanoic acid | concentrated | menthol, octanoic acid | 11 | 4.4 | +4.3 | 4.6 |
 | ketoprofen + thymol | concentrated | ketoprofen, thymol | 9 | 4.5 | +1.5 | 7.1 |
 | adipic acid + water | dilute | adipic acid | 17 | 4.6 | -1.8 | 27.2 |
+| octadecanoic acid + thymol | concentrated | octadecanoic acid, thymol | 9 | 4.9 | -4.1 | 1.1 |
+| coumarin + lidocaine | concentrated | coumarin, lidocaine | 11 | 5.3 | +4.7 | 3.5 |
+| decanoic acid + octadecanoic acid | dilute | octadecanoic acid | 1 | 5.5 | +5.5 | 4.6 |
+| tetradecanoic acid + thymol | concentrated | tetradecanoic acid, thymol | 10 | 5.7 | -5.5 | 1.6 |
+| 1-octanol + octanoic acid | concentrated | 1-octanol, octanoic acid | 13 | 6.0 | -5.9 | 1.2 |
+| ethanol + octadecanoic acid | concentrated | octadecanoic acid | 11 | 6.0 | -6.0 | 3.3 |
+| coumarin + ibuprofen | concentrated | coumarin, ibuprofen | 9 | 6.2 | -5.6 | 4.1 |
+| benzoic acid + octadecanoic acid | concentrated | benzoic acid, octadecanoic acid | 11 | 6.5 | +6.4 | 5.1 |
+| decanoic acid + trioctylphosphine oxide | concentrated | decanoic acid, trioctylphosphine oxide | 9 | 6.9 | +6.4 | 14.8 |
 | adipic acid + water | concentrated | adipic acid | 6 | 6.9 | -6.9 | 6.4 |
+| thymol + trioctylphosphine oxide | concentrated | thymol, trioctylphosphine oxide | 9 | 7.0 | +5.3 | 22.6 |
+| 2-propanol + octadecanoic acid | concentrated | octadecanoic acid | 14 | 7.0 | -7.0 | 2.2 |
+| decanoic acid + hexadecanoic acid | dilute | hexadecanoic acid | 2 | 7.1 | -6.0 | 7.1 |
+| 2-propanol + hexadecanoic acid | concentrated | hexadecanoic acid | 15 | 7.3 | -7.1 | 2.6 |
 | menthol + thymol | concentrated | menthol, thymol | 22 | 7.3 | +7.3 | 10.2 |
+| 1-propanol + dodecanoic acid | concentrated | dodecanoic acid | 10 | 7.4 | -7.4 | 3.1 |
+| lidocaine + thymol | concentrated | lidocaine, thymol | 4 | 7.7 | -7.6 | 3.0 |
+| 2-propanol + dodecanoic acid | concentrated | dodecanoic acid | 9 | 8.0 | -8.0 | 2.1 |
+| aspirin + coumarin | concentrated | aspirin, coumarin | 9 | 8.3 | -5.5 | 7.4 |
 | succinic acid + water | concentrated | succinic acid | 5 | 8.5 | -8.5 | 3.8 |
+| ethanol + hexadecanoic acid | concentrated | hexadecanoic acid | 16 | 9.0 | -8.9 | 5.4 |
+| dodecanoic acid + ethanol | concentrated | dodecanoic acid | 9 | 9.6 | -9.6 | 4.3 |
+| dodecanoic acid + tetradecanoic acid | concentrated | dodecanoic acid, tetradecanoic acid | 100 | 11.0 | -10.8 | 11.0 |
+| octanoic acid + tetradecanoic acid | concentrated | octanoic acid, tetradecanoic acid | 64 | 11.1 | -11.0 | 11.4 |
 | succinic acid + water | dilute | succinic acid | 14 | 11.6 | -11.6 | 2.5 |
 | aspirin + ethanol | concentrated | aspirin | 9 | 13.0 | -13.0 | 15.0 |
 | paracetamol + thymol | concentrated | paracetamol | 11 | 13.1 | -2.8 | 18.8 |
+| coumarin + ketoprofen | concentrated | coumarin, ketoprofen | 9 | 13.2 | -13.2 | 6.7 |
+| coumarin + paracetamol | concentrated | coumarin, paracetamol | 9 | 13.2 | -13.2 | 5.0 |
 | aspirin + thymol | concentrated | aspirin, thymol | 9 | 13.4 | +8.7 | 12.5 |
 | 1,2-propanediol + aspirin | dilute | aspirin | 7 | 13.7 | -13.7 | 4.6 |
+| dodecanoic acid + octadecanoic acid | dilute | octadecanoic acid | 1 | 14.3 | -14.3 | 14.6 |
+| decanoic acid + hexadecanoic acid | concentrated | decanoic acid, hexadecanoic acid | 24 | 15.3 | -12.5 | 15.3 |
+| 1-propanol + hexadecanoic acid | dilute | hexadecanoic acid | 1 | 15.4 | -15.4 | 9.2 |
+| acetone + hexadecanoic acid | concentrated | hexadecanoic acid | 5 | 15.4 | -15.4 | 7.1 |
+| DMF + hexadecanoic acid | concentrated | hexadecanoic acid | 15 | 17.5 | -16.4 | 3.4 |
+| 2-propanol + octadecanoic acid | dilute | octadecanoic acid | 9 | 18.1 | -18.1 | 8.3 |
 | glutaric acid + water | concentrated | glutaric acid, water | 29 | 18.8 | -18.8 | 5.0 |
+| acetone + octadecanoic acid | concentrated | octadecanoic acid | 3 | 18.9 | -18.9 | 8.1 |
+| 2-propanol + hexadecanoic acid | dilute | hexadecanoic acid | 6 | 19.3 | -19.3 | 9.0 |
 | 1-octanol + indomethacin | dilute | indomethacin | 11 | 19.6 | -19.6 | 15.2 |
 | 1-octanol + aspirin | concentrated | aspirin | 4 | 20.2 | -20.2 | 2.4 |
+| ethanol + hexadecanoic acid | dilute | hexadecanoic acid | 9 | 20.7 | -20.7 | 16.4 |
+| ethanol + octadecanoic acid | dilute | octadecanoic acid | 12 | 21.1 | -21.1 | 17.1 |
 | ethanol + theophylline | dilute | theophylline | 8 | 21.7 | -21.7 | 37.6 |
 | 2-propanol + aspirin | concentrated | aspirin | 6 | 21.8 | -21.8 | 13.7 |
 | aspirin + ethanol | dilute | aspirin | 7 | 21.9 | -21.9 | 16.9 |
 | ethanol + paracetamol | dilute | paracetamol | 10 | 22.5 | -22.5 | 18.9 |
+| dodecanoic acid + octadecanoic acid | concentrated | dodecanoic acid, octadecanoic acid | 13 | 22.6 | -22.0 | 22.7 |
 | ethanol + mefenamic acid | dilute | mefenamic acid | 14 | 22.7 | -22.7 | 6.5 |
 | 1-octanol + theophylline | dilute | theophylline | 9 | 27.3 | +27.3 | 54.3 |
+| acetone + octadecanoic acid | dilute | octadecanoic acid | 10 | 28.7 | -28.7 | 15.7 |
+| dodecanoic acid + ethanol | dilute | dodecanoic acid | 1 | 28.9 | -28.9 | 11.6 |
+| acetone + hexadecanoic acid | dilute | hexadecanoic acid | 6 | 30.3 | -30.3 | 17.6 |
+| 2-propanol + dodecanoic acid | dilute | dodecanoic acid | 1 | 30.3 | -30.3 | 6.3 |
 | 1-octanol + aspirin | dilute | aspirin | 6 | 30.4 | -30.4 | 0.7 |
 | 2-propanol + paracetamol | concentrated | paracetamol | 1 | 31.2 | -31.2 | 0.6 |
 | 1-octanol + paracetamol | dilute | paracetamol | 9 | 31.9 | -31.9 | 27.6 |
@@ -70,8 +128,10 @@ Points predicted inside the solver's range only.
 | 2-propanol + aspirin | dilute | aspirin | 12 | 38.3 | -38.3 | 10.0 |
 | ethanol + indomethacin | dilute | indomethacin | 10 | 39.2 | -39.2 | 18.9 |
 | glutaric acid + water | dilute | glutaric acid | 2 | 43.9 | -43.9 | 20.8 |
+| adipic acid + octadecanoic acid | dilute | adipic acid | 1 | 44.9 | +44.9 | 3.1 |
 | menthol + salicylic acid | concentrated | salicylic acid | 1 | 51.7 | +51.7 | 40.3 |
 | theophylline + water | dilute | theophylline | 11 | 53.6 | -53.6 | 52.9 |
+| choline chloride + lidocaine | concentrated | choline chloride, lidocaine | 5 | 58.0 | -58.0 | 23.1 |
 | benzoic acid + water | dilute | benzoic acid | 30 | 61.6 | -61.6 | 143.4 |
 
 ## Points predicted below the solver's range
@@ -112,6 +172,9 @@ openCOSMO-RS finds the mixture still liquid at the lowest temperature the solver
 | choline chloride + glycerol | 0.330 | choline chloride | 237.0 | 228.1 | < 155 | −82 | 10.1016/j.tca.2011.10.010 |
 | choline chloride + glycerol | 0.340 | choline chloride | 237.0 | 232.7 | < 155 | −82 | 10.1016/j.fluid.2013.06.050 |
 | choline chloride + glycerol | 0.500 | choline chloride | 281.2 | 308.4 | < 100 | −181 | 10.1016/j.fluid.2013.06.050 |
+| choline chloride + lidocaine | 0.500 | choline chloride | 336.1 | 308.4 | < 102 | −234 | 10.1016/j.ejps.2020.105583 |
+| choline chloride + lidocaine | 0.600 | choline chloride | 405.7 | 358.7 | < 102 | −304 | 10.1016/j.ejps.2020.105583 |
+| choline chloride + lidocaine | 0.700 | choline chloride | 458.0 | 412.2 | < 102 | −356 | 10.1016/j.ejps.2020.105583 |
 | choline chloride + urea | 0.203 | urea | 376.9 | 368.9 | < 122 | −255 | 10.1021/acs.jced.9b00474 |
 | choline chloride + urea | 0.301 | urea | 350.8 | 352.6 | < 122 | −229 | 10.1021/acs.jced.9b00474 |
 | choline chloride + urea | 0.352 | choline chloride | 314.6 | 238.2 | < 122 | −193 | 10.1021/acs.jced.9b00474 |
@@ -129,21 +192,34 @@ Measured eutectic temperatures (ThermoML "Eutectic temperature" records; several
 | 1-octanol + decanoic acid | 256.3 (10.1016/j.jct.2014.06.011) | 256.7 | 250.2 (0.76) | 255.7 (0.88) |
 | 1-octanol + indomethacin | – | 315.5 | 258.6 (1.00) | 258.6 (1.00) |
 | 1-octanol + mefenamic acid | – | 306.3 | 258.6 (1.00) | 258.6 (1.00) |
+| 1-octanol + octanoic acid | 251.7 (10.1016/j.jct.2014.06.011) | 252.9 | 242.9 (0.63) | 251.6 (0.74) |
 | 1-octanol + paracetamol | – | 262.8 | 258.3 (0.99) | 258.5 (0.99) |
 | 1-octanol + theophylline | – | 322.3 | none found | 258.6 (1.00) |
+| 1-propanol + dodecanoic acid | – | 285.0 | none found | – (–) |
+| 1-propanol + hexadecanoic acid | – | 306.5 | none found | – (–) |
 | 2-propanol + aspirin | – | 274.9 | none found | – (–) |
+| 2-propanol + dodecanoic acid | – | 276.1 | 184.6 (1.00) | – (–) |
+| 2-propanol + hexadecanoic acid | – | 291.8 | none found | – (–) |
+| 2-propanol + octadecanoic acid | – | 292.4 | none found | – (–) |
 | 2-propanol + paracetamol | – | 273.5 | none found | – (–) |
+| 3-phenylpropionic acid + decanoic acid | – | 288.1 | 288.1 (0.49) | 287.2 (0.50) |
+| DMF + hexadecanoic acid | – | 301.1 | none found | – (–) |
 | DMSO + water | – | 259.2 | < 122 | 241.6 (0.29) |
 | acetone + aspirin | – | 281.9 | none found | – (–) |
+| acetone + hexadecanoic acid | – | 292.9 | none found | – (–) |
+| acetone + octadecanoic acid | – | 291.9 | none found | – (–) |
 | adipic acid + benzoic acid | 376.5 (10.1016/j.fluid.2015.12.021); 378.0 (10.1021/je100749m) | 378.0 | 376.9 (0.25) | 374.5 (0.26) |
 | adipic acid + glutaric acid | 357.0 (10.1021/je100749m) | 363.2 | 360.7 (0.17) | 361.0 (0.17) |
+| adipic acid + octadecanoic acid | 339.8 (10.1016/j.jct.2018.01.008) | 340.0 | 343.5 (0.02) | 342.2 (0.09) |
 | adipic acid + water | – | 289.0 | 273.0 (0.00) | 272.7 (0.00) |
 | aspirin + caffeine | 379.9 (10.1016/j.tca.2019.02.007) | 399.4 | 379.9 (0.62) | 398.3 (0.72) |
 | aspirin + choline chloride | 336.1 (10.1016/j.fluid.2019.06.0055) | – | < 124 | 358.0 (0.40) |
+| aspirin + coumarin | – | 333.7 | 322.9 (0.25) | 335.5 (0.12) |
 | aspirin + ethanol | – | 274.9 | none found | – (–) |
 | aspirin + thymol | – | 319.1 | none found | 320.9 (0.08) |
 | benzoic acid + choline chloride | 351.1 (10.1016/j.fluid.2019.06.0055) | – | < 119 | 324.6 (0.47) |
 | benzoic acid + glutaric acid | 344.7 (10.1021/je100749m) | 347.5 | 347.2 (0.41) | 342.5 (0.43) |
+| benzoic acid + octadecanoic acid | 332.4 (10.1016/j.fluid.2015.12.021) | 333.9 | 337.0 (0.35) | 336.1 (0.38) |
 | benzoic acid + water | – | 290.4 | 273.0 (0.00) | 265.8 (0.07) |
 | caffeine + paracetamol | 411.6 (10.1016/j.tca.2012.09.024) | 422.2 | 399.9 (0.42) | 417.7 (0.37) |
 | choline chloride + citric acid | 352.1 (10.1016/j.fluid.2019.06.0055) | – | < 127 | 388.4 (0.66) |
@@ -152,26 +228,61 @@ Measured eutectic temperatures (ThermoML "Eutectic temperature" records; several
 | choline chloride + ibuprofen | 324.1 (10.1016/j.fluid.2019.06.0055) | – | < 104 | 310.6 (0.50) |
 | choline chloride + ketoprofen | 348.1 (10.1016/j.fluid.2019.06.0055) | – | < 110 | 325.4 (0.53) |
 | choline chloride + levulinic acid | 262.7 (10.1016/j.jct.2015.04.021) | – | < 100 | 250.9 (0.38) |
+| choline chloride + lidocaine | – | 336.1 | < 102 | 290.4 (0.46) |
 | choline chloride + paracetamol | 312.1 (10.1016/j.fluid.2019.06.0055) | – | < 133 | 370.2 (0.62) |
 | choline chloride + salicylic acid | 334.1 (10.1016/j.fluid.2019.06.0055) | – | < 130 | 359.1 (0.60) |
 | choline chloride + succinic acid | 339.1 (10.1016/j.fluid.2019.06.0055) | – | < 137 | 387.2 (0.65) |
 | choline chloride + urea | 289.1 (10.1016/j.fluid.2019.06.0055); 305.3 (10.1021/acs.jced.9b00474) | 314.6 | < 122 | 317.4 (0.52) |
 | citric acid + paracetamol | 396.3 (10.1016/j.tca.2012.09.024) | 410.6 | 406.4 (0.46) | 407.2 (0.48) |
+| coumarin + ibuprofen | – | 325.7 | 306.8 (0.57) | 317.0 (0.59) |
+| coumarin + ketoprofen | – | 334.6 | 312.0 (0.65) | 324.8 (0.70) |
+| coumarin + lidocaine | – | 301.9 | 312.2 (0.44) | 307.0 (0.47) |
+| coumarin + paracetamol | – | 339.5 | 329.9 (0.81) | 337.0 (0.90) |
+| decanoic acid + dodecanoic acid | 296.1 (10.1021/acs.jced.5b00371) | 294.4 | 294.7 (0.67) | 294.6 (0.67) |
+| decanoic acid + hexadecanoic acid | 300.7 (10.1021/acs.jced.5b00371) | 298.4 | 301.9 (0.88) | 301.8 (0.88) |
 | decanoic acid + menthol | – | 280.6 | 282.3 (0.41) | 283.5 (0.43) |
+| decanoic acid + octadecanoic acid | 303.3 (10.1021/acs.jced.5b00371) | 301.7 | 303.7 (0.95) | 303.6 (0.94) |
+| decanoic acid + tetradecanoic acid | 299.2 (10.1016/j.tca.2018.11.002); 298.3 (10.1021/acs.jced.5b00371) | 298.2 | 298.2 (0.77) | 298.2 (0.77) |
 | decanoic acid + thymol | – | 287.8 | 279.2 (0.52) | 291.6 (0.60) |
+| decanoic acid + trioctylphosphine oxide | – | 261.8 | 269.8 (0.65) | 300.4 (0.84) |
+| dodecanoic acid + ethanol | – | 277.6 | none found | – (–) |
+| dodecanoic acid + hexadecanoic acid | 310.2 (10.1021/acs.jced.5b00371) | 310.6 | 311.7 (0.77) | 311.8 (0.77) |
+| dodecanoic acid + menthol | – | 289.5 | 291.7 (0.30) | 293.5 (0.31) |
+| dodecanoic acid + octadecanoic acid | 312.6 (10.1021/acs.jced.5b00371) | 312.3 | 314.4 (0.87) | 314.3 (0.87) |
+| dodecanoic acid + tetradecanoic acid | 308.9 (10.1021/acs.jced.5b00371) | 308.4 | 307.2 (0.62) | 307.3 (0.62) |
+| dodecanoic acid + thymol | – | 301.5 | 291.3 (0.44) | 301.2 (0.46) |
+| ethanol + hexadecanoic acid | – | 292.1 | none found | – (–) |
 | ethanol + indomethacin | – | 309.4 | none found | – (–) |
 | ethanol + mefenamic acid | – | 300.3 | none found | – (–) |
+| ethanol + octadecanoic acid | – | 291.4 | none found | – (–) |
 | ethanol + paracetamol | – | 284.5 | none found | – (–) |
 | ethanol + theophylline | – | 309.4 | none found | – (–) |
 | glutaric acid + water | 271.8 (10.1016/j.fluid.2007.02.011) | 272.0 | 263.8 (0.13) | 266.0 (0.07) |
+| hexadecanoic acid + menthol | – | 308.5 | 303.6 (0.17) | 305.4 (0.15) |
+| hexadecanoic acid + n-hexane | – | 293.8 | none found | – (–) |
+| hexadecanoic acid + octadecanoic acid | 329.9 (10.1021/acs.jced.5b00371) | – | 328.5 (0.63) | 328.5 (0.63) |
+| hexadecanoic acid + tetradecanoic acid | 320.0 (10.1021/acs.jced.5b00371) | – | 318.2 (0.34) | 318.2 (0.34) |
+| hexadecanoic acid + thymol | – | 311.8 | 302.7 (0.31) | 313.0 (0.25) |
+| ibuprofen + tetradecanoic acid | 316.9 (10.1021/je900342a) | 316.9 | 317.3 (0.39) | 316.4 (0.40) |
 | ibuprofen + thymol | – | 309.0 | 297.9 (0.38) | 309.5 (0.32) |
 | ketoprofen + thymol | – | 308.8 | 300.1 (0.29) | 314.8 (0.21) |
+| lidocaine + thymol | – | 310.4 | < 100 | 300.9 (0.47) |
+| menthol + octadecanoic acid | – | 308.6 | 307.7 (0.89) | 309.6 (0.91) |
+| menthol + octanoic acid | – | 265.6 | 271.1 (0.46) | 271.3 (0.45) |
 | menthol + salicylic acid | – | 297.9 | 311.1 (0.93) | 311.2 (0.93) |
+| menthol + tetradecanoic acid | – | 296.2 | 297.1 (0.75) | 299.0 (0.76) |
 | menthol + thymol | – | 263.9 | 272.1 (0.61) | 288.7 (0.63) |
+| n-hexane + octadecanoic acid | – | 293.8 | none found | – (–) |
+| octadecanoic acid + tetradecanoic acid | 320.3 (10.1021/acs.jced.5b00371) | – | 321.6 (0.23) | 321.6 (0.23) |
+| octadecanoic acid + thymol | – | 316.7 | 309.2 (0.24) | 317.0 (0.16) |
+| octanoic acid + tetradecanoic acid | – | 284.6 | 285.9 (0.89) | 285.7 (0.89) |
+| octanoic acid + thymol | – | 275.0 | 265.9 (0.60) | 279.5 (0.73) |
 | paracetamol + thymol | – | 324.5 | 321.7 (0.05) | 321.5 (0.06) |
 | paracetamol + water | – | 288.2 | 273.1 (0.00) | 272.1 (0.01) |
 | succinic acid + water | – | 295.9 | 272.5 (0.01) | 272.9 (0.00) |
+| tetradecanoic acid + thymol | – | 309.1 | 294.4 (0.38) | 306.8 (0.37) |
 | theophylline + water | – | 308.5 | 273.0 (0.00) | 273.0 (0.00) |
+| thymol + trioctylphosphine oxide | – | 260.0 | < 128 | 309.4 (0.68) |
 
 ![phase diagrams](figures/sle_diagrams.png)
 
@@ -185,5 +296,5 @@ Measured eutectic temperatures (ThermoML "Eutectic temperature" records; several
 * Betaine's ΔH_fus is a group-contribution estimate (see the library entry).
 * Mixtures that do not crystallise (glass formers such as ChCl + glycerol or ethylene glycol on the HBD-rich side) are not in the data; only measured liquidus points are compared.
 * **Coverage:** ThermoML holds few NADES phase diagrams. The type V (non-ionic) systems the app is often used for are published in journals ThermoML does not index, so their numerical tables were transcribed by hand into `benchmarks/data/sle_literature.csv` (December 2026): thymol + menthol (Abranches et al., Chem. Commun. 2019; Alhadid et al., Cryst. Growth Des. 2021), thymol and menthol + decanoic acid (Martins et al., ACS Sustainable Chem. Eng. 2018), thymol + aspirin, ibuprofen, ketoprofen and paracetamol (Martins et al., Eur. J. Pharm. Sci. 2021) and one salicylic acid + menthol point. Values read off figures were not used. Thymol + menthol forms 1:3 and 3:2 cocrystals (Alhadid et al.), which the model does not know, so Alhadid's points with x_thymol 0.33–0.75 are left out; Abranches' points there are kept as published (thymol assigned as the solid). Betaine systems are still missing.
-* Most frequent components that would add ThermoML data sets if added to the library: stearic acid (4), myristic acid (4), p-toluic acid (3), N,N-diethylethanolammonium chloride (3), methyltriphenylphosphonium bromide (3), dynasan 116 (3), palmitic acid (3), 2-nitrobenzoic acid (2), 4-carboxyphenol (2), m-toluic acid (2).
+* Most frequent components that would add ThermoML data sets if added to the library: linoleic acid (4), lunac O-CA (4), p-toluic acid (3), N,N-diethylethanolammonium chloride (3), methyltriphenylphosphonium bromide (3), dynasan 116 (3), 2-nitrobenzoic acid (2), 4-carboxyphenol (2), m-toluic acid (2), 1-ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide (2).
 

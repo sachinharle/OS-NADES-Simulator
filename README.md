@@ -18,10 +18,10 @@ SMILES / XYZ ──RDKit 3D──► GFN2-xTB opt (ORCA) ──► ORCA !COSMORS
   <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/docs/figures/eutectic_thymol_menthol.png" width="49%"
        alt="Predicted solid–liquid phase diagram of thymol + menthol with its eutectic at x = 0.39 and −1 °C">
   <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/benchmarks/figures/parity.png" width="49%"
-       alt="Predicted against measured solubility for 5655 ThermoML points, openCOSMO-RS next to the ideal solution">
+       alt="Predicted against measured solubility for 5877 ThermoML points, openCOSMO-RS next to the ideal solution">
 </p>
 <p align="center"><sub>Left: predicted phase diagram of the hydrophobic eutectic solvent thymol + menthol.
-Right: predicted against measured solubility for 5655 points from NIST ThermoML (dashed lines: a factor of 10);
+Right: predicted against measured solubility for 5877 points from NIST ThermoML (dashed lines: a factor of 10);
 see <a href="#accuracy">Accuracy</a>.</sub></p>
 
 ## Quick start
@@ -42,7 +42,7 @@ A pip install keeps its library in `~/.osnades`; to work on the code instead, cl
 The library ships with ready-made σ-surfaces for the preset solvents and benchmark solutes, so screening
 works without ORCA. ORCA is only needed to add new molecules (see [Install](#install)). Typical accuracy:
 solubility within a factor of 2.5 and usually over-predicted; phase diagrams within 1–5 K for most
-mixtures of two solid-formers (including type V thymol/menthol + fatty acid or drug systems), but 10–40 K too low for drugs crystallising from alcohols; choline chloride
+mixtures of two solid-formers (including type V thymol/menthol + fatty acid or drug systems), but 5–40 K too low for drugs, acids and fatty acids crystallising from alcohols; choline chloride
 freezing points are not reliable ([details](#accuracy)).
 
 ## Features
@@ -111,7 +111,8 @@ freezing points are not reliable ([details](#accuracy)).
     point, how far it lies below the ideal eutectic (how "deep" it is), and the composition window
     that is liquid at your operating temperature. Salts such as choline chloride are handled as ions,
     referenced to their pure molten salt. Approximate literature fusion data ship for water, ChCl, urea,
-    glycerol, ethylene glycol, menthol, thymol, decanoic acid, glucose and DMSO.
+    glycerol, ethylene glycol, menthol, thymol, C8–C18 fatty acids, glucose, DMSO, lidocaine,
+    trioctylphosphine oxide and the benchmark solutes.
   * **Ternary phase diagram** (switch *Components* to 3): the liquidus surface of three components
     (e.g. HBA + two HBDs) drawn as isotherms on a composition triangle, the ternary eutectic (refined
     locally to ±0.006 mole fraction) next to the ideal one, and the region that is liquid at your
@@ -206,26 +207,26 @@ values come from `fsolve` applied to `|f(x)|`, so they are not converged roots.
 ## Accuracy
 
 [benchmarks/REPORT.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/REPORT.md) compares predictions with every matching experimental
-solubility data set in the NIST/TRC ThermoML Archive (5655 points, 122 papers, 29 solutes: drugs such as
+solubility data set in the NIST/TRC ThermoML Archive (5877 points, 126 papers, 32 solutes: drugs such as
 ibuprofen, naproxen, ketoprofen, indomethacin, mefenamic acid, aspirin, paracetamol, phenacetin, caffeine,
 theophylline and sulfadiazine; organic acids such as benzoic, salicylic, succinic, adipic, glutaric, gallic,
-vanillic, syringic and cinnamic acid; water, C1–C4 alcohols, acetone, acetonitrile, ethyl acetate, DMF,
+vanillic, syringic and cinnamic acid; dodecanoic and octadecanoic acid; coumarin; water, C1–C4 alcohols, acetone, acetonitrile, ethyl acetate, DMF,
 dioxane, acetic acid, methyl acetate, cyclohexanone, isobutanol, 1-pentanol, cyclohexanol, n-hexane, cyclohexane,
 toluene and their mixtures):
 
 * typical error a factor of 2.5 (mean |log₁₀ x_pred/x_exp| = 0.40); 94% of points within a factor of 10;
-  the ideal solution with the same fusion data is off by a factor of 4.1 (AAD 0.61);
+  the ideal solution with the same fusion data is off by a factor of 4.0 (AAD 0.60);
 * after removing each solute's constant offset, which comes from its fusion data, the error is a factor of 1.9;
-* ranking of pure solvents for one solute is moderate (median Spearman ρ 0.40, 0.46 where the measured
+* ranking of pure solvents for one solute is moderate (median Spearman ρ 0.40, 0.50 where the measured
   solubilities span at least a factor of 3): solvents within a factor of ~1.5 of each other (the alcohols)
-  are often mis-ordered, acetone comes out ×2.6 and acetonitrile ×1.6 too good, and the non-polar solvents
-  far too poor (cyclohexane ×9, n-hexane ×12, toluene ×20); acetic acid, methyl acetate, cyclohexanone,
+  are often mis-ordered, acetone comes out ×2.4 and acetonitrile ×1.6 too good, and the non-polar solvents
+  too poor (n-hexane ×3.4, cyclohexane ×6, toluene ×20); acetic acid, methyl acetate, cyclohexanone,
   cyclohexanol, isobutanol and 1-pentanol are within a factor of 2;
-* solubility is over-predicted on average (bias +0.24 log units), most for oxalic acid, caffeine (×6),
+* solubility is over-predicted on average (bias +0.25 log units), most for oxalic acid, coumarin (×8), caffeine (×6),
   ketoprofen (×5.4, mainly in aqueous mixtures) and betaine; gallic and citric acid are under-predicted.
   Their fusion data were checked: the errors depend on the solvent, so they come from the model;
-* data sets with a solvent missing from the library were skipped (115 data sets; most often chloroform and
-  THF), and one implausible data set (citric acid in toluene, 160× above ideal) is excluded;
+* data sets with a solvent missing from the library were skipped (126 data sets; most often
+  R-20, 1-hexanol, isopentanol and heptane), and one implausible data set (citric acid in toluene, 160× above ideal) is excluded;
 * solubility **in** NADES is not covered: ThermoML has no DES solubility data for the library compounds.
 
 Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
@@ -233,26 +234,34 @@ Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
 ### Eutectic phase diagrams
 
 [benchmarks/EUTECTICS.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/benchmarks/EUTECTICS.md) compares the eutectic solver with every measured binary
-phase diagram of library compounds in ThermoML, plus hand-transcribed tables of type V systems (518 liquidus
-points and 20 eutectic temperatures, 29 papers, 49 systems):
+phase diagram of library compounds in ThermoML, plus hand-transcribed tables of type V systems (1191 liquidus
+points and 35 eutectic temperatures, 41 papers, 97 systems):
 
 * **choline chloride mixtures** (urea, glycerol, ethylene glycol, citric and levulinic acid): the predicted
   liquidus is 80–250 K too low at 18 of 19 measured points, and no predicted eutectic is within 100 K of
   the measured one. The ideal solution is far closer. Use the app's ChCl eutectics to see that a mixture
   is deep, not to read a freezing temperature. Computing choline chloride as one ion pair instead of
   split ions was tested and does not help (17 of 19 points still more than 100 K too low), and neither
-  does rescaling the model's hydrogen-bond, misfit or contact parameters;
+  does rescaling the model's hydrogen-bond, misfit or contact parameters. Lidocaine + ChCl (type V table,
+  see below) shows the same: where lidocaine crystallises the liquidus is within 3–9 K, where ChCl
+  crystallises it is 57 K (x_ChCl 0.9) to over 300 K too low;
 * mixtures of two solid-formers (1-octanol + decanoic acid, citric acid + paracetamol, DMSO + water, adipic,
-  glutaric and benzoic acid with each other, aspirin or paracetamol + caffeine): 1–4 K error in the eutectic
-  region, about as good as the ideal solution; glutaric acid + water is the exception (19 K too low);
+  glutaric and benzoic acid with each other, aspirin or paracetamol + caffeine, fatty acids with n-hexane or
+  adipic acid): 1–4 K error in the eutectic region, about as good as the ideal solution; glutaric acid + water
+  is the exception (19 K too low). Pairs of fatty acids are within 2 K or, where they form solid solutions or
+  compounds (not modelled), 11–23 K off, as is the ideal solution;
 * a drug or acid crystallising from an alcohol or 1-octanol (aspirin, benzoic acid, paracetamol,
-  indomethacin, mefenamic acid, theophylline): liquidus 10–40 K too low, worse than the ideal solution.
+  indomethacin, mefenamic acid, theophylline): liquidus 10–40 K too low, worse than the ideal solution;
+  fatty acids from alcohols, acetone or DMF 4–19 K too low.
   This is the same over-predicted solubility as in the solubility benchmark, seen as a temperature. Over
-  all 281 non-ionic and aqueous points in the eutectic region the mean error is 7.6 K (ideal 5.3 K);
-* **type V systems** (82 points from four papers' tables, December 2026): thymol or menthol + decanoic acid
-  and thymol + ibuprofen or ketoprofen within 3–5 K; thymol + menthol 7 K too high (the model makes the
-  mixture less non-ideal than measured; ideal solution 10 K), thymol + aspirin or paracetamol about 13 K.
-  Over all of them openCOSMO-RS (7.5 K) beats the ideal solution (9.2 K). Thymol + menthol forms cocrystals
+  all 871 non-ionic and aqueous points in the eutectic region the mean error is 7.8 K (ideal 6.5 K);
+* **type V systems** (256 points from five papers' tables, December 2026): thymol or menthol with C8–C18 fatty
+  acids within 1–6 K, thymol + ibuprofen or ketoprofen and 3-phenylpropionic acid + decanoic acid within 2–5 K,
+  trioctylphosphine oxide + thymol or decanoic acid 7 K (ideal solution 15–23 K); thymol + menthol 7 K too
+  high (the model makes the mixture less non-ideal than measured; ideal solution 10 K), coumarin with drugs
+  5–13 K, thymol + aspirin or paracetamol about 13 K. Over all of them openCOSMO-RS (5.9 K) is about as good
+  as the ideal solution (6.2 K): better where hydrogen bonding makes the mixture strongly non-ideal (TOPO,
+  thymol + menthol), worse for coumarin and for thymol with C12–C18 fatty acids. Thymol + menthol forms cocrystals
   between x_thymol 0.33 and 0.75, which the model does not describe. Betaine systems are still missing.
 
 Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
@@ -260,9 +269,9 @@ Reproduce with `.venv/bin/python -m benchmarks.eutectics all`.
 ### Solubility-tuned parameters (optional)
 
 The sidebar's **Parameter set** (CLI: `--parameterization openCOSMORS24a_sol`) offers openCOSMO-RS 24a with
-its combinatorial area parameter refitted to the solubility benchmark (×0.897, fitted on all 29 solutes and
+its combinatorial area parameter refitted to the solubility benchmark (×0.893, fitted on all 32 solutes and
 checked on solutes left out of the fit). The gain is modest: solubility error a factor of 2.4 instead of 2.5
-(AAD 0.388, bias +0.21, 95% within a factor of 10) and eutectic liquidus 15.3 K instead of 16.6 K off, most
+(AAD 0.388, bias +0.21, 94% within a factor of 10) and eutectic liquidus 11.9 K instead of 12.5 K off, most
 for aqueous mixtures; ketoprofen improves most, while gallic and vanillic acid, caffeine and paracetamol get
 somewhat worse. 24a stays the default. A first fit on 14 solutes (×0.745) did not hold up on the 15 solutes
 added later, and refitting all five activity-coefficient parameters over-fitted; neither is offered. No single parameter
@@ -288,7 +297,7 @@ brings the choline chloride eutectics close either. Details: [benchmarks/REFIT.m
   inside NADES (ChCl:Citric acid, ChCl:Glucose) or with water.
 * Eutectic diagrams assume pure, immiscible solids (no co-crystals or solid solutions). For neutral
   pairs (e.g. thymol:menthol, predicted eutectic at x_thymol = 0.39, −1 °C with the library's
-  fusion data) results are plausible, but no measured thymol + menthol diagram is benchmarked yet. Adding decanoic acid gives a predicted ternary eutectic of
+  fusion data) the measured diagram is matched within about 7 K, apart from the cocrystal region. Adding decanoic acid gives a predicted ternary eutectic of
   thymol:menthol:decanoic acid ≈ 1.6:2.1:1 at −13 °C, 12 K below the binary one.
   For choline chloride, openCOSMO-RS over-stabilises the salt in its mixtures, so the eutectic
   comes out far too deep (80–250 K below measured liquidus points, see

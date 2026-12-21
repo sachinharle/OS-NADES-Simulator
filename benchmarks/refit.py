@@ -245,7 +245,8 @@ def cmd_chcl_scan():
             for r in g.itertuples():
                 T, _, bound = sol.liquidus(float(r.x_A), 0 if r.crystal == a else 1, T_lo)
                 inr += bool(np.isfinite(T))
-                errs.append((T if np.isfinite(T) else bound) - r.T_exp)  # a bound is an upper limit
+                if np.isfinite(T) or np.isfinite(bound):  # a bound is an upper limit; none if liquids demix
+                    errs.append((T if np.isfinite(T) else bound) - r.T_exp)
         rs = obj.residuals(vals or None)
         print(f"{label:22s} ChCl: {inr}/{len(c)} in range, median error {np.median(errs):+.0f} K | "
               f"solubility AAD {np.mean(np.abs(rs)):.3f}, bias {np.mean(rs):+.3f}", flush=True)

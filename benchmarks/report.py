@@ -223,8 +223,8 @@ def cmd_report():
           "compounds in choline chloride (or other) NADES: the one DES paper it lists for paracetamol "
           "(doi:10.1016/j.fluid.2018.01.017) is archived with its water data only. NADES predictions remain "
           "unvalidated by this benchmark; the known COSMO-RS over-stabilisation of salts (see README) applies.",
-          "* No binary eutectic (two solid-formers) data matched: the measured partners of thymol, menthol and "
-          "decanoic acid in ThermoML are not in the library.",
+          "* Phase diagrams of two solid-formers (eutectics, including the type V thymol, menthol and fatty acid "
+          "systems) are scored separately in [EUTECTICS.md](EUTECTICS.md).",
           "* Coverage is limited by the library: data sets of the benchmarked solutes were skipped when a solvent "
           "component was missing. Most frequent missing components (number of papers with data that adding "
           "them would unlock): "

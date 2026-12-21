@@ -119,6 +119,26 @@
     "source": "orca",
     "t_fus": 184.7
   },
+  "3-phenylpropionic acid": {
+    "charge": 0,
+    "conformers": [
+      "3-phenylpropionic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 11:01",
+    "dcp_fus": null,
+    "dh_fus": 15680.0,
+    "formula": "C9H10O2",
+    "fusion_source": "Monte & Hillesheim, J. Chem. Thermodyn. 2001, doi:10.1006/jcht.2000.0767 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 150.177,
+    "multiplicity": 1,
+    "name": "3-phenylpropionic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C(O)CCc1ccccc1",
+    "source": "orca",
+    "t_fus": 321.16
+  },
   "DMF": {
     "charge": 0,
     "conformers": [
@@ -439,6 +459,26 @@
     "source": "orca",
     "t_fus": 424.9
   },
+  "coumarin": {
+    "charge": 0,
+    "conformers": [
+      "coumarin/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:56",
+    "dcp_fus": null,
+    "dh_fus": 18630.0,
+    "formula": "C9H6O2",
+    "fusion_source": "Matos et al., J. Phys. Chem. B 2009, doi:10.1021/jp9026942 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 146.14499999999998,
+    "multiplicity": 1,
+    "name": "coumarin",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=c1ccc2ccccc2o1",
+    "source": "orca",
+    "t_fus": 342.3
+  },
   "cyclohexane": {
     "charge": 0,
     "conformers": [
@@ -538,6 +578,26 @@
     "smiles": "C1COCCO1",
     "source": "orca",
     "t_fus": 284.1
+  },
+  "dodecanoic acid": {
+    "charge": 0,
+    "conformers": [
+      "dodecanoic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:45",
+    "dcp_fus": null,
+    "dh_fus": 37830.0,
+    "formula": "C12H24O2",
+    "fusion_source": "Pontes et al., Fluid Phase Equilib. 2017 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 200.32199999999997,
+    "multiplicity": 1,
+    "name": "dodecanoic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCCCCCCC(=O)O",
+    "source": "orca",
+    "t_fus": 317.5
   },
   "ethanol": {
     "charge": 0,
@@ -679,6 +739,26 @@
     "source": "orca",
     "t_fus": 291.0
   },
+  "hexadecanoic acid": {
+    "charge": 0,
+    "conformers": [
+      "hexadecanoic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:51",
+    "dcp_fus": null,
+    "dh_fus": 51020.0,
+    "formula": "C16H32O2",
+    "fusion_source": "Pontes et al., Fluid Phase Equilib. 2017 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 256.4299999999999,
+    "multiplicity": 1,
+    "name": "hexadecanoic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCCCCCCCCCCC(=O)O",
+    "source": "orca",
+    "t_fus": 336.8
+  },
   "ibuprofen": {
     "charge": 0,
     "conformers": [
@@ -798,6 +878,26 @@
     "smiles": "CC(=O)CCC(=O)O",
     "source": "orca",
     "t_fus": 306.2
+  },
+  "lidocaine": {
+    "charge": 0,
+    "conformers": [
+      "lidocaine/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:59",
+    "dcp_fus": null,
+    "dh_fus": 16400.0,
+    "formula": "C14H22N2O",
+    "fusion_source": "Lazerges et al., Thermochim. Acta 2010, doi:10.1016/j.tca.2009.08.016 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 234.343,
+    "multiplicity": 1,
+    "name": "lidocaine",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCN(CC)CC(=O)Nc1c(C)cccc1C",
+    "source": "orca",
+    "t_fus": 340.7
   },
   "malic acid": {
     "charge": 0,
@@ -938,6 +1038,46 @@
     "smiles": "COc1ccc2cc([C@H](C)C(=O)O)ccc2c1",
     "source": "orca",
     "t_fus": 427.7
+  },
+  "octadecanoic acid": {
+    "charge": 0,
+    "conformers": [
+      "octadecanoic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:55",
+    "dcp_fus": null,
+    "dh_fus": 61360.0,
+    "formula": "C18H36O2",
+    "fusion_source": "Pontes et al., Fluid Phase Equilib. 2017 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 284.4839999999999,
+    "multiplicity": 1,
+    "name": "octadecanoic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCCCCCCCCCCCCC(=O)O",
+    "source": "orca",
+    "t_fus": 343.7
+  },
+  "octanoic acid": {
+    "charge": 0,
+    "conformers": [
+      "octanoic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:43",
+    "dcp_fus": null,
+    "dh_fus": 21380.0,
+    "formula": "C8H16O2",
+    "fusion_source": "Domalski & Hearing, J. Phys. Chem. Ref. Data 1996, doi:10.1063/1.555985 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 144.214,
+    "multiplicity": 1,
+    "name": "octanoic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCCC(=O)O",
+    "source": "orca",
+    "t_fus": 289.5
   },
   "oxalic acid": {
     "charge": 0,
@@ -1118,6 +1258,26 @@
     "source": "orca",
     "t_fus": 480.3
   },
+  "tetradecanoic acid": {
+    "charge": 0,
+    "conformers": [
+      "tetradecanoic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 10:47",
+    "dcp_fus": null,
+    "dh_fus": 41290.0,
+    "formula": "C14H28O2",
+    "fusion_source": "Pontes et al., Fluid Phase Equilib. 2017 (as compiled by Teixeira et al., Ind. Eng. Chem. Res. 2023, doi:10.1021/acs.iecr.3c01063, SI Table S.2)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 228.37599999999995,
+    "multiplicity": 1,
+    "name": "tetradecanoic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCCCCCCCCC(=O)O",
+    "source": "orca",
+    "t_fus": 327.03
+  },
   "theophylline": {
     "charge": 0,
     "conformers": [
@@ -1177,6 +1337,26 @@
     "smiles": "Cc1ccccc1",
     "source": "orca",
     "t_fus": null
+  },
+  "trioctylphosphine oxide": {
+    "charge": 0,
+    "conformers": [
+      "trioctylphosphine_oxide/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 11:08",
+    "dcp_fus": null,
+    "dh_fus": 58020.0,
+    "formula": "C24H51OP",
+    "fusion_source": "Schaeffer et al., Green Chem. 2020, doi:10.1039/D0GC00793E (DSC, this paper's Table 1)",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 386.6450000000003,
+    "multiplicity": 1,
+    "name": "trioctylphosphine oxide",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCCCCP(=O)(CCCCCCCC)CCCCCCCC",
+    "source": "orca",
+    "t_fus": 325.9
   },
   "urea": {
     "charge": 0,
