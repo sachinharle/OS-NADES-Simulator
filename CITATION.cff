@@ -7,7 +7,7 @@ authors:
     given-names: Sachin
     alias: sachinharle
 repository-code: "https://github.com/sachinharle/OS-NADES-Simulator"
-version: 0.1.5
+version: 0.1.6
 doi: 10.5281/zenodo.25402594
 date-released: 2026-12-21
 license: MIT

@@ -1,6 +1,6 @@
 [project]
 name = "osnades"
-version = "0.1.5"
+version = "0.1.6"
 description = "OS-NADES Simulator: ORCA + openCOSMO-RS solubility and NADES solvent screening"
 requires-python = ">=3.11"
 readme = "README.md"
