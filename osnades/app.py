@@ -630,10 +630,15 @@ def system_builder(key: str, lib: Library) -> SolventSystem | None:
         r = b.number_input("ratio", min_value=0.0, value=1.0, step=0.5, key=f"{key}_r{i}")
         if s != "—" and r > 0:
             rows.append((s, r))
-    label = st.text_input("Label", value=":".join(s for s, _ in rows), key=f"{key}_lbl")
+    # The default name follows the species chosen; a keyed text_input would keep its first (empty) value.
+    auto = ":".join(s for s, _ in rows)
+    if len(rows) > 1 and len({r for _, r in rows}) > 1:
+        auto += " " + ":".join(f"{r:g}" for _, r in rows)
+    label = st.text_input("Label", key=f"{key}_lbl", placeholder=auto or "name of the mixture",
+                          help="Leave empty to use the species names.")
     if not rows:
         return None
-    system = SolventSystem(label or "custom", {s: r for s, r in rows})
+    system = SolventSystem(label.strip() or auto, {s: r for s, r in rows})
     if st.button("Save as solvent", **lock(key=f"{key}_save", help="Keep this mixture in the solvent lists of every page")):
         try:
             lib.add_solvent(system.name, dict(system.components))
