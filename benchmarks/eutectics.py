@@ -79,12 +79,19 @@ def cmd_harvest():
 
 
 def load_measured() -> pd.DataFrame:
+    """Measured points of systems whose components all have fusion data. A component kept in the library
+    only as a solvent (acetic acid: no fusion data, so it is not a benchmark solute) cannot enter the eutectic
+    solver; its systems are solubility data of the other component and are scored in REPORT.md instead."""
     parts = [pd.read_csv(RAW).assign(source="ThermoML")]
     if LIT.exists():
         lit = pd.read_csv(LIT, comment="#")
         if len(lit):
             parts.append(lit.assign(source="literature"))
-    return pd.concat(parts, ignore_index=True)
+    df = pd.concat(parts, ignore_index=True)
+    lib = _lib()
+    no_fus = {c for c in set(df.A) | set(df.B)
+              if c not in SALTS and not (lib.has(c) and lib.get(c).dh_fus and lib.get(c).t_fus)}
+    return df[~(df.A.isin(no_fus) | df.B.isin(no_fus))].reset_index(drop=True)
 
 
 # --------------------------------------------------------------------------- predict
@@ -315,9 +322,17 @@ def cmd_report():
          "data, and scored on the same 19 ChCl liquidus points: 2 points were predicted in range (urea-rich side, "
          "11 and 26 K too low) instead of 1, and the other 17 were still predicted below 100–122 K, i.e. "
          "106–229 K too low. Because the error is as large where urea or ethylene glycol crystallises (points "
-         "that do not depend on ChCl's fusion data), the cause is openCOSMO-RS 24a's too-strong chloride–HBD "
-         "hydrogen bonding, not the split-ion treatment or the fitted fusion data. The ideal solution remains "
-         "the better estimate for ChCl freezing temperatures.",
+         "that do not depend on ChCl's fusion data), the cause is the model's interaction energies, not the "
+         "split-ion treatment or the fitted fusion data. The ideal solution remains the better estimate for ChCl "
+         "freezing temperatures.",
+         "* **No openCOSMO-RS 24a parameter fixes it either** (tested December 2026). Each activity-coefficient "
+         "parameter was scaled over a range that keeps the solubility benchmark usable — hydrogen-bond strength "
+         "`hb_c` ×0.4–0.8, hydrogen-bond threshold `hb_sigma_thresh` ×1.2–1.4, misfit `mf_alpha` ×0.6–1.5, "
+         "contact area `a_eff` ×0.8–1.25, combinatorial `comb_sg_a_std` ×0.5 — and the 19 ChCl points were "
+         "solved again: at most 3 came into range and the median stayed 120–140 K too low. Even hydrogen bonds "
+         "at 40 % strength leave the error, so it is not simply too-strong chloride hydrogen bonds; the "
+         "salt is over-stabilised in a way the contact model's global parameters cannot correct. "
+         "Script and numbers: benchmarks/REFIT.md.",
          "* Betaine's ΔH_fus is a group-contribution estimate (see the library entry).",
          "* Mixtures that do not crystallise (glass formers such as ChCl + glycerol or ethylene glycol on the "
          "HBD-rich side) are not in the data; only measured liquidus points are compared.",

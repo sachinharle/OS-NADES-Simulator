@@ -90,8 +90,17 @@ def cmd_harvest():
         print(df.groupby("solute").agg(points=("x_exp", "size"), papers=("doi", "nunique")).to_string())
 
 
+# Data sets excluded by hand: (doi, solute, solvents) → reason
+EXCLUDED = {
+    ("10.1021/je101167z", "citric acid", ("toluene",)):
+        "x = 0.057–0.09, 160× the ideal solubility: a triacid cannot be more soluble in toluene than ideal "
+        "(citric acid is practically insoluble in aromatic hydrocarbons); the same paper's other solvents are kept",
+}
+
+
 def quality_control(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
-    """Drop republished duplicates and mixed-solvent series that contradict pure-solvent data.
+    """Drop republished duplicates, data sets excluded by hand (EXCLUDED) and mixed-solvent series that
+    contradict pure-solvent data.
 
     A mixed-solvent data set is inconsistent when its end point with only one solvent component
     differs from measured pure-solvent solubility (any paper, same T ± 0.6 K) by more than ×1.5."""
@@ -101,6 +110,11 @@ def quality_control(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     comp = [json.loads(c) for c in df.composition]
     solv = [tuple(sorted(k for k, v in c.items() if k != s and v > 1e-9)) for c, s in zip(comp, df.solute)]
     df["solvset"] = solv
+    excl = [(d, s, v) in EXCLUDED for d, s, v in zip(df.doi, df.solute, solv)]
+    qc["excluded"] = {f"{d} {s} in {'+'.join(v)}": f"{sum(excl[i] for i in range(len(df)) if (df.doi[i], df.solute[i], solv[i]) == (d, s, v))} points: {why}"
+                      for (d, s, v), why in EXCLUDED.items()}
+    df = df[[not e for e in excl]].reset_index(drop=True)
+    solv = list(df.solvset)
     pure = df[[len(x) == 1 and n == 2 for x, n in zip(solv, df.n_components)]]
     drop = set()
     for (doi, ds), g in df[df.n_components >= 3].groupby(["doi", "dataset"]):

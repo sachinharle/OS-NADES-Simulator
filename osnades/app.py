@@ -134,7 +134,7 @@ if DEMO:
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "
-         "area parameter refitted to 4574 measured solubilities of 29 solutes (×0.893): solubility is a little "
+         "area parameter refitted to 4943 measured solubilities of 29 solutes (×0.896): solubility is a little "
          "less over-predicted (typical error a factor of 2.5 instead of 2.6) and eutectics of aqueous mixtures "
          "come out closer, but gallic and vanillic acid, caffeine and paracetamol get somewhat worse. "
          "Results already shown are not recomputed when you switch.")
@@ -161,22 +161,22 @@ def _has_ions(species, lib: Library) -> bool:
 def solubility_accuracy(species, lib: Library) -> None:
     """Expected error of solubility results; ``species`` are the solvent species shown."""
     if parameter_set() == "openCOSMORS24a_sol":
-        typical = ("factor of 2.5 (95% within a factor of 10) with the solubility-tuned parameters, and solubility "
+        typical = ("factor of 2.5 (94% within a factor of 10) with the solubility-tuned parameters, and solubility "
                    "is still somewhat over-predicted; gallic and vanillic acid, caffeine and paracetamol come out "
                    f"somewhat worse than with 24a ([refit]({REPO}/REFIT.md)). Ranking solvents ")
     else:
-        typical = ("factor of 2.6 (94% within a factor of 10), and solubility tends to be over-predicted. "
+        typical = ("factor of 2.6 (93% within a factor of 10), and solubility tends to be over-predicted. "
                    "Ranking solvents ")
     st.caption(
-        ":material/fact_check: **Expected accuracy:** against 4574 measured solubilities of 29 solutes the typical error is a "
+        ":material/fact_check: **Expected accuracy:** against 4943 measured solubilities of 29 solutes the typical error is a "
         + typical +
         "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
         f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")
     if _has_ions(species, lib):
         st.warning(
             "No measured solubility in a choline chloride (or other salt-based) solvent was available to test "
-            "this, and the same model places ChCl freezing points 80–250 K too low because it makes chloride's "
-            "hydrogen bonds too strong. Use these values to compare candidates, not as absolute solubilities.",
+            "this, and the same model places ChCl freezing points 80–250 K too low: it over-stabilises the salt "
+            "in its mixtures. Use these values to compare candidates, not as absolute solubilities.",
             title="Not validated for salt-based solvents", icon=":material/warning:")
 
 

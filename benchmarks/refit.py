@@ -29,6 +29,7 @@ and the measured liquidus points of the non-ionic eutectic systems together (out
 A liquidus point is an SLE point of its crystallising component dissolved in the other one at the measured
 temperature, so it enters the same shortcut; each (system, crystal) counts like one solute. Choline chloride
 and betaine systems are left out. ``check-eutectics`` compares the shortcut with the full eutectic benchmark.
+``chcl-scan`` scales one parameter at a time and solves the choline chloride liquidus points again.
 """
 from __future__ import annotations
 
@@ -218,6 +219,39 @@ def cmd_check_eutectics():
     print(d.groupby("group").agg(["size", "mean"]).round(2).to_string())
 
 
+CHCL_SCAN = [("hb_c", (0.8, 0.6, 0.4)), ("hb_sigma_thresh", (1.2, 1.4)), ("mf_alpha", (0.6, 1.5)),
+             ("a_eff", (0.8, 1.25)), ("comb_sg_a_std", (0.5,))]
+
+
+def cmd_chcl_scan():
+    """Choline chloride liquidus (full eutectic solver) and the solubility benchmark (shortcut) with one
+    activity-coefficient parameter scaled at a time."""
+    from benchmarks import eutectics as E
+    from osnades.eutectic import EutecticSolver, resolve_component
+
+    lib = _lib()
+    d = pd.read_csv(E.PRED)
+    c = d[d.category.str.startswith("ionic") & (d.kind == "liquidus") & d.x_A.notna()]
+    obj = Objective(load_points())
+    base = parameterization()
+    grid = [({}, "24a")] + [({k: getattr(base, k) * f}, f"{k} ×{f}") for k, fs in CHCL_SCAN for f in fs]
+    for vals, label in grid:
+        eng = Engine(lib, parameterization(vals))
+        errs, inr = [], 0
+        for (a, b), g in c.groupby(["A", "B"]):
+            A, B = resolve_component(a, lib), resolve_component(b, lib)
+            sol = EutecticSolver(eng, A, B)
+            T_lo = max(100.0, 0.3 * min(A.t_fus, B.t_fus))
+            for r in g.itertuples():
+                T, _, bound = sol.liquidus(float(r.x_A), 0 if r.crystal == a else 1, T_lo)
+                inr += bool(np.isfinite(T))
+                errs.append((T if np.isfinite(T) else bound) - r.T_exp)  # a bound is an upper limit
+        rs = obj.residuals(vals or None)
+        print(f"{label:22s} ChCl: {inr}/{len(c)} in range, median error {np.median(errs):+.0f} K | "
+              f"solubility AAD {np.mean(np.abs(rs)):.3f}, bias {np.mean(rs):+.3f}", flush=True)
+    obj.close()
+
+
 def fit(pts: pd.DataFrame, names: list[str] = NAMES, log=print) -> dict[str, float]:
     """Least-squares fit of ``names`` (as multipliers of the 24a values, within ±50 %), every solute weighted
     equally: each residual is divided by the square root of its solute's number of points."""
@@ -356,4 +390,4 @@ if __name__ == "__main__":
             TAG = "refit_" + "-".join(FIT_NAMES)
     if JOINT:
         TAG += "_eut"
-    {"check-eutectics": cmd_check_eutectics, "check": cmd_check, "fit": cmd_fit, "cv": cmd_cv, "predict": cmd_predict, "eutectics": cmd_eutectics}[sys.argv[1] if len(sys.argv) > 1 else "check"]()
+    {"check-eutectics": cmd_check_eutectics, "chcl-scan": cmd_chcl_scan, "check": cmd_check, "fit": cmd_fit, "cv": cmd_cv, "predict": cmd_predict, "eutectics": cmd_eutectics}[sys.argv[1] if len(sys.argv) > 1 else "check"]()

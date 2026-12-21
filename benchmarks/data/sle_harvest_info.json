@@ -1,7 +1,7 @@
 {
  "records": 864,
  "skipped": {
-  "component not in the library": 301,
+  "component not in the library": 298,
   "crystal phase is not one pure component": 8,
   "unsupported composition": 2
  },

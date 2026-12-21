@@ -263,6 +263,36 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1016/j.jct.2019.06.033,adipic acid,water,0.0176,325.65,4.15,liquidus,adipic acid,9
 10.1016/j.jct.2019.06.033,adipic acid,water,0.023,331.35,4.44,liquidus,adipic acid,9
 10.1016/j.jct.2019.06.033,adipic acid,water,0.0291,336.75,5.16,liquidus,adipic acid,9
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9744,302.35,4.48,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9689,307.15,5.92,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9651,311.25,5.38,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9585,315.35,5.23,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9524,319.25,8.18,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9492,323.65,13.97,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9339999999999999,328.45,4.58,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9218999999999999,333.15,5.45,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.9071,337.85,5.61,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,adipic acid,0.8901,342.75,6.34,liquidus,adipic acid,10
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.786,301.85,6.38,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.7578,306.05,9.32,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.7409,310.75,8.29,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.706,314.75,8.08,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.6852,318.55,8.05,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.6429,323.05,7.83,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.5976,328.15,9.25,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.5594,332.65,7.91,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.4989,337.15,8.67,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,glutaric acid,0.4606,341.35,10.11,liquidus,glutaric acid,11
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9832,303.15,5.38,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9802,307.95,7.04,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.978,312.45,8.71,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9751,318.05,5.23,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9689,322.55,5.55,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9641,327.95,7.03,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9591,332.15,6.93,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9543,336.25,7.13,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9486,340.35,6.6,liquidus,succinic acid,12
+10.1016/j.jct.2019.06.033,acetic acid,succinic acid,0.9405,345.15,7.06,liquidus,succinic acid,12
 10.1016/j.tca.2011.10.010,choline chloride,glycerol,0.33,237.0,2.03,liquidus,choline chloride,2
 10.1016/j.tca.2011.10.010,choline chloride,ethylene glycol,0.33,207.14,2.03,liquidus,choline chloride,5
 10.1016/j.tca.2012.09.024,caffeine,paracetamol,,411.61,0.01,eutectic,,9
@@ -312,6 +342,27 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/acs.jced.7b00288,paracetamol,water,0.00293,312.88,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00345,318.2,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00408,322.99,4.0,liquidus,paracetamol,3
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.97589,301.75,2.1,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.97236,305.55,2.14,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.96577,311.45,2.38,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.96179,314.65,2.42,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.95724,318.15,2.39,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.95255,321.05,2.13,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.94382,325.65,2.12,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.93227,330.55,2.28,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.92371,334.05,2.37,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.90771,340.05,2.78,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.96848,308.85,2.27,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.98578,301.35,2.62,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.9839,305.65,2.27,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.98111,309.65,2.46,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.97891,313.75,2.45,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.97596,317.15,2.27,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.97259,321.15,2.44,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.96534,328.95,2.58,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.96022,332.45,1.96,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.9545399999999999,335.55,2.03,liquidus,succinic acid,4
+10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.94608,340.25,2.41,liquidus,succinic acid,4
 10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.364,239.82,0.5,liquidus,choline chloride,3
 10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.35,224.48,0.5,liquidus,choline chloride,3
 10.1021/acs.jced.8b00015,choline chloride,ethylene glycol,0.33299999999999996,207.45,0.5,liquidus,choline chloride,3

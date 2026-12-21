@@ -2,15 +2,13 @@
  "records": 834,
  "search_failed": {},
  "skipped": {
-  "solvent component not in the library": 197,
+  "solvent component not in the library": 151,
   "solute not in the library": 1244,
+  "unsupported composition variable": 2,
   "several solid phases in the data set": 27,
   "solvent composition not fully specified": 3
  },
  "missing_components": {
-  "toluene": 16,
-  "acetic acid": 14,
-  "cyclohexane": 9,
   "cyclohexanone": 7,
   "isobutanol": 6,
   "R-20": 5,
@@ -22,14 +20,20 @@
   "potassium chloride": 2,
   "potassium sulfate": 2,
   "sodium sulfate": 2,
-  "diethylene glycol": 2
+  "diethylene glycol": 2,
+  "1-hexanol": 2,
+  "amyl acetate": 2,
+  "sodium dihydrogen phosphate": 2
  },
  "quality_control": {
-  "duplicates_removed": 23,
+  "duplicates_removed": 30,
   "inconsistent_sets": [
    "10.1016/j.fluid.2014.06.017 set 3 (malic acid in water end point 0.568 vs pure-solvent 0.15 at 298.1 K)",
    "10.1021/je400838e set 5 (citric acid in 2-propanol end point 0.143 vs pure-solvent 0.0799 at 303.1 K)"
   ],
+  "excluded": {
+   "10.1021/je101167z citric acid in toluene": "19 points: x = 0.057\u20130.09, 160\u00d7 the ideal solubility: a triacid cannot be more soluble in toluene than ideal (citric acid is practically insoluble in aromatic hydrocarbons); the same paper's other solvents are kept"
+  },
   "points_removed_inconsistent": 95
  }
 }

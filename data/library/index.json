@@ -159,6 +159,26 @@
     "source": "orca",
     "t_fus": 248.5
   },
+  "acetic acid": {
+    "charge": 0,
+    "conformers": [
+      "acetic_acid/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 05:13",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C2H4O2",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 60.05200000000001,
+    "multiplicity": 1,
+    "name": "acetic acid",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CC(=O)O",
+    "source": "orca",
+    "t_fus": null
+  },
   "acetone": {
     "charge": 0,
     "conformers": [
@@ -398,6 +418,26 @@
     "smiles": "O=C(O)CC(O)(CC(=O)O)C(=O)O",
     "source": "orca",
     "t_fus": 424.9
+  },
+  "cyclohexane": {
+    "charge": 0,
+    "conformers": [
+      "cyclohexane/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 05:13",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C6H12",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 84.162,
+    "multiplicity": 1,
+    "name": "cyclohexane",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "C1CCCCC1",
+    "source": "orca",
+    "t_fus": null
   },
   "decanoic acid": {
     "charge": 0,
@@ -1017,6 +1057,26 @@
     "smiles": "Cc1ccc(C(C)C)c(O)c1",
     "source": "orca",
     "t_fus": 324.0
+  },
+  "toluene": {
+    "charge": 0,
+    "conformers": [
+      "toluene/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 05:12",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C7H8",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 92.14099999999999,
+    "multiplicity": 1,
+    "name": "toluene",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "Cc1ccccc1",
+    "source": "orca",
+    "t_fus": null
   },
   "urea": {
     "charge": 0,

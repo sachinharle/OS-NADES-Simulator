@@ -198,7 +198,7 @@ def cmd_report():
           "Predicted solid solubilities (openCOSMO-RS 24a, library σ-surfaces and fusion data, iterative SLE) "
           "compared with **every** experimental solubility data set in the NIST/TRC ThermoML Archive for the "
           "library's solid compounds whose solvent components are all in the library. Nothing was hand-picked "
-          "or tuned.\n",
+          "or tuned; one physically implausible data set is excluded, with its reason, under *Data and method*.\n",
           "## Headline\n",
           f"* **{int(o.points)} data points** from **{int(o.papers)} papers**, {int(o.systems)} solute–solvent "
           f"systems, {df.solute.nunique()} solutes, {df['T'].min():.0f}–{df['T'].max():.0f} K.",
@@ -242,7 +242,7 @@ def cmd_report():
           *[f"| {s} | {fus[s].dh_fus / 1000:.2f} | {fus[s].t_fus:.1f} | {by_sol.loc[s, 'bias']:+.2f} | "
             f"{(fus[s].fusion_source or 'library value').replace('|', '/')[:110]} |" for s in by_sol.index],
           "",
-          "#### Why the four most biased solutes keep their fusion data (checked December 2026)\n",
+          "#### Why the most biased solutes keep their fusion data (checked December 2026)\n",
           "Better measured values were searched for; none would be more defensible than the current ones, "
           "and the remaining biases come from elsewhere:\n",
           "* **Malic acid:** measured DSC data (DL-malic acid, stable form I). Water is predicted almost "
@@ -258,6 +258,13 @@ def cmd_report():
           "to be derived from the aqueous solubility of the dihydrate rather than measured by DSC, and would "
           "move the bias to about −0.8. With the current data the ideal solution is close (+0.16), so the "
           "+1.18 bias is the model's, mainly in acetone and ethyl acetate.",
+          "* **Caffeine, gallic acid, sulfadiazine** (added December 2026, checked the same way): their errors "
+          "depend on the solvent, which fusion data cannot cause, since these shift every solvent equally. Caffeine "
+          "is predicted slightly low in water (−0.26) but ×8–25 too high in alcohols, acetone and ethyl acetate. "
+          "The stored data are for form I; room-temperature caffeine is form II, but its II → I transition "
+          "(414–426 K, 0.94–0.96 kJ/mol, NIST WebBook) changes the prediction by only about −0.04. Gallic acid "
+          "is ×25 too low in water but within ×1.3 in ethanol + water with the same data, and sulfadiazine is "
+          "×6–400 too high in organic solvents but too low in water: errors of the activity-coefficient model.",
           "* Citric acid, oxalic acid and betaine form hydrates; the model always assumes the anhydrous solid. "
           "Hydrate solid phases would need their own data and are not modelled.",
           "",
@@ -306,6 +313,7 @@ def cmd_report():
            "the library, and the solvent composition is fully specified. Mass fractions and molalities were "
            "converted to mole fractions; mixed-solvent compositions on a solute-free basis.",
            "* Skipped data sets (counts of points/sets): " + ", ".join(f"{k}: {v}" for k, v in info["skipped"].items()) + ".",
+           *[f"* Excluded by hand: {k} ({v})." for k, v in info.get("quality_control", {}).get("excluded", {}).items()],
            f"* {n_fail} points could not be predicted (solver did not converge) and are excluded from the statistics.",
            "* Choline chloride is a formula unit in the data and two COSMO species (choline⁺, Cl⁻) in the model; "
            "predictions are converted to formula units before comparison.",
