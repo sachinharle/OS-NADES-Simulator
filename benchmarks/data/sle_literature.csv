@@ -1,1 +1,87 @@
+# Hand-transcribed numerical SLE tables (no values read from figures). Sources: Abranches et al., Chem. Commun. 2019,
+# ESI Table S1 and Table 1; Alhadid et al., Cryst. Growth Des. 2021, SI Tables S1-S2 (cocrystal region x_thymol
+# 0.33-0.75 left out); Martins et al., ACS Sustainable Chem. Eng. 2018, SI Tables S1-S2; Martins et al., Eur. J.
+# Pharm. Sci. 2021, supplementary Table S1. Pure-component end points left out. x_A = mole fraction of A.
 doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
+10.1039/C9CC04846D,menthol,thymol,0.463,265.4,,liquidus,thymol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.398,278.3,,liquidus,thymol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.3,281.3,,liquidus,thymol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.201,308.3,,liquidus,thymol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.101,317.9,,liquidus,thymol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.895,304.4,,liquidus,menthol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.8,295.5,,liquidus,menthol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.7,272.4,,liquidus,menthol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,thymol,0.648,263.9,,liquidus,menthol,Abranches2019_S1
+10.1039/C9CC04846D,menthol,salicylic acid,0.85,297.9,,liquidus,salicylic acid,Abranches2019_T1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.06,319.6,,liquidus,thymol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.09,317.7,,liquidus,thymol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.12,315.8,,liquidus,thymol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.15,312.9,,liquidus,thymol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.17,312.2,,liquidus,thymol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.2,310.2,,liquidus,thymol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.7,280.0,,liquidus,menthol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.75,288.9,,liquidus,menthol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.8,296.2,,liquidus,menthol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.85,303.1,,liquidus,menthol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.9,307.0,,liquidus,menthol,Alhadid2021_S1
+10.1021/acs.cgd.1c00306,menthol,thymol,0.12,317.4,,liquidus,thymol,Alhadid2021_S2
+10.1021/acs.cgd.1c00306,menthol,thymol,0.2,309.9,,liquidus,thymol,Alhadid2021_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.1,304.31,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.2,293.46,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.3,284.35,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.35,280.61,0.1,liquidus,menthol,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.4,280.65,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.45,284.12,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.5,286.2,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.6,291.95,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.7,294.42,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.81,300.65,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.9,301.76,0.1,liquidus,decanoic acid,Martins2018_S1
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.1,318.01,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.2,314.51,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.3,306.47,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.4,301.49,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.45,294.95,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.51,287.84,0.1,liquidus,thymol,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.55,289.87,0.1,liquidus,decanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.64,292.35,0.1,liquidus,decanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.7,293.36,0.1,liquidus,decanoic acid,Martins2018_S2
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.9,301.25,0.1,liquidus,decanoic acid,Martins2018_S2
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.9,403.1,0.6,liquidus,aspirin,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.8,394.6,0.6,liquidus,aspirin,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.71,388.0,0.6,liquidus,aspirin,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.62,371.4,0.6,liquidus,aspirin,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.5,358.7,0.6,liquidus,aspirin,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.4,346.4,0.6,liquidus,aspirin,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.32,319.1,0.6,liquidus,thymol,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.2,320.5,0.6,liquidus,thymol,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.1,321.4,0.6,liquidus,thymol,Martins2021_aspirin
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.9,343.6,0.6,liquidus,ibuprofen,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.8,340.4,0.6,liquidus,ibuprofen,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.7,329.5,0.6,liquidus,ibuprofen,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.61,319.5,0.6,liquidus,ibuprofen,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.5,315.3,0.6,liquidus,ibuprofen,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.4,312.3,0.6,liquidus,ibuprofen,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.3,309.0,0.6,liquidus,thymol,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.2,311.5,0.6,liquidus,thymol,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.1,316.4,0.6,liquidus,thymol,Martins2021_ibuprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.9,360.9,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.8,355.5,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.7,349.4,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.6,339.5,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.5,329.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.4,321.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.3,316.2,0.6,liquidus,ketoprofen,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.2,308.8,0.6,liquidus,thymol,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.1,315.2,0.6,liquidus,thymol,Martins2021_ketoprofen
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.89,441.9,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.8,440.9,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.7,437.4,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.6,435.0,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.51,428.1,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.39,420.2,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.3,404.7,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.25,399.5,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.2,401.7,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.16,348.0,0.6,liquidus,paracetamol,Martins2021_paracetamol
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.1,324.5,0.6,liquidus,paracetamol,Martins2021_paracetamol

@@ -292,7 +292,7 @@ def test_solubility_tuned_parameter_set(engine):
 
     assert set(PARAMETER_SETS) == {"openCOSMORS24a", "openCOSMORS24a_sol"}
     base, tuned = make_parameterization("openCOSMORS24a"), make_parameterization("openCOSMORS24a_sol")
-    assert tuned.comb_sg_a_std == pytest.approx(0.896 * base.comb_sg_a_std, rel=1e-3)
+    assert tuned.comb_sg_a_std == pytest.approx(0.897 * base.comb_sg_a_std, rel=1e-3)
     assert tuned.a_eff == base.a_eff and tuned.hb_c == base.hb_c
     with pytest.raises(ValueError):
         make_parameterization("no_such_set")

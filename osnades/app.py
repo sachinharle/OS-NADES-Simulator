@@ -134,8 +134,8 @@ if DEMO:
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "
-         "area parameter refitted to 4943 measured solubilities of 29 solutes (×0.896): solubility is a little "
-         "less over-predicted (typical error a factor of 2.5 instead of 2.6) and eutectics of aqueous mixtures "
+         "area parameter refitted to 5655 measured solubilities of 29 solutes (×0.897): solubility is a little "
+         "less over-predicted (typical error a factor of 2.4 instead of 2.5) and eutectics of aqueous mixtures "
          "come out closer, but gallic and vanillic acid, caffeine and paracetamol get somewhat worse. "
          "Results already shown are not recomputed when you switch.")
 active = job_manager().active()
@@ -161,14 +161,14 @@ def _has_ions(species, lib: Library) -> bool:
 def solubility_accuracy(species, lib: Library) -> None:
     """Expected error of solubility results; ``species`` are the solvent species shown."""
     if parameter_set() == "openCOSMORS24a_sol":
-        typical = ("factor of 2.5 (94% within a factor of 10) with the solubility-tuned parameters, and solubility "
+        typical = ("factor of 2.4 (95% within a factor of 10) with the solubility-tuned parameters, and solubility "
                    "is still somewhat over-predicted; gallic and vanillic acid, caffeine and paracetamol come out "
                    f"somewhat worse than with 24a ([refit]({REPO}/REFIT.md)). Ranking solvents ")
     else:
-        typical = ("factor of 2.6 (93% within a factor of 10), and solubility tends to be over-predicted. "
+        typical = ("factor of 2.5 (94% within a factor of 10), and solubility tends to be over-predicted. "
                    "Ranking solvents ")
     st.caption(
-        ":material/fact_check: **Expected accuracy:** against 4943 measured solubilities of 29 solutes the typical error is a "
+        ":material/fact_check: **Expected accuracy:** against 5655 measured solubilities of 29 solutes the typical error is a "
         + typical +
         "for one solute is more reliable than the absolute values, but solvents within a factor of ~1.5 of each "
         f"other may be in the wrong order. [Benchmark]({REPO}/REPORT.md)")
@@ -196,8 +196,10 @@ def eutectic_accuracy(species, lib: Library) -> None:
         else:
             alcohol = "10–40 K too low where a drug or acid crystallises from an alcohol. "
         st.caption(
-            ":material/fact_check: **Expected accuracy:** within 1–4 K for most mixtures of two solid-formers "
-            "(e.g. 1-octanol + decanoic acid, aspirin + caffeine); " + alcohol + f"[Benchmark]({REPO}/EUTECTICS.md)")
+            ":material/fact_check: **Expected accuracy:** within 1–5 K for most mixtures of two solid-formers "
+            "(e.g. 1-octanol + decanoic acid, aspirin + caffeine) and for thymol or menthol with decanoic acid, "
+            "ibuprofen or ketoprofen; thymol + menthol 7 K too high (it forms cocrystals, which are not modelled); "
+            + alcohol + f"[Benchmark]({REPO}/EUTECTICS.md)")
 
 
 # =========================================================================== pages

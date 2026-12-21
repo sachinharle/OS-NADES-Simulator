@@ -4,9 +4,10 @@ Predicted liquidus temperatures of binary mixtures compared with measured phase 
 
 ## Headline
 
-* **436 measured liquidus points** and 20 eutectic temperatures from **25 papers**, 41 binary systems (25 papers from ThermoML).
+* **518 measured liquidus points** and 20 eutectic temperatures from **29 papers**, 49 binary systems (25 papers from ThermoML, 4 hand-transcribed).
 * **Choline chloride mixtures (ionic HBA): 19 liquidus points, 1 predicted inside the solver's range; all others are predicted more than 82 K too low**, and no predicted ChCl eutectic lies within 100 K of the measured one. COSMO-RS with the salt split into ions over-stabilises these liquids: the app's ChCl eutectics show that a mixture is deep, not at what temperature it freezes.
-* Non-ionic and aqueous mixtures in the eutectic region (crystallising component ≥ 0.1 mole fraction): **199 points**, mean absolute error **7.6 K** (bias -6.5 K), 72% within 10 K; ideal solution 3.7 K.
+* Non-ionic and aqueous mixtures in the eutectic region (crystallising component ≥ 0.1 mole fraction): **281 points**, mean absolute error **7.6 K** (bias -3.6 K), 73% within 10 K; ideal solution 5.3 K.
+* **Type V (non-ionic) mixtures from the literature: 82 liquidus points of thymol, menthol, decanoic acid and drugs, 82 predicted; mean absolute error 7.5 K (bias +3.4 K), ideal solution 9.2 K.** By system: aspirin + thymol 13.4 K (ideal 12.5, 9 points), decanoic acid + menthol 3.1 K (ideal 3.6, 11 points), decanoic acid + thymol 3.4 K (ideal 3.2, 10 points), ibuprofen + thymol 3.4 K (ideal 4.3, 9 points), ketoprofen + thymol 4.5 K (ideal 7.1, 9 points), menthol + salicylic acid 51.7 K (ideal 40.3, 1 point), menthol + thymol 7.3 K (ideal 10.2, 22 points), paracetamol + thymol 13.1 K (ideal 18.8, 11 points).
 * Dilute points (a solid below 0.1 mole fraction, i.e. solubility data): 206 points; the liquidus is so flat there that temperature errors look large (mean 29 K where predicted), so they are scored as solubility: mean |log₁₀ x_pred/x_exp| = 0.44 (factor 2.7), ideal 0.67.
 
 
@@ -16,7 +17,7 @@ Predicted liquidus temperatures of binary mixtures compared with measured phase 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | aqueous | 50 | 4 | 12.8 | -12.8 | 46% | 4.5 | 22% |
 | ionic HBA (ChCl, betaine) | 1 | 1 | 33.3 | -33.3 | 0% | 11.5 | 0% |
-| non-ionic | 149 | 9 | 5.8 | -4.3 | 81% | 3.4 | 48% |
+| non-ionic | 231 | 13 | 6.4 | -1.6 | 79% | 5.5 | 57% |
 | ionic HBA, predicted below range | 18 | 5 | > 80 | < −80 | 0% | – | 0% |
 
 ## By system
@@ -25,8 +26,8 @@ Points predicted inside the solver's range only.
 
 | system | region | crystallising | points | MAE / K | bias / K | ideal MAE / K |
 |---|---|---|---:|---:|---:|---:|
-| ethanol + mefenamic acid | concentrated | mefenamic acid | 1 | 0.5 | +0.5 | 0.5 |
 | 1-octanol + mefenamic acid | concentrated | mefenamic acid | 1 | 0.5 | +0.5 | 0.5 |
+| ethanol + mefenamic acid | concentrated | mefenamic acid | 1 | 0.5 | +0.5 | 0.5 |
 | adipic acid + benzoic acid | concentrated | adipic acid, benzoic acid | 32 | 1.0 | +0.1 | 1.9 |
 | DMSO + water | concentrated | DMSO, water | 10 | 1.1 | -0.8 | 2.3 |
 | citric acid + paracetamol | concentrated | citric acid, paracetamol | 7 | 1.4 | +0.0 | 1.2 |
@@ -34,15 +35,22 @@ Points predicted inside the solver's range only.
 | benzoic acid + glutaric acid | concentrated | benzoic acid, glutaric acid | 19 | 2.0 | +1.9 | 1.4 |
 | adipic acid + glutaric acid | concentrated | adipic acid, glutaric acid | 19 | 2.0 | +1.9 | 2.2 |
 | paracetamol + water | dilute | paracetamol | 8 | 2.5 | +1.7 | 62.7 |
+| decanoic acid + menthol | concentrated | decanoic acid, menthol | 11 | 3.1 | +2.9 | 3.6 |
 | 1,2-propanediol + aspirin | concentrated | aspirin | 3 | 3.2 | -3.2 | 5.2 |
 | aspirin + caffeine | concentrated | aspirin, caffeine | 17 | 3.3 | -3.0 | 2.0 |
+| decanoic acid + thymol | concentrated | decanoic acid, thymol | 10 | 3.4 | -2.9 | 3.2 |
+| ibuprofen + thymol | concentrated | ibuprofen, thymol | 9 | 3.4 | +0.1 | 4.3 |
 | caffeine + paracetamol | concentrated | caffeine, paracetamol | 12 | 3.7 | -2.8 | 4.6 |
 | 1-octanol + mefenamic acid | dilute | mefenamic acid | 7 | 3.8 | -3.8 | 14.4 |
+| ketoprofen + thymol | concentrated | ketoprofen, thymol | 9 | 4.5 | +1.5 | 7.1 |
 | adipic acid + water | dilute | adipic acid | 17 | 4.6 | -1.8 | 27.2 |
 | adipic acid + water | concentrated | adipic acid | 6 | 6.9 | -6.9 | 6.4 |
+| menthol + thymol | concentrated | menthol, thymol | 22 | 7.3 | +7.3 | 10.2 |
 | succinic acid + water | concentrated | succinic acid | 5 | 8.5 | -8.5 | 3.8 |
 | succinic acid + water | dilute | succinic acid | 14 | 11.6 | -11.6 | 2.5 |
 | aspirin + ethanol | concentrated | aspirin | 9 | 13.0 | -13.0 | 15.0 |
+| paracetamol + thymol | concentrated | paracetamol | 11 | 13.1 | -2.8 | 18.8 |
+| aspirin + thymol | concentrated | aspirin, thymol | 9 | 13.4 | +8.7 | 12.5 |
 | 1,2-propanediol + aspirin | dilute | aspirin | 7 | 13.7 | -13.7 | 4.6 |
 | glutaric acid + water | concentrated | glutaric acid, water | 29 | 18.8 | -18.8 | 5.0 |
 | 1-octanol + indomethacin | dilute | indomethacin | 11 | 19.6 | -19.6 | 15.2 |
@@ -62,6 +70,7 @@ Points predicted inside the solver's range only.
 | 2-propanol + aspirin | dilute | aspirin | 12 | 38.3 | -38.3 | 10.0 |
 | ethanol + indomethacin | dilute | indomethacin | 10 | 39.2 | -39.2 | 18.9 |
 | glutaric acid + water | dilute | glutaric acid | 2 | 43.9 | -43.9 | 20.8 |
+| menthol + salicylic acid | concentrated | salicylic acid | 1 | 51.7 | +51.7 | 40.3 |
 | theophylline + water | dilute | theophylline | 11 | 53.6 | -53.6 | 52.9 |
 | benzoic acid + water | dilute | benzoic acid | 30 | 61.6 | -61.6 | 143.4 |
 
@@ -132,6 +141,7 @@ Measured eutectic temperatures (ThermoML "Eutectic temperature" records; several
 | aspirin + caffeine | 379.9 (10.1016/j.tca.2019.02.007) | 399.4 | 379.9 (0.62) | 398.3 (0.72) |
 | aspirin + choline chloride | 336.1 (10.1016/j.fluid.2019.06.0055) | – | < 124 | 358.0 (0.40) |
 | aspirin + ethanol | – | 274.9 | none found | – (–) |
+| aspirin + thymol | – | 319.1 | none found | 320.9 (0.08) |
 | benzoic acid + choline chloride | 351.1 (10.1016/j.fluid.2019.06.0055) | – | < 119 | 324.6 (0.47) |
 | benzoic acid + glutaric acid | 344.7 (10.1021/je100749m) | 347.5 | 347.2 (0.41) | 342.5 (0.43) |
 | benzoic acid + water | – | 290.4 | 273.0 (0.00) | 265.8 (0.07) |
@@ -147,11 +157,18 @@ Measured eutectic temperatures (ThermoML "Eutectic temperature" records; several
 | choline chloride + succinic acid | 339.1 (10.1016/j.fluid.2019.06.0055) | – | < 137 | 387.2 (0.65) |
 | choline chloride + urea | 289.1 (10.1016/j.fluid.2019.06.0055); 305.3 (10.1021/acs.jced.9b00474) | 314.6 | < 122 | 317.4 (0.52) |
 | citric acid + paracetamol | 396.3 (10.1016/j.tca.2012.09.024) | 410.6 | 406.4 (0.46) | 407.2 (0.48) |
+| decanoic acid + menthol | – | 280.6 | 282.3 (0.41) | 283.5 (0.43) |
+| decanoic acid + thymol | – | 287.8 | 279.2 (0.52) | 291.6 (0.60) |
 | ethanol + indomethacin | – | 309.4 | none found | – (–) |
 | ethanol + mefenamic acid | – | 300.3 | none found | – (–) |
 | ethanol + paracetamol | – | 284.5 | none found | – (–) |
 | ethanol + theophylline | – | 309.4 | none found | – (–) |
 | glutaric acid + water | 271.8 (10.1016/j.fluid.2007.02.011) | 272.0 | 263.8 (0.13) | 266.0 (0.07) |
+| ibuprofen + thymol | – | 309.0 | 297.9 (0.38) | 309.5 (0.32) |
+| ketoprofen + thymol | – | 308.8 | 300.1 (0.29) | 314.8 (0.21) |
+| menthol + salicylic acid | – | 297.9 | 311.1 (0.93) | 311.2 (0.93) |
+| menthol + thymol | – | 263.9 | 272.1 (0.61) | 288.7 (0.63) |
+| paracetamol + thymol | – | 324.5 | 321.7 (0.05) | 321.5 (0.06) |
 | paracetamol + water | – | 288.2 | 273.1 (0.00) | 272.1 (0.01) |
 | succinic acid + water | – | 295.9 | 272.5 (0.01) | 272.9 (0.00) |
 | theophylline + water | – | 308.5 | 273.0 (0.00) | 273.0 (0.00) |
@@ -167,6 +184,6 @@ Measured eutectic temperatures (ThermoML "Eutectic temperature" records; several
 * **No openCOSMO-RS 24a parameter fixes it either** (tested December 2026). Each activity-coefficient parameter was scaled over a range that keeps the solubility benchmark usable — hydrogen-bond strength `hb_c` ×0.4–0.8, hydrogen-bond threshold `hb_sigma_thresh` ×1.2–1.4, misfit `mf_alpha` ×0.6–1.5, contact area `a_eff` ×0.8–1.25, combinatorial `comb_sg_a_std` ×0.5 — and the 19 ChCl points were solved again: at most 3 came into range and the median stayed 120–140 K too low. Even hydrogen bonds at 40 % strength leave the error, so it is not simply too-strong chloride hydrogen bonds; the salt is over-stabilised in a way the contact model's global parameters cannot correct. Script and numbers: benchmarks/REFIT.md.
 * Betaine's ΔH_fus is a group-contribution estimate (see the library entry).
 * Mixtures that do not crystallise (glass formers such as ChCl + glycerol or ethylene glycol on the HBD-rich side) are not in the data; only measured liquidus points are compared.
-* **Coverage:** ThermoML holds few NADES phase diagrams. The type V (non-ionic) systems the app is often used for — thymol + menthol, thymol/menthol + fatty acids — and the betaine systems are published in journals ThermoML does not index (ACS Sustain. Chem. Eng., Chem. Commun., ChemSusChem), so they are missing unless their tables are added to `benchmarks/data/sle_literature.csv`.
+* **Coverage:** ThermoML holds few NADES phase diagrams. The type V (non-ionic) systems the app is often used for are published in journals ThermoML does not index, so their numerical tables were transcribed by hand into `benchmarks/data/sle_literature.csv` (December 2026): thymol + menthol (Abranches et al., Chem. Commun. 2019; Alhadid et al., Cryst. Growth Des. 2021), thymol and menthol + decanoic acid (Martins et al., ACS Sustainable Chem. Eng. 2018), thymol + aspirin, ibuprofen, ketoprofen and paracetamol (Martins et al., Eur. J. Pharm. Sci. 2021) and one salicylic acid + menthol point. Values read off figures were not used. Thymol + menthol forms 1:3 and 3:2 cocrystals (Alhadid et al.), which the model does not know, so Alhadid's points with x_thymol 0.33–0.75 are left out; Abranches' points there are kept as published (thymol assigned as the solid). Betaine systems are still missing.
 * Most frequent components that would add ThermoML data sets if added to the library: stearic acid (4), myristic acid (4), p-toluic acid (3), N,N-diethylethanolammonium chloride (3), methyltriphenylphosphonium bromide (3), dynasan 116 (3), palmitic acid (3), 2-nitrobenzoic acid (2), 4-carboxyphenol (2), m-toluic acid (2).
 

@@ -59,6 +59,26 @@
     "source": "orca",
     "t_fus": 258.6
   },
+  "1-pentanol": {
+    "charge": 0,
+    "conformers": [
+      "1-pentanol/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 08:56",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C5H12O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 88.14999999999999,
+    "multiplicity": 1,
+    "name": "1-pentanol",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CCCCCO",
+    "source": "orca",
+    "t_fus": null
+  },
   "1-propanol": {
     "charge": 0,
     "conformers": [
@@ -439,6 +459,46 @@
     "source": "orca",
     "t_fus": null
   },
+  "cyclohexanol": {
+    "charge": 0,
+    "conformers": [
+      "cyclohexanol/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 08:57",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C6H12O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 100.161,
+    "multiplicity": 1,
+    "name": "cyclohexanol",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "OC1CCCCC1",
+    "source": "orca",
+    "t_fus": null
+  },
+  "cyclohexanone": {
+    "charge": 0,
+    "conformers": [
+      "cyclohexanone/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 08:54",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C6H10O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 98.14500000000001,
+    "multiplicity": 1,
+    "name": "cyclohexanone",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "O=C1CCCCC1",
+    "source": "orca",
+    "t_fus": null
+  },
   "decanoic acid": {
     "charge": 0,
     "conformers": [
@@ -659,6 +719,26 @@
     "source": "orca",
     "t_fus": 433.1
   },
+  "isobutanol": {
+    "charge": 0,
+    "conformers": [
+      "isobutanol/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 08:55",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C4H10O",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 74.12299999999999,
+    "multiplicity": 1,
+    "name": "isobutanol",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "CC(C)CO",
+    "source": "orca",
+    "t_fus": null
+  },
   "ketoprofen": {
     "charge": 0,
     "conformers": [
@@ -798,6 +878,26 @@
     "smiles": "CO",
     "source": "orca",
     "t_fus": 175.61
+  },
+  "methyl acetate": {
+    "charge": 0,
+    "conformers": [
+      "methyl_acetate/conf0.orcacosmo"
+    ],
+    "created": "2026-12-21 08:54",
+    "dcp_fus": null,
+    "dh_fus": null,
+    "formula": "C3H6O2",
+    "fusion_source": "",
+    "method": "DFT_BP86_def2-TZVPD_SP",
+    "molar_mass": 74.079,
+    "multiplicity": 1,
+    "name": "methyl acetate",
+    "notes": "",
+    "optimizer": "xtb",
+    "smiles": "COC(C)=O",
+    "source": "orca",
+    "t_fus": null
   },
   "n-hexane": {
     "charge": 0,

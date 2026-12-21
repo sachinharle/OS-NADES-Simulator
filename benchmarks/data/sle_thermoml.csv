@@ -342,6 +342,20 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/acs.jced.7b00288,paracetamol,water,0.00293,312.88,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00345,318.2,4.0,liquidus,paracetamol,3
 10.1021/acs.jced.7b00288,paracetamol,water,0.00408,322.99,4.0,liquidus,paracetamol,3
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.01515,300.25,1.77,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.01896,305.45,0.3,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.023,309.75,1.88,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.02737,313.95,1.98,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.03207,317.85,1.96,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.03691,321.15,1.91,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.04678,327.65,0.3,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.0542,331.65,2.36,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.06328,335.75,2.18,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.07425,340.45,2.56,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.01876,305.45,0.3,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.04221,324.35,2.24,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.04778,327.65,0.3,liquidus,adipic acid,1
+10.1021/acs.jced.7b00468,adipic acid,cyclohexanone,0.06094,334.75,2.23,liquidus,adipic acid,1
 10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.97589,301.75,2.1,liquidus,adipic acid,2
 10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.97236,305.55,2.14,liquidus,adipic acid,2
 10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.96577,311.45,2.38,liquidus,adipic acid,2
@@ -353,6 +367,16 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset
 10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.92371,334.05,2.37,liquidus,adipic acid,2
 10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.90771,340.05,2.78,liquidus,adipic acid,2
 10.1021/acs.jced.7b00468,acetic acid,adipic acid,0.96848,308.85,2.27,liquidus,adipic acid,2
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.98869,298.55,1.83,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.98598,303.95,2.05,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.98252,309.75,2.27,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.97846,316.05,2.32,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.97527,319.35,2.44,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.97209,323.85,2.58,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.96735,328.55,2.65,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.96227,333.75,2.72,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.95773,337.15,2.61,liquidus,succinic acid,3
+10.1021/acs.jced.7b00468,cyclohexanone,succinic acid,0.95302,340.85,2.97,liquidus,succinic acid,3
 10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.98578,301.35,2.62,liquidus,succinic acid,4
 10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.9839,305.65,2.27,liquidus,succinic acid,4
 10.1021/acs.jced.7b00468,acetic acid,succinic acid,0.98111,309.65,2.46,liquidus,succinic acid,4

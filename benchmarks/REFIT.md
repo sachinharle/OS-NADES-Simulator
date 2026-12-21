@@ -6,7 +6,7 @@ CLI as the optional parameter set **"24a, solubility-tuned (experimental)"** (`o
 the default.
 
 **Result: only the combinatorial area parameter `comb_sg_a_std` carries a correction that holds on unseen
-solutes, and it is small.** The shipped value, ×0.896 (41.62 → 37.31), was fitted on all 29 solutes (4943
+solutes, and it is small.** The shipped value, ×0.897 (41.62 → 37.32), was fitted on all 29 solutes (5655
 points) and checked on held-out solutes: it lowers 24a's over-prediction of solubility a little and brings
 eutectics of aqueous mixtures closer, but makes gallic and vanillic acid, caffeine and paracetamol somewhat worse.
 
@@ -28,23 +28,25 @@ salicylamide), with published fusion data. None of them was used in the first-st
 ×0.745 halves the bias on the new solutes but scatters them more: 7 improve, 5 get worse (gallic, vanillic and
 syringic acid, sulfadiazine, caffeine). Refitted on all 29 solutes the factor was ×0.893 (4574 points). Adding toluene,
 cyclohexane and acetic acid to the library later brought in 369 more points (4943; one implausible data set,
-citric acid in toluene, is excluded, see REPORT.md) and moved it to **×0.896**, with ×0.88–0.92 in each of the
-four held-out folds (7–8 solutes each):
+citric acid in toluene, is excluded, see REPORT.md) and moved it to ×0.896. Five more solvents (cyclohexanone, isobutanol, 1-pentanol, cyclohexanol, methyl
+acetate; 5655 points) and the hand-transcribed type V phase diagrams (82 liquidus points, EUTECTICS.md) left it
+at **×0.897**, with ×0.88–0.92 in each of the four held-out folds (7–8 solutes each):
 
-| | 24a | ×0.896 |
+| | 24a | ×0.897 |
 |---|---|---|
-| held-out AAD (shortcut), points / solutes weighted | 0.385 / 0.384 | **0.376 / 0.378** |
-| AAD, all 4943 points (full solve) | 0.413 | **0.402** |
-| bias | +0.241 | **+0.204** |
-| within a factor of 10 | 93.2 % | **94.1 %** |
-| solute-mean AAD | 0.414 | **0.408** |
-| eutectic liquidus AAD, 400 points (K) | 18.5 | **16.9** |
+| held-out AAD (shortcut), points / solutes weighted | 0.371 / 0.381 | **0.363 / 0.375** |
+| AAD, all 5655 points (full solve) | 0.397 | **0.388** |
+| bias | +0.240 | **+0.208** |
+| within a factor of 10 | 93.9 % | **94.7 %** |
+| solute-mean AAD | 0.411 | **0.405** |
+| eutectic liquidus AAD, 482 points (K) | 16.6 | **15.3** |
 | — aqueous (132) | 26.0 | **22.8** |
-| — non-ionic (267) | 14.7 | **14.0** |
+| — non-ionic (349) | 13.0 | **12.5** |
+| — type V from the literature (82) | 7.5 | 7.5 |
 
 22 of 29 solutes improve or stay the same; ketoprofen gains most (0.736 → 0.584). Worse: gallic acid
-0.611 → 0.672, vanillic acid 0.240 → 0.291, paracetamol 0.139 → 0.174, caffeine, sulfadiazine, syringic acid,
-citric acid. Eutectics: paracetamol + water goes from 2 K to 10 K too high; drugs and acids from alcohols stay 10–37 K
+0.611 → 0.672, vanillic acid 0.242 → 0.288, caffeine 0.938 → 0.972, paracetamol 0.159 → 0.191, sulfadiazine,
+syringic acid, citric acid. Eutectics: paracetamol + water goes from 2 K to 10 K too high; drugs and acids from alcohols stay 10–37 K
 too low. The first-stage result files are in the repository history (commit 7bd8b74); the files in
 `benchmarks/data/` are now those of the 29-solute fit.
 
@@ -53,21 +55,21 @@ too low. The first-stage result files are in the repository history (commit 7bd8
 openCOSMO-RS 24a predicts choline chloride liquidus points 80–250 K too low (EUTECTICS.md). To see whether a
 global parameter could correct this, each activity-coefficient parameter was scaled on its own and the 19 ChCl
 liquidus points solved again with the full eutectic solver, together with the solubility benchmark (shortcut,
-4943 points). `.venv/bin/python -m benchmarks.refit chcl-scan`:
+5655 points). `.venv/bin/python -m benchmarks.refit chcl-scan`:
 
 | parameter | ChCl points in range | median ChCl error (K) | solubility AAD | bias |
 |---|---|---|---|---|
-| 24a | 1 / 19 | −124 | 0.385 | +0.247 |
-| `hb_c` ×0.8 | 1 / 19 | −140 | 0.367 | +0.180 |
-| `hb_c` ×0.6 | 2 / 19 | −137 | 0.365 | +0.117 |
-| `hb_c` ×0.4 | 2 / 19 | −137 | 0.374 | +0.059 |
-| `hb_sigma_thresh` ×1.2 | 2 / 19 | −137 | 0.383 | +0.228 |
-| `hb_sigma_thresh` ×1.4 | 3 / 19 | −137 | 0.391 | +0.137 |
-| `mf_alpha` ×0.6 | 1 / 19 | −132 | 0.392 | +0.269 |
-| `mf_alpha` ×1.5 | 1 / 19 | −123 | 0.476 | +0.329 |
-| `a_eff` ×0.8 | 1 / 19 | −140 | 0.376 | +0.158 |
-| `a_eff` ×1.25 | 1 / 19 | −120 | 0.435 | +0.325 |
-| `comb_sg_a_std` ×0.5 | 1 / 19 | −124 | 0.483 | −0.016 |
+| 24a | 1 / 19 | −124 | 0.371 | +0.244 |
+| `hb_c` ×0.8 | 1 / 19 | −140 | 0.351 | +0.180 |
+| `hb_c` ×0.6 | 2 / 19 | −137 | 0.344 | +0.118 |
+| `hb_c` ×0.4 | 2 / 19 | −137 | 0.349 | +0.059 |
+| `hb_sigma_thresh` ×1.2 | 2 / 19 | −137 | 0.363 | +0.219 |
+| `hb_sigma_thresh` ×1.4 | 3 / 19 | −137 | 0.362 | +0.127 |
+| `mf_alpha` ×0.6 | 1 / 19 | −132 | 0.376 | +0.263 |
+| `mf_alpha` ×1.5 | 1 / 19 | −123 | 0.454 | +0.315 |
+| `a_eff` ×0.8 | 1 / 19 | −140 | 0.358 | +0.160 |
+| `a_eff` ×1.25 | 1 / 19 | −120 | 0.418 | +0.316 |
+| `comb_sg_a_std` ×0.5 | 1 / 19 | −124 | 0.456 | +0.013 |
 
 Points out of the solver's range count with the solver's lower bound, so the medians are upper limits of the
 error. Nothing brings the ChCl points close: even hydrogen bonds at 40 % strength leave the median ~140 K too low,

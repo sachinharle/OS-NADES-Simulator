@@ -455,3 +455,85 @@ doi,A,B,x_A,T_exp,u_T,kind,crystal,dataset,source,T_pred,T_ideal,note,region,x_c
 10.1021/je700677d,1-octanol,benzoic acid,0.7207,317.15,1.04,liquidus,benzoic acid,1,ThermoML,284.06357618193005,320.36961778971914,,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.7102999999999999,320.85,1.03,liquidus,benzoic acid,1,ThermoML,287.67232664025096,322.12111136575186,,concentrated,,,,non-ionic
 10.1021/je700677d,1-octanol,benzoic acid,0.7,322.15,1.01,liquidus,benzoic acid,1,ThermoML,291.1152521307397,323.8128455468362,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.463,265.4,,liquidus,thymol,Abranches2019_S1,literature,293.04047254625766,301.0874895732413,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.398,278.3,,liquidus,thymol,Abranches2019_S1,literature,299.74867087146123,305.05184201063986,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.3,281.3,,liquidus,thymol,Abranches2019_S1,literature,307.89403562540286,310.44748489190965,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.201,308.3,,liquidus,thymol,Abranches2019_S1,literature,314.3611552329111,315.3393748815353,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.101,317.9,,liquidus,thymol,Abranches2019_S1,literature,319.61969922867445,319.83209695608844,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.895,304.4,,liquidus,menthol,Abranches2019_S1,literature,308.09632898453066,308.8852934281797,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.8,295.5,,liquidus,menthol,Abranches2019_S1,literature,298.9584194688503,302.0996008835718,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.7,272.4,,liquidus,menthol,Abranches2019_S1,literature,286.509059692502,294.4032707380218,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,thymol,0.648,263.9,,liquidus,menthol,Abranches2019_S1,literature,278.55571597571185,290.13056822668,,concentrated,,,,non-ionic
+10.1039/C9CC04846D,menthol,salicylic acid,0.85,297.9,,liquidus,salicylic acid,Abranches2019_T1,literature,349.5590926458326,338.1705792774507,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.06,319.6,,liquidus,thymol,Alhadid2021_S1,literature,321.4942920627196,321.56473841591634,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.09,317.7,,liquidus,thymol,Alhadid2021_S1,literature,320.13717059175707,320.3027342092823,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.12,315.8,,liquidus,thymol,Alhadid2021_S1,literature,318.7006624817332,319.008787702396,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.15,312.9,,liquidus,thymol,Alhadid2021_S1,literature,317.17724225554167,317.6809145235004,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.17,312.2,,liquidus,thymol,Alhadid2021_S1,literature,316.108753890126,316.7757481339012,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.2,310.2,,liquidus,thymol,Alhadid2021_S1,literature,314.41936424183956,315.3863661154025,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.7,280.0,,liquidus,menthol,Alhadid2021_S1,literature,286.509059692502,294.4032707380218,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.75,288.9,,liquidus,menthol,Alhadid2021_S1,literature,293.15184052524535,298.33018644899835,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.8,296.2,,liquidus,menthol,Alhadid2021_S1,literature,298.9584194688503,302.0996008835718,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.85,303.1,,liquidus,menthol,Alhadid2021_S1,literature,304.04801693384024,305.72822732425044,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.9,307.0,,liquidus,menthol,Alhadid2021_S1,literature,308.5177950550545,309.23013788105226,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.12,317.4,,liquidus,thymol,Alhadid2021_S2,literature,318.7006624817332,319.008787702396,,concentrated,,,,non-ionic
+10.1021/acs.cgd.1c00306,menthol,thymol,0.2,309.9,,liquidus,thymol,Alhadid2021_S2,literature,314.41936424183956,315.3863661154025,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.1,304.31,0.1,liquidus,menthol,Martins2018_S1,literature,309.0220990413436,309.23013788105226,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.2,293.46,0.1,liquidus,menthol,Martins2018_S1,literature,301.3781398310693,302.0996008835718,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.3,284.35,0.1,liquidus,menthol,Martins2018_S1,literature,292.9541763943916,294.4032707380218,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.35,280.61,0.1,liquidus,menthol,Martins2018_S1,literature,288.40865245763376,290.29877049811415,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.4,280.65,0.1,liquidus,decanoic acid,Martins2018_S1,literature,281.3902267023253,281.8672504431735,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.45,284.12,0.1,liquidus,decanoic acid,Martins2018_S1,literature,284.44304448033563,284.6736583717607,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.5,286.2,0.1,liquidus,decanoic acid,Martins2018_S1,literature,287.15618280683566,287.2318550271251,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.6,291.95,0.1,liquidus,decanoic acid,Martins2018_S1,literature,291.8311474507282,291.7690346796687,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.7,294.42,0.1,liquidus,decanoic acid,Martins2018_S1,literature,295.7964701966301,295.71850909282665,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.81,300.65,0.1,liquidus,decanoic acid,Martins2018_S1,literature,299.6022389941328,299.55780013866905,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,menthol,0.9,301.76,0.1,liquidus,decanoic acid,Martins2018_S1,literature,302.40634816541177,302.3918320097278,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.1,318.01,0.1,liquidus,thymol,Martins2018_S2,literature,319.4566539870216,319.8750620186145,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.2,314.51,0.1,liquidus,thymol,Martins2018_S2,literature,313.4913448139332,315.3863661154025,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.3,306.47,0.1,liquidus,thymol,Martins2018_S2,literature,305.70590411239823,310.44748489190965,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.4,301.49,0.1,liquidus,thymol,Martins2018_S2,literature,295.57374034508297,304.9349053038944,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.45,294.95,0.1,liquidus,thymol,Martins2018_S2,literature,289.38569153691105,301.9088754753486,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.51,287.84,0.1,liquidus,thymol,Martins2018_S2,literature,280.7038961452813,297.98321921188955,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.55,289.87,0.1,liquidus,decanoic acid,Martins2018_S2,literature,282.1282578908243,289.5859584861157,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.64,292.35,0.1,liquidus,decanoic acid,Martins2018_S2,literature,289.3025607360221,293.40965756891126,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.7,293.36,0.1,liquidus,decanoic acid,Martins2018_S2,literature,293.11493209735534,295.71850909282665,,concentrated,,,,non-ionic
+10.1021/acssuschemeng.8b01203,decanoic acid,thymol,0.9,301.25,0.1,liquidus,decanoic acid,Martins2018_S2,literature,302.1696120280238,302.3918320097278,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.9,403.1,0.6,liquidus,aspirin,Martins2021_aspirin,literature,408.022447108259,407.94396233795203,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.8,394.6,0.6,liquidus,aspirin,Martins2021_aspirin,literature,403.04236468476114,402.75528198738584,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.71,388.0,0.6,liquidus,aspirin,Martins2021_aspirin,literature,398.17121038645917,397.63063301043684,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.62,371.4,0.6,liquidus,aspirin,Martins2021_aspirin,literature,392.7633953897023,391.9663349302781,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.5,358.7,0.6,liquidus,aspirin,Martins2021_aspirin,literature,384.2877785914154,383.30101617089923,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.4,346.4,0.6,liquidus,aspirin,Martins2021_aspirin,literature,375.4741805217718,374.7079213472647,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.32,319.1,0.6,liquidus,thymol,Martins2021_aspirin,literature,305.92162743602574,309.39569771269635,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.2,320.5,0.6,liquidus,thymol,Martins2021_aspirin,literature,314.20996055839424,315.3863661154025,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,aspirin,thymol,0.1,321.4,0.6,liquidus,thymol,Martins2021_aspirin,literature,319.6480425659354,319.8750620186145,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.9,343.6,0.6,liquidus,ibuprofen,Martins2021_ibuprofen,literature,343.88573294628344,344.0641949087166,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.8,340.4,0.6,liquidus,ibuprofen,Martins2021_ibuprofen,literature,338.9593949238512,339.7684132728886,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.7,329.5,0.6,liquidus,ibuprofen,Martins2021_ibuprofen,literature,332.9358113373708,335.0261887832041,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.61,319.5,0.6,liquidus,ibuprofen,Martins2021_ibuprofen,literature,326.21170493090557,330.2752691336216,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.5,315.3,0.6,liquidus,ibuprofen,Martins2021_ibuprofen,literature,315.5102812771028,323.6438293744042,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.4,312.3,0.6,liquidus,ibuprofen,Martins2021_ibuprofen,literature,302.03416010947296,316.5123552459589,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.3,309.0,0.6,liquidus,thymol,Martins2021_ibuprofen,literature,305.49640618330403,310.44748489190965,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.2,311.5,0.6,liquidus,thymol,Martins2021_ibuprofen,literature,313.45735362914047,315.3863661154025,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ibuprofen,thymol,0.1,316.4,0.6,liquidus,thymol,Martins2021_ibuprofen,literature,319.4766205368149,319.8750620186145,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.9,360.9,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,363.1591252342745,363.25851446393244,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.8,355.5,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,358.2658938956217,358.7378830995659,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.7,349.4,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,352.4639791107323,353.74700799829054,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.6,339.5,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,345.32855584240536,348.1554260436142,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.5,329.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,336.09605027313086,341.76597828781325,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.4,321.6,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,323.2023511247813,334.2580798449861,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.3,316.2,0.6,liquidus,ketoprofen,Martins2021_ketoprofen,literature,302.62027731259457,325.0520798798781,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.2,308.8,0.6,liquidus,thymol,Martins2021_ketoprofen,literature,310.29603753607006,315.3863661154025,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,ketoprofen,thymol,0.1,315.2,0.6,liquidus,thymol,Martins2021_ketoprofen,literature,318.62920283016246,319.8750620186145,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.89,441.9,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,437.28294578370395,436.6742629829957,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.8,440.9,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,432.4856853048292,430.52507450531505,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.7,437.4,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,427.3385034758051,423.0631319175885,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.6,435.0,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,422.09830150272444,414.76430152863156,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.51,428.1,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,416.94963830593855,406.3603878429602,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.39,420.2,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,408.519175995438,393.2092784071976,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.3,404.7,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,399.7556924013975,381.14547905198646,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.25,399.5,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,393.18812327563586,373.18897133683384,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.2,401.7,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,384.5529627976759,363.891811060289,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.16,348.0,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,375.254317174444,355.0466263303772,,concentrated,,,,non-ionic
+10.1016/j.ejps.2020.105583,paracetamol,thymol,0.1,324.5,0.6,liquidus,paracetamol,Martins2021_paracetamol,literature,353.67401806941876,337.7543393902036,,concentrated,,,,non-ionic

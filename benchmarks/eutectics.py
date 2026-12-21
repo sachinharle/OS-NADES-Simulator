@@ -222,6 +222,21 @@ def figures(liq: pd.DataFrame, eut: pd.DataFrame, meas: pd.DataFrame) -> list[st
     return ["sle_diagrams.png", "sle_parity.png"]
 
 
+def _type_v(liq_all: pd.DataFrame) -> str:
+    """Headline bullet for the hand-transcribed (literature) phase diagrams: type V mixtures."""
+    lit = liq_all[liq_all.source == "literature"]
+    if not len(lit):
+        return ""
+    e, ei = lit.T_pred - lit.T_exp, lit.T_ideal - lit.T_exp
+    per = (pd.DataFrame({"sys": lit.A + " + " + lit.B, "e": e.abs(), "ei": ei.abs()})
+           .groupby("sys").agg(n=("e", "size"), aad=("e", "mean"), ideal=("ei", "mean")))
+    parts = ", ".join(f"{k} {r.aad:.1f} K (ideal {r.ideal:.1f}, {int(r.n)} point{'s' if r.n > 1 else ''})" for k, r in per.iterrows())
+    return (f"* **Type V (non-ionic) mixtures from the literature: {len(lit)} liquidus points of thymol, menthol, "
+            f"decanoic acid and drugs, {np.isfinite(lit.T_pred).sum()} predicted; mean absolute error "
+            f"{e.abs().mean():.1f} K (bias {e.mean():+.1f} K), ideal solution {ei.abs().mean():.1f} K.** By system: "
+            f"{parts}.")
+
+
 def cmd_report():
     res = pd.read_csv(PRED)
     eut = pd.read_csv(EUT)
@@ -264,6 +279,7 @@ def cmd_report():
          f"* Non-ionic and aqueous mixtures in the eutectic region (crystallising component ≥ {DILUTE:g} mole "
          f"fraction): **{S['points']} points**, mean absolute error **{S['AAD_K']:.1f} K** (bias {S['bias_K']:+.1f} K), "
          f"{S['within_10K']:.0%} within 10 K; ideal solution {S['AAD_ideal_K']:.1f} K.",
+         _type_v(liq_all),
          (f"* Dilute points (a solid below {DILUTE:g} mole fraction, i.e. solubility data): {len(dil)} points; the "
           "liquidus is so flat there that temperature errors look large (mean "
           f"{(dil.T_pred - dil.T_exp).abs().mean():.0f} K where predicted), so they are scored as solubility: "
@@ -337,9 +353,14 @@ def cmd_report():
          "* Mixtures that do not crystallise (glass formers such as ChCl + glycerol or ethylene glycol on the "
          "HBD-rich side) are not in the data; only measured liquidus points are compared.",
          "* **Coverage:** ThermoML holds few NADES phase diagrams. The type V (non-ionic) systems the app is often "
-         "used for — thymol + menthol, thymol/menthol + fatty acids — and the betaine systems are published in "
-         "journals ThermoML does not index (ACS Sustain. Chem. Eng., Chem. Commun., ChemSusChem), so they are "
-         "missing unless their tables are added to `benchmarks/data/sle_literature.csv`.",
+         "used for are published in journals ThermoML does not index, so their numerical tables were transcribed "
+         "by hand into `benchmarks/data/sle_literature.csv` (December 2026): thymol + menthol (Abranches et al., "
+         "Chem. Commun. 2019; Alhadid et al., Cryst. Growth Des. 2021), thymol and menthol + decanoic acid "
+         "(Martins et al., ACS Sustainable Chem. Eng. 2018), thymol + aspirin, ibuprofen, ketoprofen and "
+         "paracetamol (Martins et al., Eur. J. Pharm. Sci. 2021) and one salicylic acid + menthol point. Values "
+         "read off figures were not used. Thymol + menthol forms 1:3 and 3:2 cocrystals (Alhadid et al.), which "
+         "the model does not know, so Alhadid's points with x_thymol 0.33–0.75 are left out; Abranches' points "
+         "there are kept as published (thymol assigned as the solid). Betaine systems are still missing.",
          "* Most frequent components that would add ThermoML data sets if added to the library: "
          + ", ".join(f"{k} ({v})" for k, v in list(info.get("missing_components", {}).items())[:10]) + ".",
          ""]
