@@ -226,7 +226,7 @@ toluene and their mixtures):
   ketoprofen (×5.4, mainly in aqueous mixtures) and betaine; gallic and citric acid are under-predicted.
   Their fusion data were checked: the errors depend on the solvent, so they come from the model;
 * data sets with a solvent missing from the library were skipped (126 data sets; most often
-  R-20, 1-hexanol, isopentanol and heptane), and one implausible data set (citric acid in toluene, 160× above ideal) is excluded;
+  chloroform, 1-hexanol, isopentanol and heptane), and one implausible data set (citric acid in toluene, 160× above ideal) is excluded;
 * solubility **in** NADES is not covered: ThermoML has no DES solubility data for the library compounds.
 
 Reproduce with `.venv/bin/python -m benchmarks.accuracy all`.
