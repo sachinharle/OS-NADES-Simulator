@@ -96,6 +96,25 @@ def check_backend(settings: Settings, quick_run: bool = False) -> BackendStatus:
     return BackendStatus(ok, mode, str(home), msgs)
 
 
+def failure_message(outfile: Path) -> str:
+    """Why an ORCA run failed: the reason first (the app shows only the start), then the end of both outputs."""
+    errfile = outfile.with_suffix(".err")
+    out = outfile.read_text(errors="ignore") if outfile.exists() else ""
+    err = errfile.read_text(errors="ignore").strip() if errfile.exists() else ""
+    if "Cannot connect to the Docker daemon" in err:
+        reason = "Docker is not running: start Docker Desktop and retry."
+    elif "Calling Command: mpirun" in out[-1500:]:
+        first = next((ln.strip() for ln in err.splitlines() if ln.strip(" -")), "no message")
+        reason = (f"the parallel run could not be started or stopped early (mpirun: {first[:120]}). Set the cores "
+                  "to 1, or install the OpenMPI version your ORCA build needs.")
+    else:
+        lines = [ln.strip() for ln in (out + "\n" + err).splitlines()
+                 if ln.strip(" -=*") and "aborting the run" not in ln.lower()]
+        reason = " ".join(lines[-3:])[-250:] if lines else "no output was written."
+    return (f"ORCA failed: {reason}\nOutput file: {outfile}\n\n--- {errfile.name}\n{err[-1500:] or '(empty)'}"
+            f"\n\n--- end of {outfile.name}\n{out[-1500:] or '(empty)'}")
+
+
 def _run(
     settings: Settings, workdir: Path, basename: str, geom: Geometry, charge: int, mult: int,
     keywords: str, ncores: int | None = None, log: Log = print,
@@ -120,8 +139,7 @@ def _run(
     out = calc.get_output()
     outfile = workdir / f"{basename}.out"
     if not outfile.exists() or "ORCA TERMINATED NORMALLY" not in outfile.read_text(errors="ignore"):
-        tail = outfile.read_text(errors="ignore")[-1500:] if outfile.exists() else "(no output file)"
-        raise OrcaError(f"ORCA did not terminate normally ({outfile}):\n{tail}")
+        raise OrcaError(failure_message(outfile))
     log(f"ORCA [{basename}] finished in {time.time() - t:.0f} s")
     return out
 
