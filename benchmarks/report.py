@@ -222,7 +222,7 @@ def cmd_report():
           "* **No deep eutectic solvent was benchmarked.** ThermoML holds no solubility data of the library's "
           "compounds in choline chloride (or other) NADES: the one DES paper it lists for paracetamol "
           "(doi:10.1016/j.fluid.2018.01.017) is archived with its water data only. NADES predictions remain "
-          "unvalidated by this benchmark; the known COSMO-RS over-stabilisation of salts (see README) applies.",
+          "unvalidated by this benchmark; the known COSMO-RS over-stabilisation of salts (see docs/THEORY.md) applies.",
           "* Phase diagrams of two solid-formers (eutectics, including the type V thymol, menthol and fatty acid "
           "systems) are scored separately in [EUTECTICS.md](EUTECTICS.md).",
           "* Coverage is limited by the library: data sets of the benchmarked solutes were skipped when a solvent "

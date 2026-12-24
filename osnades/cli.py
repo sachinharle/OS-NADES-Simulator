@@ -11,6 +11,7 @@ import pandas as pd
 
 from .config import load_settings
 from .library import Library
+from .orca import OrcaError, build_docker_image
 from .thermo import PARAMETER_SETS, Engine, SolventSystem, presets, preset_systems
 
 PAR_HELP = "openCOSMO-RS parameter set: " + ", ".join(f"{k} = {v}" for k, v in PARAMETER_SETS.items())
@@ -22,7 +23,7 @@ def _lib():
 
 
 def cmd_setup(a):
-    from . import orca
+    from .diagnose import check_orca, passed, run_tests
 
     s = load_settings()
     if a.orca_home:
@@ -33,23 +34,27 @@ def cmd_setup(a):
         s.ncores = a.ncores
     print(f"Saved settings to {s.save()}")
     if s.resolved_mode == "docker" and not a.skip_build:
-        orca.build_docker_image(s)
-    st = orca.check_backend(s, quick_run=not a.no_test)
-    print("\n".join(st.messages))
-    print("Backend OK" if st.ok else "Backend NOT ready")
-    return 0 if st.ok else 1
+        build_docker_image(s)
+    checks = check_orca(s)
+    if passed(checks) and not a.no_test:
+        checks += run_tests(s, full=False)
+    print("\n".join(map(str, checks)))
+    ok = passed(checks)
+    print("Backend OK. Check the whole pipeline with: osnades status --test" if ok else "Backend NOT ready")
+    return 0 if ok else 1
 
 
 def cmd_status(a):
-    from . import orca
+    from .diagnose import diagnose, passed
 
     s = load_settings()
     for k, v in s.to_dict().items():
         print(f"{k:16s} {v}")
     print(f"{'resolved_mode':16s} {s.resolved_mode}")
-    st = orca.check_backend(s, quick_run=a.test)
-    print("\n".join(st.messages))
-    return 0 if st.ok else 1
+    print()
+    checks = diagnose(s, test="full" if a.test else None)
+    print("\n".join(map(str, checks)))
+    return 0 if passed(checks) else 1
 
 
 def cmd_add(a):
@@ -411,7 +416,7 @@ def main(argv=None):
     q.add_argument("--no-test", action="store_true"); q.set_defaults(fn=cmd_setup)
 
     q = sub.add_parser("status", help="show settings and backend status")
-    q.add_argument("--test", action="store_true", help="run a tiny ORCA job"); q.set_defaults(fn=cmd_status)
+    q.add_argument("--test", action="store_true", help="also run ORCA, xTB, COSMO and parallel test jobs on water (10 s to a few minutes)"); q.set_defaults(fn=cmd_status)
 
     q = sub.add_parser("add", help="compute a species with ORCA (xTB opt + COSMO-RS) and add it")
     q.add_argument("name"); q.add_argument("--smiles"); q.add_argument("--xyz")
@@ -516,7 +521,7 @@ def main(argv=None):
     a = p.parse_args(argv)
     try:
         return a.fn(a) or 0
-    except (KeyError, ValueError) as exc:
+    except (KeyError, ValueError, OrcaError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 

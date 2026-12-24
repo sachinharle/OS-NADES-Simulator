@@ -19,6 +19,7 @@ import streamlit as st
 
 from osnades import __version__, orca
 from osnades.config import load_settings, read_only
+from osnades.diagnose import diagnose, passed
 from osnades.jobs import JobManager
 from osnades.library import Library, ReadOnlyLibrary
 from osnades.sigma import descriptors, sigma_profile
@@ -1237,19 +1238,30 @@ def page_settings():
             st.success(f"Saved to {s.save()}")
     st.write(f"Resolved backend: **{s.resolved_mode}** · data folder: `{s.home}`")
     c1, c2, c3 = st.columns(3)
-    if c1.button("Check backend"):
-        st.session_state.status = orca.check_backend(s)
-    if c2.button("Run test calculation"):
-        with st.spinner("Running HF/def2-SVP water …"):
-            st.session_state.status = orca.check_backend(s, quick_run=True)
-    if s.resolved_mode == "docker" and c3.button("Build Docker runtime image"):
+    if c1.button("Check installation", key="set_check"):
+        st.session_state.status = diagnose(s)
+    if c2.button("Run full test", key="set_test",
+                 help="Computes water with ORCA, xTB and COSMO, and in parallel if more than one core is set."):
+        with st.spinner("Computing water: ORCA, xTB, COSMO surface … (up to a few minutes)"):
+            st.session_state.status = diagnose(s, test="full")
+    if s.resolved_mode == "docker" and c3.button("Build Docker image"):
         with st.spinner("docker build …"):
             try:
                 orca.build_docker_image(s, log=st.write)
             except Exception as exc:  # noqa: BLE001
                 st.error(str(exc))
-    if stt := st.session_state.get("status"):
-        (st.success if stt.ok else st.error)("\n\n".join(stt.messages))
+    if checks := st.session_state.get("status"):
+        if passed(checks):
+            st.success("All checks passed.")
+        else:
+            st.error("Some checks failed. ORCA is needed only to compute new molecules; everything else works without it.")
+        for c in checks:
+            icon = ":green[:material/check_circle:]" if c.ok else ":red[:material/error:]"
+            first, _, rest = c.detail.partition("\n")
+            st.markdown(f"{icon} **{c.name}**: {first}" + (f"  \n{c.fix}" if c.fix else ""))
+            if rest.strip():
+                with st.expander("Details"):
+                    st.code(rest.strip(), language=None)
 
 
 # --------------------------------------------------------------------------- NADES workflow

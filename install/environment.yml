@@ -1,0 +1,13 @@
+# Conda / Micromamba environment for OS-NADES Simulator (see docs/INSTALLATION.md, Method 2).
+#   micromamba env create -f install/environment.yml
+# Keep this file out of the repository root: Streamlit Community Cloud would install the online demo from it
+# instead of requirements.txt.
+name: osnades
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - osnades

@@ -55,5 +55,5 @@ packages = ["osnades", "osnades._library"]
 "osnades._library" = "data/library"
 
 [tool.setuptools.package-data]
-osnades = ["orca_shim/*", "data/*.json"]
+osnades = ["orca_shim/*", "docker/*", "data/*.json"]
 "osnades._library" = ["*.json", "*/*.orcacosmo"]

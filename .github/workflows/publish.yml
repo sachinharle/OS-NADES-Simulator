@@ -30,6 +30,8 @@ jobs:
         run: |
           python -m venv /tmp/check && /tmp/check/bin/pip install dist/*.whl
           cd /tmp && HOME=/tmp/home /tmp/check/bin/osnades solubility paracetamol -s Water -T 298.15
+          # needed for the Docker backend
+          /tmp/check/bin/python -c "import osnades, pathlib; assert (pathlib.Path(osnades.__file__).parent / 'docker/Dockerfile').is_file()"
       - uses: actions/upload-artifact@v4
         with:
           name: dist
