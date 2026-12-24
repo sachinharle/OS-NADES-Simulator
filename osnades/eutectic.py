@@ -702,11 +702,13 @@ def ternary_figure(res: TernaryDiagram, T_op: float | None = None, celsius: bool
                                      hoverinfo="skip", showlegend=False))
     fig.add_trace(go.Scatter(x=[0, 1, 0.5, 0], y=[0, 0, SQ3, 0], mode="lines", line=dict(color=INK2, width=1.5),
                              hoverinfo="skip", showlegend=False))
-    for (vx, vy), name, pos in zip(((0, 0), (1, 0), (0.5, SQ3)), res.names,
-                                   ("bottom left", "bottom right", "top center")):
-        fig.add_annotation(x=vx, y=vy, text=f"<b>{name}</b>", showarrow=False,
-                           yshift=14 if pos.startswith("top") else -16, xshift={"bottom left": -10,
-                                                                               "bottom right": 10}.get(pos, 0))
+    # The bottom names start at the plot's edges and run inwards, so long ones are not cut off; two-word names
+    # are wrapped to keep them apart on narrow screens.
+    for vx, vy, name, anchor in ((-0.08, 0, a, "left"), (1.08, 0, b, "right"), (0.5, SQ3, c, "center")):
+        top = anchor == "center"
+        fig.add_annotation(x=vx, y=vy, text=f"<b>{name if top else '<br>'.join(name.rsplit(' ', 1))}</b>",
+                           showarrow=False, xanchor=anchor, align=anchor, yanchor="bottom" if top else "top",
+                           yshift=4 if top else -4)
     if np.all(np.isfinite(res.z_e)):
         ex, ey = to_xy(res.z_e)
         lbl = f"{res.T_e - off:.1f} {unit}" if np.isfinite(res.T_e) else f"< {res.T_e_upper - off:.0f} {unit}"
@@ -751,7 +753,7 @@ def ternary_png(res: TernaryDiagram, T_op: float | None = None,
     if T_op is not None and np.nanmin(G) < T_op < np.nanmax(G):
         ax.contour(gx, gy, G, levels=[T_op], colors="k", linewidths=2, linestyles=":")
     ax.plot([0, 1, 0.5, 0], [0, 0, SQ3, 0], color=INK2, lw=1.5)
-    for (vx, vy), name, ha, dy in zip(((0, 0), (1, 0), (0.5, SQ3)), res.names, ("right", "left", "center"),
+    for (vx, vy), name, ha, dy in zip(((0, 0), (1, 0), (0.5, SQ3)), res.names, ("left", "right", "center"),
                                       (-0.05, -0.05, 0.03)):
         ax.text(vx, vy + dy, name, ha=ha, fontsize=10, fontweight="bold", color=INK)
     if np.all(np.isfinite(res.z_e)):
