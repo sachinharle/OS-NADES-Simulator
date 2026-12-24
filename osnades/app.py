@@ -1400,6 +1400,9 @@ def wf_step_components(wf: dict, lib: Library) -> None:
             st.rerun()
     if "wf_comps" not in st.session_state:
         st.session_state["wf_comps"] = [c for c in wf["components"] if c in choices]
+    added = st.session_state.pop("wf_comp_added", None)
+    if added in choices and added not in st.session_state["wf_comps"]:
+        st.session_state["wf_comps"] = [*st.session_state["wf_comps"], added]
     sel = st.multiselect("Components", choices, key="wf_comps",
                          format_func=lambda n: n + ("" if all(lib.has(s) for s in D.species_of(n))
                                                     else "  (to compute)"))
@@ -1420,7 +1423,7 @@ def wf_step_components(wf: dict, lib: Library) -> None:
                     st.error(f"{nm} already exists – select it in the list.")
                 else:
                     wf["smiles"][nm] = smi
-                    st.session_state["wf_comps"] = sel + [nm]
+                    st.session_state["wf_comp_added"] = nm  # selected above on the rerun, before the list is drawn
                     st.rerun()
             except Exception as exc:  # noqa: BLE001
                 st.error(str(exc))
