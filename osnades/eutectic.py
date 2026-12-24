@@ -669,11 +669,13 @@ def ternary_figure(res: TernaryDiagram, T_op: float | None = None, celsius: bool
                    marks: list[tuple[np.ndarray, str]] | None = None):
     import plotly.graph_objects as go
 
-    from .plots import GRID, INK2, PALETTE
+    from .plots import GRID, INK, INK2, PALETTE
 
     off = 273.15 if celsius else 0.0
     unit = "°C" if celsius else "K"
     gx, gy, G = _ternary_field(res)
+    # Marker labels lie on the coloured surface: dark text on a light box is readable on any colour and theme.
+    box = dict(showarrow=False, font=dict(color=INK, size=12), bgcolor="rgba(252,252,251,0.85)", borderpad=2)
     fig = go.Figure()
     fig.add_trace(go.Contour(x=gx, y=gy, z=G - off, colorscale="RdYlBu_r", ncontours=16, connectgaps=False,
                              contours=dict(showlabels=True, labelfont=dict(size=10, color="white")),
@@ -712,16 +714,19 @@ def ternary_figure(res: TernaryDiagram, T_op: float | None = None, celsius: bool
     if np.all(np.isfinite(res.z_e)):
         ex, ey = to_xy(res.z_e)
         lbl = f"{res.T_e - off:.1f} {unit}" if np.isfinite(res.T_e) else f"< {res.T_e_upper - off:.0f} {unit}"
-        fig.add_trace(go.Scatter(x=ex, y=ey, mode="markers+text", name="eutectic", text=[f"  eutectic {lbl}"],
-                                 textposition="middle right",
+        fig.add_trace(go.Scatter(x=ex, y=ey, mode="markers", name="eutectic",
                                  marker=dict(color=PALETTE[2], size=13, symbol="star",
                                              line=dict(color="white", width=1.5))))
+        left = ex[0] > 0.6  # keep the label off the colour bar
+        fig.add_annotation(x=ex[0], y=ey[0], text=f"eutectic {lbl}", xanchor="right" if left else "left",
+                           xshift=-13 if left else 13, **box)
     for z, label in marks or []:
         mx, my = to_xy(np.asarray(z, float))
-        fig.add_trace(go.Scatter(x=mx, y=my, mode="markers+text", name=label, text=[label],
-                                 textposition="top center",
+        fig.add_trace(go.Scatter(x=mx, y=my, mode="markers", name=label,
                                  marker=dict(color=PALETTE[0], size=13, symbol="diamond",
                                              line=dict(color="white", width=1.5))))
+        fig.add_annotation(x=mx[0], y=my[0], text=label, yanchor="bottom", yshift=11,
+                           xanchor="left" if mx[0] < 0.1 else "right" if mx[0] > 0.9 else "center", **box)
     ix, iy = to_xy(res.z_e_ideal)
     fig.add_trace(go.Scatter(x=ix, y=iy, mode="markers", name=f"ideal eutectic {res.T_e_ideal - off:.1f} {unit}",
                              marker=dict(color="white", size=10, symbol="star-open", line=dict(color=INK2, width=2))))
@@ -760,7 +765,8 @@ def ternary_png(res: TernaryDiagram, T_op: float | None = None,
         ex, ey = to_xy(res.z_e)
         ax.plot(ex, ey, "*", ms=16, color=PALETTE[2], mec="white", mew=1.2)
         lbl = f"{res.T_e - off:.1f} °C" if np.isfinite(res.T_e) else f"< {res.T_e_upper - off:.0f} °C"
-        ax.annotate(f"eutectic {lbl}", (ex[0], ey[0]), xytext=(10, 4), textcoords="offset points", fontsize=9)
+        ax.annotate(f"eutectic {lbl}", (ex[0], ey[0]), xytext=(12, 0), textcoords="offset points", va="center",
+                    fontsize=9, color=INK, bbox=dict(boxstyle="round,pad=0.2", fc=SURF, ec="none", alpha=0.8))
     for z, label in marks or []:
         mx, my = to_xy(np.asarray(z, float))
         ax.plot(mx, my, "D", ms=10, color=PALETTE[0], mec="white", mew=1.2, zorder=6)
