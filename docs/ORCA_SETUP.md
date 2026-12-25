@@ -10,7 +10,7 @@ The route: install ORCA → check xTB → run on **one core** → test → add O
 | Computer | Backend | You need | Tested |
 |---|---|---|---|
 | Linux x86-64 | native | ORCA for Linux; Open MPI for several cores | not yet with the full test |
-| Mac with Apple silicon | native | ORCA for macOS arm64, xTB for macOS arm64 | not yet |
+| Mac with Apple silicon | native | ORCA for macOS arm64, xTB for macOS arm64 | yes, ORCA 6.1.1 on one core |
 | Mac with Apple silicon, Linux ORCA | Docker | ORCA for Linux x86-64, Docker Desktop | yes, ORCA 6.1.0 |
 | Windows | WSL2, as for Linux | ORCA for Linux | not yet |
 
@@ -32,7 +32,16 @@ chmod u+x ~/Downloads/orca_6_1_1_linux_x86-64_shared_openmpi416.run
 ~/Downloads/orca_6_1_1_linux_x86-64_shared_openmpi416.run -- -p "$HOME/orca_6_1_1"
 ```
 
-Install the complete package: the simulator also needs `orca_2json` and the other programs next to `orca`.
+Install the complete package: the simulator also needs `orca_2json` and the other programs next to `orca`. If a macOS
+package lacks `openCOSMORS`, that is fine: ORCA runs it last, for a value the simulator does not use.
+
+**On a Mac**, ORCA may start but stop in its first step (`error termination in GUESS`) because macOS blocks the programs
+of a folder downloaded with a browser. If you downloaded ORCA from the official site, remove the download mark; macOS then
+no longer checks these files:
+
+```bash
+xattr -dr com.apple.quarantine "$HOME/orca_6_1_1"
+```
 
 **Which version?** The simulator uses OPI 2.x, which is made for ORCA 6.1 (officially 6.1.1 or newer).
 
@@ -83,6 +92,14 @@ export XTBEXE="/full/path/to/xtb"
 ```bash
 "$XTBEXE" --version
 ```
+
+On a Mac with conda, this installs a native build (tested with xTB 6.8.0):
+
+```bash
+conda create -n xtb -c conda-forge xtb
+```
+
+The program is then `envs/xtb/bin/xtb` in the folder that `conda info --base` prints.
 
 ORCA uses `XTBEXE` first, before its own xTB. If `XTBEXE` is set but blank or wrong, ORCA stops with
 "`Please set the XTBEXE environment variable`". If you don't need it, remove it with `unset XTBEXE`. From version 0.1.8
@@ -136,8 +153,9 @@ the most common reason for a job that works on one core and fails on four.
 mpirun --version
 ```
 
-If the version is missing or different, build the right one in your home folder. This needs a C compiler
-(`sudo apt install build-essential` on Ubuntu, `xcode-select --install` on a Mac). For 4.1.6:
+If the version is missing or different, build the right one in your home folder. This needs C and
+Fortran compilers (`sudo apt install build-essential gfortran` on Ubuntu; `xcode-select --install` and `brew install gcc`
+on a Mac). Without Fortran, small molecules work on several cores but larger ones fail with `MPI_Type_match_size`. For 4.1.6:
 
 ```bash
 curl -LO https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.6.tar.bz2

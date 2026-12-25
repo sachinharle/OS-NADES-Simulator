@@ -120,6 +120,11 @@ def _check_mpi(settings: Settings) -> list[Check]:
     if version is None:
         return [Check("Open MPI", False, f"no working mpirun found, but {settings.ncores} cores per job are set",
                       "Set 1 core (osnades setup --ncores 1), or install the Open MPI version your ORCA build names.")]
+    fortran = _first_line([str(Path(exe).with_name("ompi_info"))], "Fort compiler:")
+    if platform.system() == "Darwin" and fortran and fortran.split(":")[-1].strip() == "none":
+        # the water test is too small to need it, so it would pass and larger molecules would fail
+        return [Check("Open MPI", False, f"{exe} was built without Fortran support, which ORCA needs for larger molecules",
+                      "Set 1 core (osnades setup --ncores 1), or rebuild Open MPI with gfortran installed.")]
     return [Check("Open MPI", True, f"{exe}: {version} (must be the version your ORCA build was made for)")]
 
 

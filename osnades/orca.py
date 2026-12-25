@@ -11,6 +11,7 @@ Two backends:
 from __future__ import annotations
 
 import os
+import platform
 import shutil
 import subprocess
 import time
@@ -41,6 +42,23 @@ def configure_environment(settings: Settings) -> None:
         os.environ["OPI_ORCA"] = str(home)
         if not os.environ.get("XTBEXE", "x").strip():  # ORCA stops if XTBEXE is set but blank
             del os.environ["XTBEXE"]
+        if platform.system() == "Darwin":
+            _share_mpi_library()
+
+
+def _share_mpi_library() -> None:
+    """Tell mpirun where its library is, for ORCA's parallel programs on a Mac.
+
+    They look for ``libmpi`` by name only, and macOS drops DYLD_LIBRARY_PATH from the shell in which ORCA starts
+    mpirun. Open MPI itself can hand the variable to the programs it starts.
+    """
+    mpi = os.environ.get("OPI_MPI")
+    exe = shutil.which("mpirun", path=str(Path(mpi).expanduser() / "bin") if mpi else None)
+    if exe is None:
+        return
+    lib = Path(exe).parent.parent / "lib"
+    if (lib / "libmpi.dylib").exists():
+        os.environ.setdefault("OMPI_MCA_mca_base_env_list", f"DYLD_LIBRARY_PATH={lib}")
 
 
 def build_docker_image(settings: Settings, log: Log = print) -> None:
@@ -89,6 +107,9 @@ def failure_message(outfile: Path) -> str:
         reason = "Docker is not running: start Docker Desktop and retry."
     elif "XTBEXE environment variable to the XTB executable" in out:
         reason = "xTB was not found: put it in the ORCA folder as otool_xtb, or set XTBEXE to its full path."
+    elif "MPI_Type_match_size" in err:
+        reason = ("this Open MPI was built without Fortran support, which ORCA needs for larger molecules on several "
+                  "cores. Set the cores to 1, or rebuild Open MPI with a Fortran compiler (gfortran) installed.")
     elif "Calling Command: mpirun" in out[-1500:]:
         first = next((ln.strip() for ln in err.splitlines() if ln.strip(" -")), "no message")
         reason = (f"the parallel run could not be started or stopped early (mpirun: {first[:120]}). Set the cores "
@@ -152,14 +173,29 @@ def xtb_optimize(
     return parse_xyz(xyz.read_text())
 
 
+def _only_opencosmors_missing(settings: Settings, outfile: Path, surface: Path) -> bool:
+    """True if ORCA wrote the complete σ-surface and stopped only because its openCOSMORS program is not installed.
+
+    Some ORCA packages for macOS lack it. ORCA starts it last, for a solvation energy that is not used here.
+    """
+    return (not (Path(settings.orca_home).expanduser() / "openCOSMORS").exists()
+            and outfile.exists() and "error termination in OpenCOSMO-RS" in outfile.read_text(errors="ignore")
+            and surface.exists() and "#COSMO_corrected" in surface.read_text(errors="ignore"))
+
+
 def cosmors_orcacosmo(
     settings: Settings, geom: Geometry, workdir: Path, basename: str, charge: int = 0, mult: int = 1,
     ncores: int | None = None, log: Log = print,
 ) -> Path:
     """Run ORCA's COSMO-RS protocol (BP86/def2-TZVPD gas + CPCM) and return the solute .orcacosmo file."""
-    _run(settings, workdir, basename, geom, charge, mult, f"!COSMORS({settings.cosmors_solvent})",
-         ncores=ncores, log=log)
     f = workdir / f"{basename}.solute.orcacosmo"
+    try:
+        _run(settings, workdir, basename, geom, charge, mult, f"!COSMORS({settings.cosmors_solvent})",
+             ncores=ncores, log=log)
+    except OrcaError:
+        if not _only_opencosmors_missing(settings, workdir / f"{basename}.out", f):
+            raise
+        log(f"ORCA [{basename}] wrote the σ-surface; its own openCOSMORS step was skipped (not installed, not needed)")
     if not f.exists():
         raise OrcaError(f"Expected {f} was not produced")
     return f
