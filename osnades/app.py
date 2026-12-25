@@ -4,6 +4,7 @@ Run with ``osnades app`` or ``streamlit run osnades/app.py``.
 """
 from __future__ import annotations
 
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -86,6 +87,13 @@ def mol_view(xyz: str, height: int = 360) -> None:
     v.startjs += ("\tviewer_UNIQUEID.zoom(Math.min(1, 0.85 * viewer_UNIQUEID.getCanvas().clientWidth / "
                   "viewer_UNIQUEID.getCanvas().clientHeight));\n")
     st.iframe(v._make_html(), height=height + 10, alt="3D structure")
+
+
+def expected_time(seconds: float) -> str:
+    """Estimated run time as text. The estimates were measured on a laptop; the demo's server takes about
+    twice as long (1.5 to 2.5 times in four runs)."""
+    seconds *= 2 if DEMO else 1
+    return f"≈ {max(5, 5 * round(seconds / 5))} s" if seconds < 90 else f"≈ {seconds / 60:.0f} min"
 
 
 def default_solute(species: list) -> int:
@@ -941,7 +949,7 @@ def nades_solute_panel(sysm: SolventSystem, T: float, lib: Library) -> None:
                               height=380, legend=dict(orientation="h", yanchor="top", y=-0.25, x=0))
             st.plotly_chart(fig, width="stretch")
             st.download_button("Download CSV", df.to_csv(index=False).encode(),
-                               file_name=f"{solute}_in_{sysm.name}.csv".replace(" ", "_"), key="nd_dl")
+                               file_name=re.sub(r"[^\w.()+-]+", "_", f"{solute}_in_{sysm.name}.csv"), key="nd_dl")
     solubility_accuracy(sysm.species, lib)
     st.caption("x counts every mixture species individually (ions separately). The ideal mole fraction depends only "
                "on the solute's fusion properties and T; x/x_ideal = 1/γ shows how much the NADES helps (>1) or hurts (<1).")
@@ -1129,10 +1137,10 @@ def ternary_panel(lib: Library, names: list[str]) -> None:
     from osnades.designer import species_of
 
     ions = any(len(species_of(n)) > 1 for n in chosen)
-    est = ternary_cost(step, ions)
+    est = expected_time(ternary_cost(step, ions))
     run = st.button("Compute ternary diagram", type="primary", key="te_run",
-                    help=f"Estimated time ≈ {est:.0f} s" + (" (salts are slower)" if ions else ""))
-    st.caption(f"Estimated time ≈ {est:.0f} s" + (" (salts are slower)" if ions else ""))
+                    help=f"Estimated time {est}" + (" (salts are slower)" if ions else ""))
+    st.caption(f"Estimated time {est}" + (" (salts are slower)" if ions else ""))
     if run:
         try:
             cs = [resolve_component(nm, lib, dh * 1000, tm, dcp) for nm, dh, tm, dcp in comps]
@@ -1601,9 +1609,9 @@ def wf_step_optimise(wf: dict, lib: Library) -> None:
     st.caption("Bounds: " + " · ".join(f"{c.name} {c.lo:g}–{c.hi:g}" for c in comps) + " (change them in step 2)")
     n_pts = len(D.lattice(comps, step))
     salts = any(len(c.species) > 1 for c in comps)
-    est = n_pts * len(temps) * 15 * (0.009 if salts else 0.005) + int(top_n) * len(temps) * 0.5
-    st.caption(f"{n_pts} compositions on the grid × {len(temps)} temperatures · estimated time ≈ {est:.0f} s"
-               + (" (+ refinement)" if rounds else ""))
+    est = expected_time(D.run_cost(n_pts, len(temps), salts, int(rounds), int(top_n)))
+    st.caption(f"{n_pts} compositions on the grid × {len(temps)} temperatures · estimated time {est}"
+               + (" (salts are slower)" if salts else ""))
     if n_pts > 3000:
         st.warning("That is a large grid – use a coarser step and let the local refinement zoom in.")
     if st.button("Find the best composition", type="primary", key="wf_run", disabled=n_pts == 0):
@@ -1810,7 +1818,7 @@ def wf_phase_diagram(wf: dict, res, z: np.ndarray) -> None:
     ions = any(len(c.species) > 1 for c in comps)
     if len(comps) == 3:
         step = st.select_slider("Grid step", [0.2, 0.1, 0.05], value=0.1, key="wf_pd_step")
-        label = f"Compute ternary phase diagram (≈ {ternary_cost(step, ions):.0f} s)"
+        label = f"Compute ternary phase diagram ({expected_time(ternary_cost(step, ions))})"
     else:
         step, label = 0.1, "Compute phase diagram"
     if st.button(label, key="wf_pd_run", type="primary" if wf.get("phase", (None,))[0] != key else "secondary"):

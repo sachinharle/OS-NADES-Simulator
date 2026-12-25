@@ -125,6 +125,13 @@ def lattice_size(n: int, step: float) -> int:
     return math.comb(n + m - 1, m)
 
 
+def run_cost(n_points: int, n_temps: int, has_ions: bool, rounds: int = 2, top_n: int = 6) -> float:
+    """Rough time (s) of ``Designer.run`` on a recent laptop (measured on an Apple M-series, one thread): the
+    screening grid with its refinement (about 12 new compositions a round) and the exact candidates."""
+    per_point, per_candidate = (0.10, 2.3) if has_ions else (0.042, 0.7)
+    return n_temps * ((n_points + 12 * rounds) * per_point + top_n * per_candidate)
+
+
 def ratio_text(z: np.ndarray) -> str:
     """Compact molar ratio, smallest non-zero component = 1 (e.g. "1 : 2.1 : 0.4")."""
     nz = z[z > 1e-9]

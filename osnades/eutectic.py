@@ -643,9 +643,9 @@ def ternary_diagram(engine: Engine, comps: list[str | Component], step: float = 
 
 
 def ternary_cost(step: float, has_ions: bool, n_temps: int = 12, refine: int = 2) -> float:
-    """Rough run time (s) of a ternary diagram."""
-    n = len(simplex_grid(step)) + 60 * refine
-    return (n + 3) * n_temps * (0.009 if has_ions else 0.005)
+    """Rough run time (s) of a ternary diagram on a recent laptop (measured on an Apple M-series, one thread)."""
+    n = len(simplex_grid(step)) + 70 * refine
+    return (n + 3) * n_temps * (0.012 if has_ions else 0.0045)
 
 
 def _ternary_field(res: TernaryDiagram, n: int = 120):
