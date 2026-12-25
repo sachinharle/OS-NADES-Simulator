@@ -77,11 +77,14 @@ def engine(par: str | None = None) -> Engine:
 def mol_view(xyz: str, height: int = 360) -> None:
     import py3Dmol
 
-    v = py3Dmol.view(width=480, height=height)
+    v = py3Dmol.view(width="100%", height=height)  # fits its column
     v.addModel(xyz, "xyz")
     v.setStyle({}, {"stick": {"radius": 0.12}, "sphere": {"scale": 0.28}})
     v.setBackgroundColor("0xffffff", 0.0)
     v.zoomTo()
+    # zoomTo fits the height only: zoom out in a view narrower than it is tall, so long molecules are not cut off
+    v.startjs += ("\tviewer_UNIQUEID.zoom(Math.min(1, 0.85 * viewer_UNIQUEID.getCanvas().clientWidth / "
+                  "viewer_UNIQUEID.getCanvas().clientHeight));\n")
     st.iframe(v._make_html(), height=height + 10, alt="3D structure")
 
 
