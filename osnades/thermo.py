@@ -324,7 +324,6 @@ class Engine:
             res = crs.calculate()
             crs.clear_jobs()
         out = {"species": system.species, "x": system.fractions}
-        for part in ("tot", "res", "comb"):
-            if part in res:
-                out[f"ln_gamma_{part}"] = np.asarray(res[part]["lng"])[0]
+        for name, part in (("tot", "tot"), ("res", "enth"), ("comb", "comb")):  # openCOSMO-RS calls the residual "enth"
+            out[f"ln_gamma_{name}"] = np.asarray(res[part]["lng"])[0]
         return pd.DataFrame(out)

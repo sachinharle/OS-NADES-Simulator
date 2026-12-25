@@ -32,6 +32,12 @@ def test_descriptors_match_tutorial():
     assert d["hb_donor_moments"] == pytest.approx([5.11873012, 2.60564439, 0.85940158], rel=1e-6)
 
 
+def test_mixture_activity_splits_into_residual_and_combinatorial(engine):
+    d = engine.mixture_activity(SolventSystem("mix", {"ethanol": 1, "water": 1}), 298.15)
+    assert (d["ln_gamma_res"].abs() > 0.1).all()
+    assert np.allclose(d["ln_gamma_res"] + d["ln_gamma_comb"], d["ln_gamma_tot"])
+
+
 def test_reference_state_conversion(engine):
     sp, X = ["paracetamol", "water"], np.array([[0.02, 0.98]])
     direct = engine.ln_gamma(sp, X, 298.15, refst="pure_component")[0, 0]

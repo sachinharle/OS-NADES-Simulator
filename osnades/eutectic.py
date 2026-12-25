@@ -729,7 +729,7 @@ def ternary_figure(res: TernaryDiagram, T_op: float | None = None, celsius: bool
                            xanchor="left" if mx[0] < 0.1 else "right" if mx[0] > 0.9 else "center", **box)
     ix, iy = to_xy(res.z_e_ideal)
     fig.add_trace(go.Scatter(x=ix, y=iy, mode="markers", name=f"ideal eutectic {res.T_e_ideal - off:.1f} {unit}",
-                             marker=dict(color="white", size=10, symbol="star-open", line=dict(color=INK2, width=2))))
+                             marker=dict(color="white", size=11, symbol="star", line=dict(color=INK2, width=1.5))))
     fig.update_layout(height=560, margin=dict(t=30, l=10, r=10, b=30), plot_bgcolor="rgba(0,0,0,0)",
                       legend=dict(orientation="h", yanchor="top", y=-0.02, x=0),
                       xaxis=dict(visible=False, range=[-0.08, 1.08]),
