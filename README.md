@@ -193,7 +193,8 @@ If you use this software, please cite it:
 > Harle, S. *EutecticSolvent (OS-NADES Simulator): solubility and eutectic phase diagrams in natural
 > deep eutectic solvents with ORCA and openCOSMO-RS*. Zenodo. https://doi.org/10.5281/zenodo.25402594
 
-This DOI always points to the latest version; each release also has its own DOI (v0.1.10:
+This DOI always points to the latest version; each release also has its own DOI (v0.1.11:
+[10.5281/zenodo.25621861](https://doi.org/10.5281/zenodo.25621861), v0.1.10:
 [10.5281/zenodo.25620305](https://doi.org/10.5281/zenodo.25620305), v0.1.9:
 [10.5281/zenodo.25618042](https://doi.org/10.5281/zenodo.25618042), v0.1.8:
 [10.5281/zenodo.25594897](https://doi.org/10.5281/zenodo.25594897), v0.1.7:
