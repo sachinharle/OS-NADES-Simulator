@@ -10,7 +10,7 @@ authors:
     affiliation: "MIT World Peace University"
     website: "https://sachinharle.github.io"
 repository-code: "https://github.com/sachinharle/OS-NADES-Simulator"
-version: 0.1.10
+version: 0.1.11
 doi: 10.5281/zenodo.25402594
 date-released: 2026-12-25
 license: MIT
