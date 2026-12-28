@@ -109,7 +109,7 @@ The [verification table](https://github.com/sachinharle/OS-NADES-Simulator/blob/
 |---|---|---|
 | Python ≥ 3.11 (3.12 recommended) | runs the application | Local, Full |
 | ORCA 6.1.x (6.1.1 recommended) | quantum chemistry, COSMO surfaces | Full |
-| xTB ≥ 6.7.1 | geometry optimisation; included in ORCA for Linux | Full |
+| xTB ≥ 6.7.1 | geometry optimisation; included in some ORCA packages for Linux | Full |
 | Open MPI, the version named by your ORCA build | ORCA on several cores | Full, optional |
 | Docker | Linux ORCA on a Mac | Full, optional |
 

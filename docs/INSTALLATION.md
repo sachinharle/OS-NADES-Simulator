@@ -39,7 +39,7 @@ You install these yourself:
 | [uv](https://docs.astral.sh/uv/getting-started/installation/) | manages Python environments | Method 3 only |
 | [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) or conda | alternative environment manager, can also install Python | Method 2 only |
 | ORCA 6.1.x | quantum chemistry and COSMO surfaces | C |
-| xTB ≥ 6.7.1 | GFN2-xTB geometry optimisation | C; comes with ORCA for Linux |
+| xTB ≥ 6.7.1 | GFN2-xTB geometry optimisation | C; comes with some ORCA packages for Linux |
 | Open MPI, the version named by your ORCA build | ORCA on several cores | C, optional |
 | Docker | runs a Linux ORCA build on a Mac | C, optional |
 

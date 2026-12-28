@@ -9,7 +9,7 @@ The route: install ORCA → check xTB → run on **one core** → test → add O
 
 | Computer | Backend | You need | Tested |
 |---|---|---|---|
-| Linux x86-64 | native | ORCA for Linux; Open MPI for several cores | not yet with the full test |
+| Linux x86-64 | native | ORCA for Linux; Open MPI for several cores | yes, full test with ORCA 6.1.1 on one and four cores |
 | Mac with Apple silicon | native | ORCA for macOS arm64, xTB for macOS arm64 | yes, ORCA 6.1.1 on one core |
 | Mac with Apple silicon, Linux ORCA | Docker | ORCA for Linux x86-64, Docker Desktop | yes, ORCA 6.1.0 |
 | Windows | WSL2, as for Linux | ORCA for Linux | not yet |
@@ -22,14 +22,14 @@ on a Mac, and native otherwise.
 1. Register at the [ORCA forum](https://orcaforum.kofo.mpg.de) (free for academic use).
 2. In its download section, choose **ORCA 6.1.1** for your operating system and processor. `uname -m` prints the
    processor: `x86_64`, or `arm64` on Apple silicon.
-3. Note the Open MPI version in the file name: `orca_6_1_0_linux_x86-64_shared_openmpi416.run` needs Open MPI 4.1.6.
+3. Note the Open MPI version in the file name: `orca_6_1_1_linux_x86-64_shared_openmpi418.run` needs Open MPI 4.1.8.
 4. Run the installer, using your file's name:
 
 ```bash
-chmod u+x ~/Downloads/orca_6_1_1_linux_x86-64_shared_openmpi416.run
+chmod u+x ~/Downloads/orca_6_1_1_linux_x86-64_shared_openmpi418.run
 ```
 ```bash
-~/Downloads/orca_6_1_1_linux_x86-64_shared_openmpi416.run -- -p "$HOME/orca_6_1_1"
+~/Downloads/orca_6_1_1_linux_x86-64_shared_openmpi418.run -- -p "$HOME/orca_6_1_1"
 ```
 
 Install the complete package: the simulator also needs `orca_2json` and the other programs next to `orca`. If a macOS
@@ -66,12 +66,13 @@ ls -l "$ORCA_HOME/orca" "$ORCA_HOME/orca_2json"
 ```
 
 Both files must be listed. To use ORCA outside the simulator as well, add it to your path with
-`export PATH="$ORCA_HOME:$PATH"` and check with `command -v orca`.
+`export PATH="$ORCA_HOME:$PATH"` and check with `command -v orca`. On a Linux desktop, `/usr/bin/orca` is a screen reader,
+not this program.
 
 ## 3. Check xTB
 
 New molecules are first optimised with GFN2-xTB (`! XTB2 Opt`), for which ORCA starts a separate program, `otool_xtb`.
-ORCA for Linux includes it:
+Some ORCA packages for Linux include it, others do not:
 
 ```bash
 "$ORCA_HOME/otool_xtb" --version
@@ -79,6 +80,8 @@ ORCA for Linux includes it:
 
 This should report version 6.7.1 or newer. (With a Linux ORCA on a Mac this command cannot run; check with
 `ls -l "$ORCA_HOME/otool_xtb"` instead.)
+
+**If it is there but may not run** (`Permission denied`), allow it with `chmod +x "$ORCA_HOME/otool_xtb"`.
 
 **If it is missing**, download xTB ≥ 6.7.1 for your system from the
 [xTB releases](https://github.com/grimme-lab/xtb/releases), unpack it, and do one of these:
@@ -91,6 +94,24 @@ export XTBEXE="/full/path/to/xtb"
 ```
 ```bash
 "$XTBEXE" --version
+```
+
+On Linux x86-64, these commands install xTB 6.8.0 (tested); the third must print `OK`:
+
+```bash
+XTB=xtb-6.8.0-linux-x86_64-ifx-mkl.tar.xz
+```
+```bash
+curl -LO "https://github.com/grimme-lab/xtb/releases/download/v6.8.0/$XTB"
+```
+```bash
+echo "db090333361749ae0d9ccf0ce7c0035c0000f2ebad0847f6d77191d1954f4d68  $XTB" | sha256sum -c
+```
+```bash
+mkdir -p xtb-6.8.0 && tar -xf "$XTB" -C xtb-6.8.0 --strip-components=1
+```
+```bash
+cp xtb-6.8.0/bin/xtb "$ORCA_HOME/otool_xtb"
 ```
 
 On a Mac with conda, this installs a native build (tested with xTB 6.8.0):
@@ -155,22 +176,32 @@ mpirun --version
 
 If the version is missing or different, build the right one in your home folder. This needs C and
 Fortran compilers (`sudo apt install build-essential gfortran` on Ubuntu; `xcode-select --install` and `brew install gcc`
-on a Mac). Without Fortran, small molecules work on several cores but larger ones fail with `MPI_Type_match_size`. For 4.1.6:
+on a Mac). Without Fortran, small molecules work on several cores but larger ones fail with `MPI_Type_match_size`. A Linux
+distribution's own package is often another version: use it only if the number matches exactly. For 4.1.8:
 
 ```bash
-curl -LO https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.6.tar.bz2
+curl -LO https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.8.tar.bz2
 ```
 ```bash
-tar -xjf openmpi-4.1.6.tar.bz2
+tar -xjf openmpi-4.1.8.tar.bz2
 ```
 ```bash
-cd openmpi-4.1.6 && ./configure --prefix="$HOME/openmpi-4.1.6" && make -j 4 && make install
+cd openmpi-4.1.8 && ./configure --prefix="$HOME/openmpi-4.1.8-install" && make -j 4 && make install
+```
+
+Check the version, and that the Fortran compiler is not `none`:
+
+```bash
+"$HOME/openmpi-4.1.8-install/bin/mpirun" --version
+```
+```bash
+"$HOME/openmpi-4.1.8-install/bin/ompi_info" | grep "Fort compiler:"
 ```
 
 Tell the simulator where it is, and add the same line to `~/.bashrc` or `~/.zshrc`:
 
 ```bash
-export OPI_MPI="$HOME/openmpi-4.1.6"
+export OPI_MPI="$HOME/openmpi-4.1.8-install"
 ```
 
 Then raise the number of cores and test again; Test 4 is the parallel run:
