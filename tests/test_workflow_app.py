@@ -26,8 +26,11 @@ def test_add_component_by_smiles(monkeypatch):
     assert at.session_state["wf"]["components"] == [*before, "test polyol"]
 
 
-@pytest.mark.parametrize("demo, wf_time, te_time", [("0", "≈ 70 s", "≈ 30 s"), ("1", "≈ 2 min", "≈ 60 s")])
-def test_time_estimates(monkeypatch, demo, wf_time, te_time):
+@pytest.mark.parametrize("demo, wf_time, te_time, cv_label, cv_fast", [
+    ("0", "≈ 70 s", "≈ 30 s", "Compute 27 curves (≈ 75 s)", "Compute 27 curves (≈ 20 s)"),
+    ("1", "≈ 2 min", "≈ 60 s", "Compute 11 curves (≈ 70 s)", "Compute 11 curves (≈ 15 s)"),
+])
+def test_time_estimates(monkeypatch, demo, wf_time, te_time, cv_label, cv_fast):
     """Estimates follow the measured run times (ChCl + glycerol + urea) and allow for the demo's slower server."""
     pytest.importorskip("streamlit")
     monkeypatch.setenv("OSNADES_DEMO", demo)
@@ -47,3 +50,8 @@ def test_time_estimates(monkeypatch, demo, wf_time, te_time):
     assert not at.exception, at.exception
     text = [c.value for c in at.caption if "Estimated time" in c.value]
     assert len(text) == 1 and te_time in text[0], text
+    at.radio(key="nav").set_value("Temperature curves").run()
+    assert not at.exception, at.exception
+    assert at.button(key="cv_go").label == cv_label
+    at.radio(key="cv_method").set_value("infinite_dilution").run()
+    assert at.button(key="cv_go").label == cv_fast

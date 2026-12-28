@@ -89,10 +89,10 @@ def mol_view(xyz: str, height: int = 360) -> None:
     st.iframe(v._make_html(), height=height + 10, alt="3D structure")
 
 
-def expected_time(seconds: float) -> str:
+def expected_time(seconds: float, demo_factor: float = 2) -> str:
     """Estimated run time as text. The estimates were measured on a laptop; the demo's server takes about
-    twice as long (1.5 to 2.5 times in four runs)."""
-    seconds *= 2 if DEMO else 1
+    twice as long (1.5 to 2.5 times in four runs) unless ``demo_factor`` says otherwise."""
+    seconds *= demo_factor if DEMO else 1
     return f"≈ {max(5, 5 * round(seconds / 5))} s" if seconds < 90 else f"≈ {seconds / 60:.0f} min"
 
 
@@ -775,7 +775,7 @@ def page_solubility():
 
 # --------------------------------------------------------------------------- temperature curves
 def page_curves():
-    from osnades.plots import compute_curves, group_systems, matplotlib_png, plotly_panels
+    from osnades.plots import compute_curves, curves_cost, group_systems, matplotlib_png, plotly_panels
 
     st.title("Solubility vs temperature")
     st.caption("Curves for every selected solvent system, grouped by solvent class. Each panel has its own "
@@ -835,7 +835,10 @@ def page_curves():
         st.warning("Select at least one solvent system.")
         return
 
-    if st.button(f"Compute {len(systems)} curves", type="primary", key="cv_go"):
+    ions = [any(lib.get(c).charge for c in s.species) for s in systems]
+    # the demo's server took 70 and 75 s for its 11 default curves, a laptop 16 s
+    est = expected_time(curves_cost(ions, int(npts), method), demo_factor=4.5)
+    if st.button(f"Compute {len(systems)} curves ({est})", type="primary", key="cv_go"):
         temps = np.linspace(t0, t1, int(npts)) + 273.15
         bar = st.progress(0.0)
         df = compute_curves(engine(), solute, systems, temps, method=method,

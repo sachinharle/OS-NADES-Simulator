@@ -38,6 +38,13 @@ def group_systems(names: list[str]) -> "OrderedDict[str, list[str]]":
     return final
 
 
+def curves_cost(has_ions: list[bool], n_temps: int, method: str = "iterative") -> float:
+    """Rough time (s) of ``compute_curves`` on a recent laptop (measured on an Apple M-series, one thread, for three
+    solutes in the 27 preset solvents); ``has_ions`` says for each solvent whether it contains ions."""
+    neutral, ionic = (0.10, 0.26) if method == "iterative" else (0.028, 0.056)
+    return n_temps * sum(ionic if ions else neutral for ions in has_ions)
+
+
 def compute_curves(engine: Engine, solute: str, systems: list[SolventSystem], temps, method: str = "iterative",
                    progress=None, **fus) -> pd.DataFrame:
     groups = group_systems([s.name for s in systems])
