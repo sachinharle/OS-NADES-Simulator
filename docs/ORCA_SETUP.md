@@ -9,8 +9,8 @@ The route: install ORCA → check xTB → run on **one core** → test → add O
 
 | Computer | Backend | You need | Tested |
 |---|---|---|---|
-| Linux x86-64 | native | ORCA for Linux; Open MPI for several cores | yes, full test with ORCA 6.1.1 on one and four cores |
-| Mac with Apple silicon | native | ORCA for macOS arm64, xTB for macOS arm64 | yes, ORCA 6.1.1 on one core |
+| Linux x86-64 | native | ORCA for Linux; Open MPI for several cores | yes, full test with ORCA 6.1.1 on one and four cores; ibuprofen on four |
+| Mac with Apple silicon | native | ORCA for macOS arm64, xTB for macOS arm64 | yes, full test with ORCA 6.1.1 on one and four cores; ibuprofen on four |
 | Mac with Apple silicon, Linux ORCA | Docker | ORCA for Linux x86-64, Docker Desktop | yes, ORCA 6.1.0 |
 | Windows | WSL2, as for Linux | ORCA for Linux | not yet |
 
@@ -214,6 +214,33 @@ osnades status --test
 ```
 
 If Test 4 fails, go back to `osnades setup --ncores 1`: everything works on one core, only more slowly.
+
+Test 4 uses a small molecule. To check a drug-sized one, compute ibuprofen under a test name (one to two minutes on
+four cores):
+
+```bash
+osnades add ibuprofen_test --smiles "CC(C)Cc1ccc(C(C)C(=O)O)cc1" --dh-fus 25500 --t-fus 347
+```
+```bash
+osnades solubility ibuprofen_test -s ethanol -s water -T 298.15
+```
+
+Expected mole fractions `x`, with ORCA 6.1.1 and xTB 6.8.0:
+
+| Solvent | Linux x86-64 | Mac with Apple silicon |
+|---|---|---|
+| Ethanol | 0.4180 | 0.4187 |
+| Water | 1.105e-05 | 1.109e-05 |
+
+Do not compare with the `ibuprofen` of the bundled library: it was computed for another shape of the molecule and has
+slightly different fusion data, so its values differ by up to about 20 %. For flexible molecules, `--conformers 4`
+averages over several shapes; it takes about four times as long.
+
+Remove the test molecule afterwards:
+
+```bash
+osnades remove ibuprofen_test
+```
 
 ## Problems?
 
