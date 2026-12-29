@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import argparse
-import json
 import subprocess
 import sys
 from pathlib import Path
@@ -13,7 +12,7 @@ import pandas as pd
 from .config import load_settings
 from .library import Library
 from .orca import OrcaError, build_docker_image
-from .thermo import PARAMETER_SETS, Engine, SolventSystem, presets, preset_systems
+from .thermo import PARAMETER_SETS, Engine, SolventSystem, benchmark_species, presets, preset_systems, recipe_args, recipes
 
 PAR_HELP = "openCOSMO-RS parameter set: " + ", ".join(f"{k} = {v}" for k, v in PARAMETER_SETS.items())
 
@@ -389,21 +388,19 @@ def cmd_bootstrap(a):
     s, lib = _lib()
     systems = [SolventSystem.parse(t, lib) for t in a.systems] if a.systems else preset_systems()
     needed = sorted({c for sy in systems for c in sy.species} | set(a.species or []))
-    recipes = json.loads((Path(__file__).parent / "data" / "species.json").read_text(encoding="utf-8"))
-    pre = {**presets()["species"], **recipes}
     if a.all:
-        needed = sorted(recipes)
+        needed = sorted(benchmark_species())
     for name in needed:
         if lib.has(name):
             print(f"✓ {name}")
             continue
-        if name not in pre:
+        if name not in recipes():
             print(f"? {name}: no preset SMILES, add it manually", file=sys.stderr)
             continue
-        p = pre[name]
-        meta = {k: p[k] for k in ("dh_fus", "t_fus", "dcp_fus", "fusion_source", "notes") if k in p}
-        lib.compute(name, smiles=p["smiles"], n_conformers=a.conformers or p.get("conformers", 1),
-                    optimizer=a.optimizer, lookup_fusion=not meta, **meta)
+        kw = recipe_args(name)
+        if a.conformers:
+            kw["n_conformers"] = a.conformers
+        lib.compute(name, optimizer=a.optimizer, **kw)
     return 0
 
 

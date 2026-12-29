@@ -55,6 +55,9 @@ source ~/osnades-env/bin/activate
 python -m pip install osnades
 ```
 
+**Prefer buttons to commands?** Start `osnades app` now. On the first start it opens the **Setup** page (version 0.1.13 or
+newer), which finds your ORCA, tests it and computes the first molecules: it replaces steps 2 and 3.
+
 **2. Connect ORCA.** Install ORCA as described in [ORCA_SETUP.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/ORCA_SETUP.md), then:
 
 ```bash

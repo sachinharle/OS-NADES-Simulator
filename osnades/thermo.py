@@ -36,6 +36,28 @@ def presets() -> dict:
     return json.loads(PRESETS_PATH.read_text())
 
 
+# Enough for a first solubility prediction and a first deep eutectic solvent (choline chloride + glycerol or urea)
+STARTER_SPECIES = ("water", "ethanol", "paracetamol", "choline", "chloride", "glycerol", "urea")
+
+
+@lru_cache(maxsize=1)
+def benchmark_species() -> dict[str, dict]:
+    """Structure and published fusion data of the preset solvents' and the benchmarks' species."""
+    return json.loads(PRESETS_PATH.with_name("species.json").read_text(encoding="utf-8"))
+
+
+def recipes() -> dict[str, dict]:
+    """Every species the simulator can compute by name: the benchmark species and some more example solutes."""
+    return {**presets()["species"], **benchmark_species()}
+
+
+def recipe_args(name: str) -> dict:
+    """Arguments of ``Library.compute`` for a species with a recipe."""
+    p = recipes()[name]
+    meta = {k: p[k] for k in ("dh_fus", "t_fus", "dcp_fus", "fusion_source", "notes") if k in p}
+    return {"smiles": p["smiles"], "n_conformers": p.get("conformers", 1), "lookup_fusion": not meta, **meta}
+
+
 # ---------------------------------------------------------------------------- systems
 @dataclass
 class SolventSystem:

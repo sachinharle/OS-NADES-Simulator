@@ -19,12 +19,13 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from osnades import __version__, orca
-from osnades.config import load_settings, read_only
-from osnades.diagnose import diagnose, passed
+from osnades.config import find_orca, load_settings, read_only
+from osnades.diagnose import check_orca, diagnose, passed, run_tests
 from osnades.jobs import JobManager
 from osnades.library import Library, ReadOnlyLibrary
 from osnades.sigma import descriptors, sigma_profile
-from osnades.thermo import PARAMETER_SETS, Engine, SolventSystem, ideal_rhs, presets, preset_systems
+from osnades.thermo import (PARAMETER_SETS, STARTER_SPECIES, Engine, SolventSystem, benchmark_species, ideal_rhs, presets,
+                            preset_systems, recipe_args)
 
 st.set_page_config(page_title="OS-NADES Simulator", page_icon="⚗️", layout="wide")
 
@@ -113,6 +114,16 @@ def queue_compute(name: str, **kw) -> None:
     job_manager().submit(f"Compute {name}", lib.compute, name, **kw)
 
 
+def queue_recipes(names) -> int:
+    """Compute species that have a recipe; those in the library or already waiting are skipped."""
+    lib = library()
+    waiting = {j.label for j in job_manager().active()}
+    todo = [n for n in names if not lib.has(n) and f"Compute {n}" not in waiting]
+    for n in todo:
+        queue_compute(n, **recipe_args(n))
+    return len(todo)
+
+
 def missing_species(systems: list[SolventSystem]) -> list[str]:
     lib = library()
     return sorted({c for s in systems for c in s.species if not lib.has(c)})
@@ -130,10 +141,11 @@ NAV = {
     "Solubility": "One solute in selected solvents",
     "Temperature curves": "Solubility vs temperature",
     "NADES designer": "Mixtures · binary Gᴱ · eutectic diagrams",
+    "Setup": "Connect ORCA · first molecules",
     "Settings": "ORCA backend and paths",
 }
 if DEMO:
-    for _p in ("Jobs", "Settings"):
+    for _p in ("Jobs", "Setup", "Settings"):
         NAV.pop(_p)
 
 
@@ -141,6 +153,8 @@ def go_to(name: str) -> None:
     st.session_state.nav = name
 
 
+if "nav" not in st.session_state and not DEMO and not library().all():
+    st.session_state.nav = "Setup"  # first start: nothing works before the first molecules are computed
 page = st.sidebar.radio("Navigate", list(NAV), captions=list(NAV.values()), key="nav",
                         label_visibility="collapsed")
 if DEMO:
@@ -246,7 +260,8 @@ way). The pages below it in the sidebar are tools for individual tasks, in the o
 4. **Temperature curves** – compare solubility vs temperature for several solvents.
 5. **NADES designer** – build custom HBA:HBD mixtures (± water), check activity coefficients and binary
    excess Gibbs energies, and compute eutectic phase diagrams of 2 or 3 components.
-6. **Settings** – the ORCA backend and folders.
+6. **Setup** – connect your own copy of ORCA and compute the first molecules, step by step.
+7. **Settings** – the ORCA backend and folders.
 """
     )
     st.button("Start the NADES workflow →", type="primary", on_click=go_to, args=("NADES workflow",),
@@ -264,15 +279,11 @@ way). The pages below it in the sidebar are tools for individual tasks, in the o
 
     st.subheader("Quick start")
     miss = missing_species(systems)
-    pre = presets()["species"]
     if miss:
         st.write(f"{len(miss)} preset species are not computed yet: " + ", ".join(miss))
         cols = st.columns([1, 1, 2])
         if cols[0].button("Compute all preset species", **lock(type="primary")):
-            for m in miss:
-                p = pre[m]
-                queue_compute(m, smiles=p["smiles"], **{k: p[k] for k in ("dh_fus", "t_fus", "notes") if k in p})
-            st.success(f"Queued {len(miss)} ORCA jobs – see the Jobs page.")
+            st.success(f"Queued {queue_recipes(miss)} ORCA jobs – see the Jobs page.")
         cols[1].caption("Each species takes ~1–3 min under Docker emulation (more for large molecules).")
     else:
         st.success("All preset solvent species are available.")
@@ -1232,7 +1243,7 @@ def jobs_panel():
         st.info("No jobs yet.")
         return
     for j in jobs:
-        icon = {"queued": "🕒", "running": "⏳", "done": "✅", "failed": "❌"}[j.status]
+        icon = {"queued": "🕒", "running": "⏳", "done": "✅", "failed": "❌", "cancelled": "🚫"}[j.status]
         with st.expander(f"{icon} #{j.id} {j.label} – {j.status} ({j.elapsed:.0f} s)", expanded=j.status == "running"):
             if j.error:
                 st.error(j.error[:2000])
@@ -1244,6 +1255,178 @@ def page_jobs():
     if st.button("Clear finished"):
         job_manager().clear_finished()
     jobs_panel()
+
+
+# --------------------------------------------------------------------------- setup
+ORCA_GUIDE = "https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/ORCA_SETUP.md"
+ORCA_DOWNLOAD = "https://orcaforum.kofo.mpg.de"
+
+
+def show_checks(checks) -> None:
+    for c in checks:
+        icon = ":green[:material/check_circle:]" if c.ok else ":red[:material/error:]"
+        first, _, rest = c.detail.partition("\n")
+        st.markdown(f"{icon} **{c.name}**: {first}" + (f"  \n{c.fix}" if c.fix else ""))
+        if rest.strip():
+            with st.expander("Details"):
+                st.code(rest.strip(), language=None)
+
+
+def setup_checks(s, refresh: bool = False) -> list:
+    """Checks of the current ORCA folder; kept until the settings change, because they start programs."""
+    kept = st.session_state.get("setup_checks")
+    if refresh or kept is None or kept[0] != s.backend_id:
+        kept = st.session_state.setup_checks = (s.backend_id, check_orca(s))
+    return kept[1]
+
+
+def setup_step(n: int, title: str, done: bool, ready: bool = True):
+    """Bordered box of one step; a step that has to wait says so."""
+    box = st.container(border=True)
+    icon = ":green[:material/check_circle:]" if done else f":material/counter_{n}:"
+    box.subheader(f"{icon} {title}", anchor=False)
+    if not ready:
+        box.caption("Done earlier." if done else "Finish the step above first.")
+    return box
+
+
+@st.fragment(run_every=3)
+def setup_progress(names: tuple[str, ...]) -> None:
+    """Progress of the molecules of the chosen set. Computed molecules stay in the library, so a stop loses nothing."""
+    lib, jobs = library(), job_manager()
+    have = sum(lib.has(n) for n in names)
+    st.progress(have / len(names), text=f"{have} of {len(names)} molecules ready")
+    active_ = jobs.active()
+    if now := next((j for j in active_ if j.status == "running"), None):
+        st.caption(f":material/hourglass_top: {now.label} ({now.elapsed:.0f} s) · {len(active_) - 1} waiting")
+        if len(active_) > 1 and st.button("Stop after this molecule", key="su_stop",
+                                          help="Finished molecules are kept. Press Compute again to continue."):
+            jobs.cancel_queued()
+    failed = [j for j in jobs.jobs() if j.status == "failed" and j.label.removeprefix("Compute ") in names
+              and not lib.has(j.label.removeprefix("Compute "))]
+    for j in failed[:3]:
+        st.error(j.error.partition("\n")[0], title=f"{j.label} failed")
+    if failed:
+        st.caption("The full output is on the Jobs page. Press Compute to try again.")
+    busy, st.session_state.su_busy = st.session_state.get("su_busy", False), bool(active_)
+    if busy and not active_:  # finished: update the steps and the buttons outside this part
+        st.rerun()
+
+
+def page_setup():
+    st.title("Setup")
+    st.write("Connect the simulator to your own copy of ORCA and compute the first molecules. ORCA is not part of the "
+             "simulator: its licence does not allow that. You can leave this page and come back at any time.")
+    s, lib = settings(), library()
+    checks = setup_checks(s)
+    connected = s.orca_terms and passed(checks)
+    tested = connected and s.orca_tested == s.backend_id
+    started = all(lib.has(n) for n in STARTER_SPECIES)
+    done = [s.orca_terms, connected, tested, started]
+    st.progress(sum(done) / 4, text=f"{sum(done)} of 4 steps done")
+
+    with setup_step(1, "Get ORCA", s.orca_terms):
+        st.markdown(f"Register at the [ORCA forum]({ORCA_DOWNLOAD}), accept the licence there, and download and install "
+                    f"ORCA 6.1.1 for this computer ([instructions]({ORCA_GUIDE}#1-install-orca)). ORCA is free for "
+                    "academic and private non-commercial use; companies need a commercial licence from FACCTs. "
+                    "The simulator never asks for your ORCA login.")
+        agreed = st.checkbox("I have my own copy of ORCA and will use it, and the data it computes, under its licence.",
+                             value=s.orca_terms, key="su_terms")
+        if agreed != s.orca_terms:
+            s.orca_terms = agreed
+            s.save()
+            st.rerun()
+
+    with setup_step(2, "Connect ORCA", connected, s.orca_terms):
+        if s.orca_terms:
+            found = [str(p) for p in find_orca()]
+            here = [str(s.orca_home)] if s.orca_home else []
+            options = list(dict.fromkeys(here + found))
+            if not found:
+                st.info("No ORCA was found in the usual places. Type or paste the folder that contains the program "
+                        "`orca`, for example `/home/me/orca_6_1_1`.")
+            with st.form("su_orca"):
+                a, b = st.columns([3, 1])
+                folder = a.selectbox("ORCA folder", options, index=0 if options else None, accept_new_options=True,
+                                     placeholder="Type the folder and press Enter", key="su_home",
+                                     help="Folders found on this computer. You can also type another one.")
+                cores = b.number_input("Cores per calculation", 1, 64, int(s.ncores), key="su_cores",
+                                       help="1 always works. More is faster, but needs the Open MPI version your ORCA "
+                                            "build was made for.")
+                go = st.form_submit_button("Save and check", type="secondary" if connected else "primary")
+            if go:
+                s.orca_home = Path(folder.strip()).expanduser() if folder and folder.strip() else None
+                s.ncores = int(cores)
+                s.save()
+                setup_checks(s, refresh=True)
+                st.rerun()
+            if s.orca_home and not (Path(s.orca_home) / "orca").is_file():
+                st.error(f"There is no program `orca` in `{s.orca_home}`. Choose or type the folder that contains it.")
+            elif s.orca_home:
+                show_checks(checks)
+            bad = {c.name for c in checks if not c.ok}
+            if "Open MPI" in bad and st.button("Use 1 core instead", key="su_one"):
+                s.ncores = 1
+                s.save()
+                del st.session_state["su_cores"]
+                st.rerun()
+            if "Runtime image" in bad and st.button("Build the Docker image", key="su_docker"):
+                with st.spinner("Building the Docker image (a few minutes) …"):
+                    try:
+                        orca.build_docker_image(s, log=lambda _: None)
+                    except orca.OrcaError as exc:
+                        st.error(str(exc))
+                    else:
+                        setup_checks(s, refresh=True)
+                        st.rerun()
+            if bad and s.orca_home:
+                st.caption(f"Help: [ORCA setup guide]({ORCA_GUIDE})")
+
+    with setup_step(3, "Test it", tested, connected):
+        if connected:
+            st.write("Computes a water molecule with ORCA, xTB and COSMO"
+                     + (f", then on {s.ncores} cores" if s.ncores > 1 else "") + ". This takes from a few seconds to a "
+                     "few minutes.")
+            if st.button("Run the test again" if tested else "Run the test", key="su_test",
+                         type="secondary" if tested else "primary", disabled=bool(active)):
+                with st.spinner("Computing water …"):
+                    res = run_tests(s)
+                st.session_state.setup_test = (s.backend_id, res)
+                s.orca_tested = s.backend_id if passed(res) else ""
+                s.save()
+                st.rerun()
+            last = st.session_state.get("setup_test")
+            if last and last[0] == s.backend_id:
+                show_checks(last[1])
+            elif tested:
+                st.caption("The test passed with these settings.")
+
+    with setup_step(4, "Compute the first molecules", started, tested):
+        if tested:
+            sets = {"Starter": STARTER_SPECIES,
+                    "Preset solvents": tuple(sorted({c for y in preset_systems() for c in y.species})),
+                    "Everything": tuple(sorted(benchmark_species()))}
+            choice = st.segmented_control("Molecules", list(sets), default="Starter", required=True, key="su_set",
+                                          format_func=lambda k: f"{k} ({len(sets[k])})")
+            names = sets[choice]
+            if choice == "Starter":
+                st.caption(f"{', '.join(names)}: enough for a first solubility prediction and a first deep eutectic "
+                           "solvent.")
+            else:
+                st.caption("Each molecule takes from seconds to several minutes, so a large set can run for hours. "
+                           "Keep the app running; you can stop and continue later.")
+            missing = [n for n in names if not lib.has(n)]
+            if missing and st.button(f"Compute {len(missing)} molecule{'s' if len(missing) > 1 else ''}", key="su_go",
+                                     type="primary", disabled=bool(active)):
+                queue_recipes(names)
+                st.rerun()
+            setup_progress(names)
+
+    if all(done):
+        st.success("The simulator is ready.", icon=":material/check:")
+        with st.container(horizontal=True):
+            st.button("Predict a solubility", type="primary", on_click=go_to, args=("Solubility",), key="su_sol")
+            st.button("Design a NADES", on_click=go_to, args=("NADES workflow",), key="su_wf")
 
 
 # --------------------------------------------------------------------------- settings
@@ -1280,13 +1463,7 @@ def page_settings():
             st.success("All checks passed.")
         else:
             st.error("Some checks failed. ORCA is needed only to compute new molecules; everything else works without it.")
-        for c in checks:
-            icon = ":green[:material/check_circle:]" if c.ok else ":red[:material/error:]"
-            first, _, rest = c.detail.partition("\n")
-            st.markdown(f"{icon} **{c.name}**: {first}" + (f"  \n{c.fix}" if c.fix else ""))
-            if rest.strip():
-                with st.expander("Details"):
-                    st.code(rest.strip(), language=None)
+        show_checks(checks)
 
 
 # --------------------------------------------------------------------------- NADES workflow
@@ -1593,9 +1770,9 @@ def wf_step_properties(wf: dict, lib: Library) -> None:
 def wf_jobs_live(ids: set[int]) -> None:
     jobs = [j for j in job_manager().jobs() if j.id in ids]
     for j in jobs:
-        icon = {"queued": "⏳", "running": "⚙️", "done": "✅", "failed": "❌"}[j.status]
+        icon = {"queued": "⏳", "running": "⚙️", "done": "✅", "failed": "❌", "cancelled": "🚫"}[j.status]
         st.caption(f"{icon} {j.label} – {j.status} ({j.elapsed:.0f} s) · {j.log[-1][11:] if j.log else ''}")
-    if jobs and all(j.status in ("done", "failed") for j in jobs):
+    if jobs and all(j.status in ("done", "failed", "cancelled") for j in jobs):
         st.rerun(scope="app")
 
 
@@ -1936,6 +2113,6 @@ def page_workflow():
 try:
     {"NADES workflow": page_workflow, "Overview": page_overview, "Compound library": page_library,
      "Solubility": page_solubility, "Temperature curves": page_curves, "NADES designer": page_nades,
-     "Jobs": page_jobs, "Settings": page_settings}[page]()
+     "Jobs": page_jobs, "Setup": page_setup, "Settings": page_settings}[page]()
 except ReadOnlyLibrary:
     demo_note("Changing the library")

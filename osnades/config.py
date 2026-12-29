@@ -39,16 +39,31 @@ def _is_linux_elf(path: Path) -> bool:
         return False
 
 
+def is_orca_folder(path: Path) -> bool:
+    """True for the quantum-chemistry ORCA; /usr/bin/orca on a Linux desktop is a screen reader."""
+    return (path / "orca").is_file() and any((path / n).is_file() for n in ("orca_2json", "orca_scf"))
+
+
+def find_orca() -> list[Path]:
+    """ORCA folders on this computer: from the environment and PATH, then the usual places, newest name first."""
+    found = [Path(v).expanduser() for env in ("OSNADES_ORCA_HOME", "ORCA_HOME") if (v := os.environ.get(env))]
+    if w := shutil.which("orca"):
+        found.append(Path(w).resolve().parent)
+    home = Path.home()
+    for root in (home, home / "Apps", home / "Applications", home / "Software", home / "software", home / "opt",
+                 Path("/opt"), Path("/usr/local"), Path("/Applications")):
+        try:
+            found += sorted(root.glob("[oO][rR][cC][aA]*"), reverse=True)
+        except OSError:  # a folder that may not be read
+            continue
+    return [p for p in dict.fromkeys(found) if is_orca_folder(p)]
+
+
 def _guess_orca_home() -> Path | None:
     for env in ("OSNADES_ORCA_HOME", "ORCA_HOME"):
         if v := os.environ.get(env):
             return Path(v).expanduser()
-    if w := shutil.which("orca"):
-        return Path(w).resolve().parent
-    for p in sorted(Path.home().glob("orca*")) + sorted(Path("/opt").glob("orca*")):
-        if (p / "orca").is_file():
-            return p
-    return None
+    return next(iter(find_orca()), None)
 
 
 @dataclass
@@ -64,6 +79,14 @@ class Settings:
     cosmors_solvent: str = "water"
     # ORCA < 6.1.1 has no `--version`; OPI 2.x refuses it unless the check is disabled.
     version_check: bool = False
+    # Setup page: the user confirmed having their own licensed ORCA; backend that passed the full test
+    orca_terms: bool = False
+    orca_tested: str = ""
+
+    @property
+    def backend_id(self) -> str:
+        """Identifies the tested set-up: changing the folder, the mode or the cores asks for a new test."""
+        return f"{self.orca_home}|{self.resolved_mode}|{self.ncores}"
 
     @property
     def library_dir(self) -> Path:

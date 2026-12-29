@@ -118,8 +118,8 @@ osnades eutectic thymol menthol "decanoic acid" -T 298.15 --step 0.1 -o tmd   # 
 
 ## All features
 
-The pages are Overview, NADES workflow, Compound library, Jobs, Solubility, Temperature curves, NADES designer and
-Settings.
+The pages are Overview, NADES workflow, Compound library, Jobs, Solubility, Temperature curves, NADES designer,
+Setup and Settings.
 
 * **NADES workflow** (second in the sidebar, after the Overview; the pages are ordered as you would use them) designs a multicomponent solvent step by step:
   1. **Solute**: pick it from the library, a preset, or enter a SMILES.
@@ -196,6 +196,8 @@ Settings.
     ~0.5 K. Takes ~20 s for neutral components and ~15–60 s with a salt at the default 0.1 grid step.
   * Per-species activity coefficients (residual and combinatorial), the mixture σ-profile,
     and binary Gᴱ/RT curves.
+* **Setup**: connects your own copy of ORCA in four steps (licence, folder, test, first molecules). It opens by itself
+  while the library is empty; see [INSTALLATION.md](INSTALLATION.md#add-orca-and-compute-the-molecules).
 * **ORCA backends**:
   * `native`: ORCA runs directly on the host.
   * `docker`: a Linux x86-64 ORCA build runs on macOS/arm64 through an amd64 container.

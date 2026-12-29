@@ -56,6 +56,8 @@ Because the version check is off, an unsupported ORCA is not refused; it fails d
 
 ## 2. Tell the simulator where ORCA is
 
+The app's **Setup** page (version 0.1.13 or newer) does steps 2 and 4 with buttons. The commands below do the same.
+
 Use your own folder:
 
 ```bash

@@ -84,7 +84,7 @@ def check_orca(settings: Settings) -> list[Check]:
         xtb = orca.find_xtb(settings)
         if mode == "native":
             v = _first_line([str(xtb), "--version"], "version")
-            out.append(Check("xTB", True, f"{xtb} ({v})") if v else
+            out.append(Check("xTB", True, f"{xtb} ({v.partition(' compiled by')[0]})") if v else
                        Check("xTB", False, f"{xtb} does not run", "Install an xTB build for this computer."))
         else:
             out.append(Check("xTB", True, str(xtb)))

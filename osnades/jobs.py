@@ -14,7 +14,7 @@ from typing import Callable
 class Job:
     id: int
     label: str
-    status: str = "queued"  # queued | running | done | failed
+    status: str = "queued"  # queued | running | done | failed | cancelled
     log: list[str] = field(default_factory=list)
     error: str = ""
     created: float = field(default_factory=time.time)
@@ -46,7 +46,10 @@ class JobManager:
             self._jobs[job.id] = job
 
         def runner():
-            job.status, job.started = "running", time.time()
+            with self._lock:
+                if job.status == "cancelled":
+                    return
+                job.status, job.started = "running", time.time()
             try:
                 fn(*args, log=job.write, **kwargs)
                 job.status = "done"
@@ -66,6 +69,14 @@ class JobManager:
 
     def active(self) -> list[Job]:
         return [j for j in self.jobs() if j.status in ("queued", "running")]
+
+    def cancel_queued(self) -> int:
+        """Drop the jobs that have not started; the running one is finished normally."""
+        with self._lock:
+            waiting = [j for j in self._jobs.values() if j.status == "queued"]
+            for j in waiting:
+                j.status = "cancelled"
+        return len(waiting)
 
     def clear_finished(self) -> None:
         with self._lock:

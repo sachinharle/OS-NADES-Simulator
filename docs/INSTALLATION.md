@@ -133,6 +133,18 @@ Neither WSL2 nor a direct Windows installation has been tested with this project
 
 ## Add ORCA and compute the molecules
 
+**In the app** (version 0.1.13 or newer): start `osnades app` and follow the **Setup** page, which opens by itself while the
+library is empty.
+
+1. **Get ORCA**: download it with your own registration and confirm that you use it under its licence. The simulator
+   neither includes nor downloads ORCA, and never asks for your ORCA login.
+2. **Connect ORCA**: choose the folder it found, or type another one, and the number of cores. One core always works.
+3. **Test it**: water is computed with ORCA, xTB and COSMO. If you change the folder or the cores later, test again.
+4. **Compute the first molecules**: the starter set (7), the preset solvents (24) or everything (76). You can stop after
+   any molecule and continue later. The starter set took about two minutes on a recent Mac with four cores.
+
+**With commands:**
+
 Follow **[ORCA_SETUP.md](ORCA_SETUP.md)** for ORCA, xTB, Open MPI and Docker. Then compute the first molecules:
 
 ```bash
