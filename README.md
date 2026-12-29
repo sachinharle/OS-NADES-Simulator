@@ -43,6 +43,18 @@ Open MPI if several cores are used. Streamlit provides the web app. The method i
 For Linux and macOS with Python 3.11 or newer (`python3 --version`). For Micromamba, installation from
 GitHub, Windows or a missing Python, see [INSTALLATION.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/INSTALLATION.md).
 
+**The easiest way** is the installer. It adds an app icon, and the app's Setup page does the rest. ORCA itself is not
+included: you connect your own copy.
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/install.sh
+```
+```bash
+sh install.sh
+```
+
+Or step by step with commands:
+
 **1. Install**
 
 ```bash

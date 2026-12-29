@@ -22,3 +22,4 @@ tutorial/opencosmors/
 
 # Benchmark download cache (re-created by benchmarks/accuracy.py harvest)
 benchmarks/cache/
+build/

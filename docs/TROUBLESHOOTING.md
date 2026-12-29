@@ -15,7 +15,7 @@ osnades status
 | `externally-managed-environment` | pip was run outside an environment | create one first, as in [Method 1](INSTALLATION.md#method-1-standard-python) |
 | conda: `libmamba` solver not recognised or broken | broken conda installation | use [Micromamba](INSTALLATION.md#method-2-micromamba), or add `--solver classic` to the conda command |
 | conda: packages not found, with a note that `use_only_tar_bz2` is enabled | an old conda setting hides newer packages | `conda config --set use_only_tar_bz2 false`, or use Micromamba |
-| `Port 8501 is not available` or already in use | another Streamlit app is running | `osnades app --port 8502` |
+| `Port 8501 is not available` or already in use | another program uses the port you chose | leave out `--port`: the app then takes the next free one (versions up to 0.1.13: `osnades app --port 8502`) |
 
 ## ORCA
 

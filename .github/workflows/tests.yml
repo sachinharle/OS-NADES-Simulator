@@ -25,3 +25,25 @@ jobs:
       - name: Run tests
         # ORCA is not needed: tests that need its σ-surfaces are skipped (see tests/conftest.py)
         run: python -m pytest -q
+
+  installer:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install, start, update and remove
+        run: |
+          sh install.sh --from . --yes
+          ~/.local/bin/osnades bootstrap --help
+          STREAMLIT_SERVER_HEADLESS=true ~/.local/bin/osnades app --port 8765 &
+          curl -fsS --retry 30 --retry-delay 1 --retry-all-errors http://localhost:8765/_stcore/health
+          kill $!
+          sh install.sh --from . --yes
+          sh install.sh --uninstall --yes
+          test ! -e ~/.local/share/osnades && test ! -e ~/.local/bin/osnades

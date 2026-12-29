@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import argparse
+import os
+import socket
 import subprocess
 import sys
 from pathlib import Path
@@ -404,9 +406,24 @@ def cmd_bootstrap(a):
     return 0
 
 
+def free_port(first: int = 8501, tries: int = 50) -> int:
+    """First port from ``first`` on that no program uses."""
+    for port in range(first, first + tries):
+        with socket.socket() as sock:
+            if sock.connect_ex(("127.0.0.1", port)) != 0:
+                return port
+    return first
+
+
 def cmd_app(a):
     app = Path(__file__).resolve().parent / "app.py"
-    return subprocess.call([sys.executable, "-m", "streamlit", "run", str(app), "--server.port", str(a.port)])
+    # On its first start Streamlit asks for an e-mail address in the terminal and waits: turn that off
+    env = {"STREAMLIT_SERVER_SHOW_EMAIL_PROMPT": "false", "STREAMLIT_BROWSER_GATHER_USAGE_STATS": "false", **os.environ}
+    try:
+        return subprocess.call([sys.executable, "-m", "streamlit", "run", str(app),
+                                "--server.address", a.host, "--server.port", str(a.port or free_port())], env=env)
+    except KeyboardInterrupt:  # Ctrl+C is the normal way to stop the app
+        return 0
 
 
 def main(argv=None):
@@ -519,7 +536,7 @@ def main(argv=None):
     q.add_argument("--parameterization", default="openCOSMORS24a", help=PAR_HELP); q.add_argument("-o", "--out")
     q.set_defaults(fn=cmd_design)
 
-    q = sub.add_parser("app", help="launch the web application"); q.add_argument("--port", type=int, default=8501)
+    q = sub.add_parser("app", help="launch the web application"); q.add_argument("--port", type=int, help="default: 8501, or the next free one"); q.add_argument("--host", default="localhost", help="address to listen on; 0.0.0.0 lets other computers in your network use the app")
     q.set_defaults(fn=cmd_app)
 
     a = p.parse_args(argv)

@@ -52,4 +52,4 @@ packages = ["osnades"]
 license-files = ["LICENSE", "NOTICE", "DATA_LICENSE.txt"]
 
 [tool.setuptools.package-data]
-osnades = ["orca_shim/*", "docker/*", "data/*.json"]
+osnades = ["orca_shim/*", "docker/*", "data/*.json", "data/icon.png"]

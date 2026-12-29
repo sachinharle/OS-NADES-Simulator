@@ -45,7 +45,35 @@ You install these yourself:
 
 Choose **one** method. The commands are for a Linux or macOS terminal.
 
-First check Python:
+### Installer (easiest)
+
+Download the installer, then run it:
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/install.sh
+```
+```bash
+sh install.sh
+```
+
+It is a readable script. It creates a private Python environment in `~/.local/share/osnades`, installs the newest version
+from PyPI, and adds the command `~/.local/bin/osnades` and an app: **OS-NADES Simulator** in `~/Applications` on a Mac, or
+in the applications menu on Linux. It needs no administrator rights and does not change your shell settings. If there is no
+Python 3.11 to 3.13, it offers to download one for this program only.
+
+The app opens a terminal window and your browser. Closing the terminal window stops it. On the first start, the **Setup**
+page connects your own copy of ORCA, which the installer neither includes nor downloads.
+
+| To | Run |
+|---|---|
+| update | `sh install.sh` again |
+| remove the program | `sh install.sh --uninstall` (compounds and settings in `~/.osnades` stay) |
+| see all options | `sh install.sh --help` |
+
+If you used the installer, continue with [Add ORCA](#add-orca-and-compute-the-molecules). In the commands of this guide,
+write `~/.local/bin/osnades` if `osnades` is not found.
+
+For the methods below, first check Python:
 
 ```bash
 python3 --version
@@ -260,7 +288,7 @@ tar -czf osnades-backup.tar.gz -C ~ .osnades/library .osnades/osnades.toml
 
 If you have never saved settings, leave out `.osnades/osnades.toml`.
 
-**Upgrade** from PyPI:
+**Upgrade** with the installer: run `sh install.sh` again. From PyPI:
 
 ```bash
 python -m pip install --upgrade osnades
@@ -270,6 +298,6 @@ For a source checkout, run `git pull` and then `uv pip install -e ".[dev]"`. An 
 library alone. **Before you update a source checkout from version 0.1.12 or earlier**, copy `data/library` to another folder:
 those versions kept the molecules in Git, and `git pull` removes them. Copy them back afterwards.
 
-**Uninstall:** `python -m pip uninstall osnades`, then delete the environment folder (`~/osnades-env`) or run
+**Uninstall:** with the installer, `sh install.sh --uninstall`. Otherwise `python -m pip uninstall osnades`, then delete the environment folder (`~/osnades-env`) or run
 `micromamba env remove -n osnades`. Your compounds stay in `~/.osnades`; delete that folder only if you no longer need
 them. If you used Docker, `docker image rm osnades/orca-runtime:latest` removes the runtime image.
