@@ -1,16 +1,14 @@
-"""Regression tests against the FACCTs OPI openCOSMO-RS tutorial (no ORCA needed)."""
-from pathlib import Path
+"""Regression tests against the FACCTs OPI openCOSMO-RS tutorial (its σ-surfaces are needed, see conftest.py)."""
 
 import numpy as np
 import pytest
 
+from conftest import SURFACES as FIX, needs_surfaces
 from osnades.config import Settings
 from osnades.library import Library
 from osnades.sigma import descriptors
 from osnades.structures import parse_xyz, smiles_info, smiles_to_conformers
 from osnades.thermo import Engine, SolventSystem, ideal_rhs
-
-FIX = Path(__file__).parent / "fixtures"
 
 
 @pytest.fixture(scope="module")
@@ -24,6 +22,7 @@ def engine(tmp_path_factory):
     return Engine(lib)
 
 
+@needs_surfaces
 def test_descriptors_match_tutorial():
     d = descriptors(FIX / "water.orcacosmo")
     assert d["area_A2"] == pytest.approx(42.897746777517476)
@@ -32,12 +31,14 @@ def test_descriptors_match_tutorial():
     assert d["hb_donor_moments"] == pytest.approx([5.11873012, 2.60564439, 0.85940158], rel=1e-6)
 
 
+@needs_surfaces
 def test_mixture_activity_splits_into_residual_and_combinatorial(engine):
     d = engine.mixture_activity(SolventSystem("mix", {"ethanol": 1, "water": 1}), 298.15)
     assert (d["ln_gamma_res"].abs() > 0.1).all()
     assert np.allclose(d["ln_gamma_res"] + d["ln_gamma_comb"], d["ln_gamma_tot"])
 
 
+@needs_surfaces
 def test_reference_state_conversion(engine):
     sp, X = ["paracetamol", "water"], np.array([[0.02, 0.98]])
     direct = engine.ln_gamma(sp, X, 298.15, refst="pure_component")[0, 0]
@@ -45,6 +46,7 @@ def test_reference_state_conversion(engine):
 
 
 @pytest.mark.parametrize("solvent,x_noniter", [("Water", 7.42369e-04), ("Ethanol", 1.71201e-01)])
+@needs_surfaces
 def test_tutorial_noniterative(engine, solvent, x_noniter):
     r = engine.solubility("paracetamol", SolventSystem.parse(solvent), 298.15, method="infinite_dilution")
     # tutorial uses R = 8.314; we use the exact CODATA value -> ~0.02 % difference
@@ -52,6 +54,7 @@ def test_tutorial_noniterative(engine, solvent, x_noniter):
 
 
 @pytest.mark.parametrize("solvent,x_iter", [("Water", 7.670e-04), ("Ethanol", 9.983e-02)])
+@needs_surfaces
 def test_iterative_is_selfconsistent(engine, solvent, x_iter):
     sysm = SolventSystem.parse(solvent)
     r = engine.solubility("paracetamol", sysm, 298.15)
@@ -60,6 +63,7 @@ def test_iterative_is_selfconsistent(engine, solvent, x_iter):
     assert np.log(r.x) + lng == pytest.approx(ideal_rhs(298.15, 27100.0, 443.6), abs=1e-6)
 
 
+@needs_surfaces
 def test_mixture_and_water_addition(engine):
     lib = engine.library
     sysm = SolventSystem.parse("ethanol:water=1:1")
@@ -72,11 +76,13 @@ def test_mixture_and_water_addition(engine):
     assert 1e-4 < r.x < 0.2
 
 
+@needs_surfaces
 def test_solubility_increases_with_T(engine):
     df = engine.solubility_curve("paracetamol", SolventSystem.parse("Water"), np.array([280.0, 300.0, 320.0]))
     assert np.all(np.diff(df["x"]) > 0)
 
 
+@needs_surfaces
 def test_binary_limits(engine):
     df = engine.binary("water", "ethanol", 298.15, n=5)
     assert df["GE_RT"].iloc[0] == pytest.approx(0, abs=1e-9) and df["GE_RT"].iloc[-1] == pytest.approx(0, abs=1e-9)
@@ -93,6 +99,7 @@ def test_structures():
 
 
 # ---------------------------------------------------------------- eutectic phase diagram
+@needs_surfaces
 def test_eutectic_phase_diagram(engine):
     from osnades.eutectic import Component, EutecticSolver, _t_from_lna
     from osnades.thermo import ideal_rhs
@@ -118,6 +125,7 @@ def test_eutectic_phase_diagram(engine):
     assert pd_.liquid_window(260.0) is None
 
 
+@needs_surfaces
 def test_library_folder_clash(tmp_path):
     lib = Library(Settings(home=tmp_path, orca_home=None))
     lib.import_orcacosmo("ethanol", [FIX / "ethanol.orcacosmo"], smiles="CCO")
@@ -131,6 +139,7 @@ def test_library_folder_clash(tmp_path):
     assert lib.paths("ethanol")[0].exists()
 
 
+@needs_surfaces
 def test_multi_conformer_species_uses_lowest_energy(engine):
     lib = engine.library
     lib.import_orcacosmo("water2", [FIX / "ethanol.orcacosmo", FIX / "water.orcacosmo"], smiles="O")
@@ -141,6 +150,7 @@ def test_multi_conformer_species_uses_lowest_energy(engine):
     lib.remove("water2")
 
 
+@needs_surfaces
 def test_user_solvents(tmp_path):
     from osnades.thermo import preset_systems
 
@@ -209,6 +219,7 @@ def test_nist_page_parsing():
     assert fusion.best(recs).dh_fus == 33522
 
 
+@needs_surfaces
 def test_designer_water_ethanol(engine):
     """Paracetamol in water + ethanol: the optimiser must find the ethanol-rich end, the screening must agree
     with the exact SLE solver, and the lattice must respect the bounds."""
@@ -233,6 +244,7 @@ def test_designer_water_ethanol(engine):
     assert res.screen["liquid_all_T"].all()
 
 
+@needs_surfaces
 def test_ternary_liquidus(engine):
     """Paracetamol + water + ethanol: each edge of the ternary surface reproduces the binary liquidus
     (1/T interpolation of ln γ), the ideal surface is exact, and the minimum is no higher than any edge."""
@@ -255,6 +267,7 @@ def test_ternary_liquidus(engine):
     assert 0 <= res.liquid_fraction(300.0) <= 1
 
 
+@needs_surfaces
 def test_solvent_phase_diagram(engine):
     """Phase diagram of a designed solvent: binary path, melting point of the chosen composition, and the
     ternary path with a component absent from the composition."""
@@ -273,6 +286,7 @@ def test_solvent_phase_diagram(engine):
         D.solvent_phase_diagram(engine, [w, D.DesignComponent("ethanol", {"ethanol": 1.0})], [0.5, 0.5])
 
 
+@needs_surfaces
 def test_find_liquid(engine):
     """Liquid search: feasible when ethanol may lower the melting point, infeasible (with a consistent
     melting point and a suggested T_min) when the bounds force a water-rich solvent."""
@@ -293,6 +307,7 @@ def test_find_liquid(engine):
     assert ls.suggested_T_min() >= ls.T_melt - 273.15 and "ethanol (max 0.05)" in ls.advice()[2]
 
 
+@needs_surfaces
 def test_solubility_tuned_parameter_set(engine):
     from osnades.thermo import PARAMETER_SETS, make_parameterization
 

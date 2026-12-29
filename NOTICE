@@ -2,6 +2,6 @@ OS-NADES Simulator
 
 Source code: MIT licence, see LICENSE.
 
-ORCA data (the .orcacosmo files and values derived from them): not MIT. Academic and private non-commercial
-use only, under the conditions of the ORCA licence. See DATA_LICENSE.txt in data/library (in the installed
-package: osnades/_library).
+ORCA data (.orcacosmo files) are not included. Parameters and results derived from them, and copies of the
+files from versions up to 0.1.12: not MIT. Academic and private non-commercial use only, under the conditions
+of the ORCA licence. See DATA_LICENSE.txt.

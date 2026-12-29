@@ -1,31 +1,17 @@
 # EutecticSolvent · OS-NADES Simulator
 
-[![Open the online demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://os-nades.streamlit.app) [![PyPI](https://img.shields.io/pypi/v/osnades)](https://pypi.org/project/osnades/) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE) [![Website: sachinharle.github.io](https://img.shields.io/badge/website-sachinharle.github.io-0b7a72)](https://sachinharle.github.io)
+[![PyPI](https://img.shields.io/pypi/v/osnades)](https://pypi.org/project/osnades/) [![tests](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/sachinharle/OS-NADES-Simulator/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402594.svg)](https://doi.org/10.5281/zenodo.25402594) [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE) [![Website: sachinharle.github.io](https://img.shields.io/badge/website-sachinharle.github.io-0b7a72)](https://sachinharle.github.io)
 
 Predicts how well a solid dissolves in conventional solvents and in **(natural) deep eutectic solvents**, designs solvent
 mixtures, and computes their melting diagrams, starting from molecular structure. It combines ORCA quantum chemistry with
 openCOSMO-RS, in a web app and a command line tool.
 
-## Choose your installation
+## What you need to know first
 
-| | **A. Online** | **B. Local** | **C. Full** |
-|---|---|---|---|
-| Best for | first-time users | regular use with the bundled compounds | computing your own molecules |
-| Install | nothing | Python | Python, ORCA, xTB |
-| | **[Launch the simulator](https://os-nades.streamlit.app)** | [Quick start](#quick-start) | [ORCA setup](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/ORCA_SETUP.md) |
-
-| Capability | Online | Local | Full |
-|---|:---:|:---:|:---:|
-| Precomputed compound library | ✓ | ✓ | ✓ |
-| Solubility prediction | ✓ | ✓ | ✓ |
-| Binary and ternary phase diagrams | ✓ | ✓ | ✓ |
-| NADES optimisation | ✓ | ✓ | ✓ |
-| Your own compound library, kept between sessions | – | ✓ | ✓ |
-| Import existing `.orcacosmo` files | – | ✓ | ✓ |
-| Command line | – | ✓ | ✓ |
-| Compute new molecules (σ-surfaces) | – | – | ✓ |
-
-**Most features do not need ORCA.** You can start with A or B and add ORCA later.
+**You need your own copy of ORCA.** ORCA is free for academic use, but its licence limits how data made with it may be
+shared. The simulator therefore comes without molecule data: it computes them on your computer, once, with your own ORCA.
+After that, solubilities, phase diagrams and solvent design run without ORCA. The
+[online demo](https://os-nades.streamlit.app) is paused for the same reason.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sachinharle/OS-NADES-Simulator/main/docs/figures/eutectic_thymol_menthol.png" width="49%"
@@ -40,21 +26,21 @@ see <a href="#validation-and-limitations">Validation</a>.</sub></p>
 ## How it works
 
 ```
- Option C only (ORCA)                               Options A, B and C
+ Once per molecule (ORCA)                           Every prediction (no ORCA)
 ┌───────────────────────────────────────────┐      ┌──────────────────────────────────────────────┐
-│ SMILES or XYZ                             │      │ Compound library (precomputed σ-surfaces)    │
+│ SMILES or XYZ                             │      │ Your compound library (σ-surfaces)           │
 │   ↓ RDKit      3D structure               │      │   ↓ openCOSMO-RS   activity coefficients     │
 │   ↓ xTB        optimised geometry         │ ───► │   ↓ + fusion data  solid–liquid equilibrium  │
 │   ↓ ORCA       COSMO σ-surface            │      │ Solubility · phase diagrams · NADES design   │
 └───────────────────────────────────────────┘      └──────────────────────────────────────────────┘
 ```
 
-With the bundled compounds you start directly on the right. OPI passes the calculations to ORCA, which starts xTB, and
+OPI passes the calculations to ORCA, which starts xTB, and
 Open MPI if several cores are used. Streamlit provides the web app. The method is described in [THEORY.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/THEORY.md).
 
 ## Quick start
 
-This is Option B, for Linux and macOS with Python 3.11 or newer (`python3 --version`). For Micromamba, installation from
+For Linux and macOS with Python 3.11 or newer (`python3 --version`). For Micromamba, installation from
 GitHub, Windows or a missing Python, see [INSTALLATION.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/INSTALLATION.md).
 
 **1. Install**
@@ -69,30 +55,7 @@ source ~/osnades-env/bin/activate
 python -m pip install osnades
 ```
 
-**2. Check**
-
-```bash
-osnades solubility ibuprofen -s Water -T 298.15
-```
-
-The row for Water should show `x` = 1.2103e-05 and `g_per_kg` = 0.13858.
-
-**3. Predict a solubility in a NADES**
-
-```bash
-osnades solubility paracetamol -s "Reline (ChCl:Urea 1:2)" -s Ethanol -T 298.15
-```
-
-**4. Open the app**
-
-```bash
-osnades app
-```
-
-It opens at <http://localhost:8501>. Choose **NADES workflow** in the sidebar and follow the
-[tutorial](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/USER_GUIDE.md#tutorial-design-a-nades). In a new terminal, repeat the `source` line first.
-
-**5. Compute your own molecules (optional).** Install ORCA as described in [ORCA_SETUP.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/ORCA_SETUP.md), then:
+**2. Connect ORCA.** Install ORCA as described in [ORCA_SETUP.md](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/ORCA_SETUP.md), then:
 
 ```bash
 osnades setup --orca-home ~/orca_6_1_1 --ncores 1
@@ -101,17 +64,39 @@ osnades setup --orca-home ~/orca_6_1_1 --ncores 1
 osnades status --test
 ```
 
-The [verification table](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/INSTALLATION.md#verify-the-installation) shows what each check proves.
+**3. Compute the molecules.** Start with three:
+
+```bash
+osnades bootstrap Water Ethanol --species paracetamol
+```
+
+`osnades bootstrap` computes everything the 26 preset solvents need, and `osnades bootstrap --all` all 76 species of the
+benchmarks. Each molecule takes from seconds to several minutes, and a stopped run continues where it left off.
+
+**4. Predict a solubility**
+
+```bash
+osnades solubility paracetamol -s Water -s Ethanol -T 298.15
+```
+
+**5. Open the app**
+
+```bash
+osnades app
+```
+
+It opens at <http://localhost:8501>. Choose **NADES workflow** in the sidebar and follow the
+[tutorial](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/USER_GUIDE.md#tutorial-design-a-nades). In a new terminal, repeat the `source` line first.
 
 ## What you need
 
 | Software | Purpose | Needed for |
 |---|---|---|
-| Python ≥ 3.11 (3.12 recommended) | runs the application | Local, Full |
-| ORCA 6.1.x (6.1.1 recommended) | quantum chemistry, COSMO surfaces | Full |
-| xTB ≥ 6.7.1 | geometry optimisation; included in some ORCA packages for Linux | Full |
-| Open MPI, the version named by your ORCA build | ORCA on several cores | Full, optional |
-| Docker | Linux ORCA on a Mac | Full, optional |
+| Python ≥ 3.11 (3.12 recommended) | runs the application | everything |
+| ORCA 6.1.x (6.1.1 recommended) | quantum chemistry, COSMO surfaces | new molecules |
+| xTB ≥ 6.7.1 | geometry optimisation; included in some ORCA packages for Linux | new molecules |
+| Open MPI, the version named by your ORCA build | ORCA on several cores | optional |
+| Docker | Linux ORCA on a Mac | optional |
 
 `pip` installs everything else, including openCOSMO-RS, OPI, RDKit and Streamlit
 ([full list](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/docs/INSTALLATION.md#software-requirements)).
@@ -179,7 +164,7 @@ Use the results to choose what to test, not in place of a measurement. Details: 
 osnades/        application: app (Streamlit), cli, thermo, eutectic, designer, library, orca, diagnose, docker/
 docs/           documentation
 install/        environment.yml for conda/Micromamba, exact dependency versions
-data/library/   precomputed compounds (index.json + .orcacosmo)
+data/library/   your computed compounds (not in Git)
 benchmarks/     comparison with measured data
 tests/          automated tests
 tutorial/       script version of the FACCTs openCOSMO-RS notebook this project started from
@@ -209,7 +194,7 @@ This DOI always points to the latest version; each release also has its own DOI 
 [10.5281/zenodo.25402595](https://doi.org/10.5281/zenodo.25402595)). GitHub's "Cite this repository"
 button gives BibTeX and APA formats.
 
-Please also cite ORCA, which computed the molecule data. Its licence requires this in scientific publications:
+Please also cite ORCA, which computes the molecule data. Its licence requires this in scientific publications:
 
 > Neese, F. Software Update: The ORCA Program System—Version 6.0. *WIREs Comput. Mol. Sci.* **2025**, *15*, e70019.
 > https://doi.org/10.1002/wcms.70019
@@ -221,10 +206,9 @@ OS-NADES Simulator is written by [Sachin Harle](https://sachinharle.github.io) (
 ## License
 
 - **Source code:** MIT, see [LICENSE](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE).
-- **Bundled molecule data:** computed with ORCA, so **not** MIT. The `.orcacosmo` files and values derived from them are for
-  academic and private non-commercial use only, under the conditions of the ORCA licence. See
-  [DATA_LICENSE.txt](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/data/library/DATA_LICENSE.txt). This
-  also applies to using the simulator with the bundled library, online demo included.
+- **Molecule data** computed with ORCA are not included. Files from versions up to 0.1.12, and the tuned parameters and
+  benchmark predictions derived from ORCA data, are for academic and private non-commercial use only, under the conditions
+  of the ORCA licence. See [DATA_LICENSE.txt](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/DATA_LICENSE.txt). The same licence covers the molecules you compute.
 - **ORCA** is not included. Everyone who computes new molecules downloads it with their own account and accepts its licence,
   which allows academic and private non-commercial use. Commercial licences are available from FACCTs.
 - openCOSMO-RS, OPI and the other dependencies have their own licences.

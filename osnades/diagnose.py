@@ -55,7 +55,7 @@ def check_library(settings: Settings) -> list[Check]:
     lib = Library(settings)
     n = len(lib.all())
     if not n:
-        return [Check("Compound library", False, f"empty ({lib.dir})", "Reinstall osnades, or restore a backup.")]
+        return [Check("Compound library", False, f"empty ({lib.dir})", "Set up ORCA, then run: osnades bootstrap (or restore a backup).")]
     out = [Check("Compound library", True, f"{n} species in {lib.dir}")]
     if lib.has("ibuprofen") and lib.has("ethanol"):
         try:

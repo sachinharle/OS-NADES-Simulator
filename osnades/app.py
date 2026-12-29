@@ -28,12 +28,12 @@ from osnades.thermo import PARAMETER_SETS, Engine, SolventSystem, ideal_rhs, pre
 
 st.set_page_config(page_title="OS-NADES Simulator", page_icon="⚗️", layout="wide")
 
-# Online demo (OSNADES_DEMO=1): the bundled library is shared by all visitors, so nothing may change it,
+# Online demo (OSNADES_DEMO=1): the library is shared by all visitors, so nothing may change it,
 # and there is no ORCA to compute new molecules.
 DEMO = read_only()
 INSTALL = "https://github.com/sachinharle/OS-NADES-Simulator#quick-start"
-DATA_LICENSE = "https://github.com/sachinharle/OS-NADES-Simulator/blob/main/data/library/DATA_LICENSE.txt"
-DATA_NOTE = (f"The bundled molecule data were computed with ORCA: academic and private non-commercial use only "
+DATA_LICENSE = "https://github.com/sachinharle/OS-NADES-Simulator/blob/main/DATA_LICENSE.txt"
+DATA_NOTE = (f"Molecule data computed with ORCA: academic and private non-commercial use only "
              f"([data licence]({DATA_LICENSE})).")
 DEMO_HELP = "Turned off in the online demo. Install the app to add molecules or change the library."
 
@@ -44,7 +44,7 @@ def lock(**kw) -> dict:
 
 
 def demo_note(what: str) -> None:
-    st.info(f"{what} is not available in the online demo, which uses the bundled library of "
+    st.info(f"{what} is not available in the online demo, which uses a fixed library of "
             f"precomputed molecules. [Install the app]({INSTALL}) to use it.", icon=":material/info:")
 
 
@@ -144,9 +144,16 @@ def go_to(name: str) -> None:
 page = st.sidebar.radio("Navigate", list(NAV), captions=list(NAV.values()), key="nav",
                         label_visibility="collapsed")
 if DEMO:
-    st.sidebar.info(f"**Online demo.** Screening uses the bundled library of precomputed molecules; adding "
+    st.sidebar.info(f"**Online demo.** Screening uses a fixed library of precomputed molecules; adding "
                     f"molecules needs ORCA and a [local install]({INSTALL}).", icon=":material/public:")
 st.sidebar.caption(DATA_NOTE)
+if DEMO and not library().all():
+    st.title("OS-NADES Simulator")
+    st.info("The molecule data of the online demo were computed with ORCA and have been taken offline while their "
+            f"licence is clarified. The simulator itself is available: [install it]({INSTALL}) and compute the "
+            "molecules with your own copy of ORCA, which is free for academic use.",
+            title="The online demo is paused", icon=":material/pause_circle:")
+    st.stop()
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "

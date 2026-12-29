@@ -1,5 +1,7 @@
 """The online demo (OSNADES_DEMO=1) must never change the shared library."""
+import json
 import shutil
+from pathlib import Path
 
 import pytest
 
@@ -11,7 +13,8 @@ from osnades.library import Library, ReadOnlyLibrary
 def demo_lib(tmp_path, monkeypatch):
     home = tmp_path / "data"
     (home / "library").mkdir(parents=True)
-    shutil.copy("data/library/index.json", home / "library" / "index.json")
+    index = {"ethanol": {"name": "ethanol", "conformers": [], "smiles": "CCO", "charge": 0}}
+    (home / "library" / "index.json").write_text(json.dumps(index))
     monkeypatch.setenv("OSNADES_DEMO", "1")
     return Library(Settings(home=home))
 
@@ -87,14 +90,35 @@ def test_demo_reloads_changed_modules(tmp_path):
     assert r.returncode == 0 and r.stdout.strip().endswith("ok"), r.stdout + r.stderr
 
 
-def test_orca_data_carry_their_licence_notice():
-    """The ORCA licence (clause 3d) requires this notice, with its warranty disclaimer, wherever the data go."""
-    import tomllib
-    from pathlib import Path
+def test_no_orca_data_are_distributed():
+    """ORCA's licence limits where its data may go: keep them out of Git and out of the package."""
+    import subprocess
 
-    text = " ".join(Path("data/library/DATA_LICENSE.txt").read_text(encoding="utf-8").split())
-    for part in ("Copyright (c)", "End User License Agreement (EULA) for the ORCA software",
-                 "NOT covered by the MIT licence", "There is no warranty for SOFTWARE"):
+    files = subprocess.run(["git", "ls-files"], capture_output=True, text=True).stdout.split("\n")
+    assert not [f for f in files if f.endswith(".orcacosmo") or f.startswith("data/library/")]
+    text = " ".join(open("DATA_LICENSE.txt", encoding="utf-8").read().split())
+    for part in ("End User License Agreement (EULA) for the ORCA software", "NOT covered by the MIT licence",
+                 "There is no warranty for SOFTWARE"):
         assert part in text
-    project = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))
-    assert "*.txt" in project["tool"]["setuptools"]["package-data"]["osnades._library"]
+
+
+def test_demo_is_paused_without_molecule_data(tmp_path, monkeypatch):
+    pytest.importorskip("streamlit")
+    monkeypatch.setenv("OSNADES_DEMO", "1")
+    monkeypatch.setenv("OSNADES_HOME", str(tmp_path))
+    from streamlit.testing.v1 import AppTest
+
+    at = AppTest.from_file(str(Path("osnades/app.py").resolve()), default_timeout=60).run()
+    assert not at.exception, at.exception
+    assert len(at.info) and not at.button
+
+
+def test_species_recipes_are_complete():
+    """``osnades bootstrap --all`` computes these with the user's own ORCA."""
+    from osnades.structures import smiles_info
+
+    recipes = json.load(open("osnades/data/species.json", encoding="utf-8"))
+    assert len(recipes) == 76
+    for name, r in recipes.items():
+        assert smiles_info(r["smiles"])["n_fragments"] == 1, name
+        assert bool(r.get("dh_fus")) <= bool(r.get("fusion_source") or r.get("notes")), name

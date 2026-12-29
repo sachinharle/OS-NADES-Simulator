@@ -10,8 +10,8 @@
 
 ## Tutorial: design a NADES
 
-This finds a hydrophobic eutectic solvent for paracetamol. It uses precomputed molecules only, so it also works
-[online](https://os-nades.streamlit.app). Locally, start the app with `osnades app`.
+This finds a hydrophobic eutectic solvent for paracetamol. Compute the molecules first with
+`osnades bootstrap --species paracetamol "decanoic acid"`, then start the app with `osnades app`.
 
 1. In the sidebar choose **NADES workflow**.
 2. **Solute:** choose *paracetamol* from the library, then **Next →**.
@@ -203,10 +203,10 @@ Settings.
 
 ## The compound library
 
-`data/library/` holds the σ-surfaces for all 26 preset solvent systems plus the benchmark solutes
-(paracetamol, ibuprofen, naproxen, ketoprofen, aspirin, benzoic and salicylic acid, and others; BP86/def2-TZVPD,
-GFN2-xTB geometries) with their measured fusion data. With them, solubility screening works out of the box, even without ORCA. You
-only need ORCA to add new compounds.
+The library is empty at first. `osnades bootstrap` computes the species of the 26 preset solvents with your ORCA, and
+`osnades bootstrap --all` adds the benchmark solutes and solvents (76 species in all; BP86/def2-TZVPD on GFN2-xTB
+geometries) with their published fusion data. ORCA is not needed again until you add a compound. The files are covered by
+the ORCA licence: see [DATA_LICENSE.txt](../DATA_LICENSE.txt) before you share them.
 
 ## Stand-alone ORCA scripts
 

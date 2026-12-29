@@ -1,6 +1,6 @@
 """Entry point of the online demo on Streamlit Community Cloud.
 
-Runs the app read-only on the bundled library of precomputed σ-surfaces: visitors cannot change the
+Runs the app read-only on the library in OSNADES_HOME (paused while that is empty): visitors cannot change the
 library, and no ORCA jobs are started. Run the full app locally with ``osnades app``.
 """
 import os

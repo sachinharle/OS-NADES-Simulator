@@ -1,6 +1,6 @@
 # ORCA setup
 
-ORCA is needed only to **compute new molecules**. Complete [Option B](INSTALLATION.md#option-b-local-simulator) first and
+ORCA is needed only to **compute new molecules**. [Install the simulator](INSTALLATION.md#install-the-simulator) first and
 keep its environment active.
 
 The route: install ORCA → check xTB → run on **one core** → test → add Open MPI for more cores.
@@ -222,6 +222,9 @@ four cores):
 osnades add ibuprofen_test --smiles "CC(C)Cc1ccc(C(C)C(=O)O)cc1" --dh-fus 25500 --t-fus 347
 ```
 ```bash
+osnades bootstrap Water Ethanol
+```
+```bash
 osnades solubility ibuprofen_test -s ethanol -s water -T 298.15
 ```
 
@@ -232,9 +235,7 @@ Expected mole fractions `x`, with ORCA 6.1.1 and xTB 6.8.0:
 | Ethanol | 0.4180 | 0.4187 |
 | Water | 1.105e-05 | 1.109e-05 |
 
-Do not compare with the `ibuprofen` of the bundled library: it was computed for another shape of the molecule and has
-slightly different fusion data, so its values differ by up to about 20 %. For flexible molecules, `--conformers 4`
-averages over several shapes; it takes about four times as long.
+For flexible molecules, `--conformers 4` averages over several shapes; it takes about four times as long.
 
 Remove the test molecule afterwards:
 

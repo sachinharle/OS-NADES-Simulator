@@ -92,4 +92,4 @@ def test_settings_page_diagnostic(monkeypatch, tmp_path):
     at.button(key="set_check").click().run()
     assert not at.exception, at.exception
     text = " ".join(m.value for m in at.markdown)
-    assert "ORCA binary not found" in text and "test solubility computed" in text
+    assert "ORCA binary not found" in text and "empty (" in text

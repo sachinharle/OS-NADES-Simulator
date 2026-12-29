@@ -11,7 +11,9 @@ data/osnades.toml
 # ORCA scratch folders (hundreds of MB of .gbw/.densities); the library keeps the .orcacosmo results
 data/jobs/
 data/*.log
-data/library/index.tmp
+# The compound library is personal: surfaces made with ORCA are covered by the ORCA licence and stay out of Git
+data/library/
+*.orcacosmo
 
 # Tutorial run outputs (regenerate with tutorial/run_tutorial.py); fixtures live in tests/fixtures
 tutorial/opencosmors/

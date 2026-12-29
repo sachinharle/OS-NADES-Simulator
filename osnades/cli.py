@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -388,7 +389,10 @@ def cmd_bootstrap(a):
     s, lib = _lib()
     systems = [SolventSystem.parse(t, lib) for t in a.systems] if a.systems else preset_systems()
     needed = sorted({c for sy in systems for c in sy.species} | set(a.species or []))
-    pre = presets()["species"]
+    recipes = json.loads((Path(__file__).parent / "data" / "species.json").read_text(encoding="utf-8"))
+    pre = {**presets()["species"], **recipes}
+    if a.all:
+        needed = sorted(recipes)
     for name in needed:
         if lib.has(name):
             print(f"✓ {name}")
@@ -396,8 +400,10 @@ def cmd_bootstrap(a):
         if name not in pre:
             print(f"? {name}: no preset SMILES, add it manually", file=sys.stderr)
             continue
-        meta = {k: pre[k] for k in ("dh_fus", "t_fus", "notes") if k in pre}
-        lib.compute(name, smiles=pre[name]["smiles"], n_conformers=a.conformers, optimizer=a.optimizer, **meta)
+        p = pre[name]
+        meta = {k: p[k] for k in ("dh_fus", "t_fus", "dcp_fus", "fusion_source", "notes") if k in p}
+        lib.compute(name, smiles=p["smiles"], n_conformers=a.conformers or p.get("conformers", 1),
+                    optimizer=a.optimizer, lookup_fusion=not meta, **meta)
     return 0
 
 
@@ -445,7 +451,8 @@ def main(argv=None):
 
     q = sub.add_parser("bootstrap", help="compute preset species for solvent systems (default: all presets)")
     q.add_argument("systems", nargs="*"); q.add_argument("--species", nargs="*")
-    q.add_argument("--conformers", type=int, default=1)
+    q.add_argument("--all", action="store_true", help="also the solutes and solvents of the benchmarks (76 species)")
+    q.add_argument("--conformers", type=int, default=None)
     q.add_argument("--optimizer", choices=["xtb", "mmff", "none"], default="xtb"); q.set_defaults(fn=cmd_bootstrap)
 
     q = sub.add_parser("solubility", help="solid solubility of a solute in solvents / NADES")

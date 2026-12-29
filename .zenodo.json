@@ -4,6 +4,6 @@
   "description": "Predicts solid solubilities and solid-liquid (eutectic) phase diagrams in conventional solvents and natural deep eutectic solvents (NADES/DES) from first principles, using ORCA quantum-chemistry σ-surfaces and the openCOSMO-RS model. Includes a Streamlit web app, a command-line interface, a compound library, NADES composition screening, ternary phase diagrams and accuracy benchmarks against NIST ThermoML solubility and SLE data.",
   "creators": [{"name": "Harle, Sachin"}],
   "license": "other-nc",
-  "notes": "The source code is under the MIT licence. The bundled ORCA data (.orcacosmo files and values derived from them) are for academic and private non-commercial use only, under the conditions of the ORCA licence: see data/library/DATA_LICENSE.txt.",
+  "notes": "The source code is under the MIT licence. ORCA data are not included. Parameters and results derived from ORCA data are for academic and private non-commercial use only, under the conditions of the ORCA licence: see DATA_LICENSE.txt.",
   "keywords": ["deep eutectic solvents", "NADES", "DES", "COSMO-RS", "openCOSMO-RS", "ORCA", "quantum chemistry", "solubility prediction", "solid-liquid equilibrium", "phase diagram", "thermodynamics", "green solvents", "solvent screening"]
 }
