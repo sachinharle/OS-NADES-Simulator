@@ -4,14 +4,14 @@ version = "0.1.12"
 description = "OS-NADES Simulator: ORCA + openCOSMO-RS solubility and NADES solvent screening"
 requires-python = ">=3.11"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "MIT (source code); bundled ORCA data: academic and private non-commercial use only, see DATA_LICENSE.txt"}
 keywords = [
   "deep eutectic solvents", "NADES", "DES", "eutectic", "COSMO-RS", "openCOSMO-RS",
   "ORCA", "quantum chemistry", "solubility prediction", "solid-liquid equilibrium",
   "phase diagram", "thermodynamics", "green solvents", "solvent screening",
 ]
 classifiers = [
-  "License :: OSI Approved :: MIT License",
+  "License :: Free for non-commercial use",
   "Programming Language :: Python :: 3",
   "Intended Audience :: Science/Research",
   "Topic :: Scientific/Engineering :: Chemistry",
@@ -56,4 +56,4 @@ packages = ["osnades", "osnades._library"]
 
 [tool.setuptools.package-data]
 osnades = ["orca_shim/*", "docker/*", "data/*.json"]
-"osnades._library" = ["*.json", "*/*.orcacosmo"]
+"osnades._library" = ["*.json", "*.txt", "*/*.orcacosmo"]

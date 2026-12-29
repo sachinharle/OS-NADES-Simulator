@@ -85,3 +85,16 @@ def test_demo_reloads_changed_modules(tmp_path):
     r = subprocess.run([sys.executable, "-c", DEMO_CHECK], cwd=tmp_path, capture_output=True, text=True,
                        env={**__import__("os").environ, "PYTHONPATH": str(tmp_path)}, timeout=120)
     assert r.returncode == 0 and r.stdout.strip().endswith("ok"), r.stdout + r.stderr
+
+
+def test_orca_data_carry_their_licence_notice():
+    """The ORCA licence (clause 3d) requires this notice, with its warranty disclaimer, wherever the data go."""
+    import tomllib
+    from pathlib import Path
+
+    text = " ".join(Path("data/library/DATA_LICENSE.txt").read_text(encoding="utf-8").split())
+    for part in ("Copyright (c)", "End User License Agreement (EULA) for the ORCA software",
+                 "NOT covered by the MIT licence", "There is no warranty for SOFTWARE"):
+        assert part in text
+    project = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))
+    assert "*.txt" in project["tool"]["setuptools"]["package-data"]["osnades._library"]

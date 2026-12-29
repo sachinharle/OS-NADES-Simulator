@@ -1,0 +1,41 @@
+LICENCE NOTICE FOR THE ORCA DATA IN OS-NADES SIMULATOR
+
+Copyright (c) 2026 Sachin Harle (compilation of the data).
+Computed with ORCA, (c) Max-Planck-Institut fuer Kohlenforschung. See clause 1e, DATA, of its licence.
+
+This notice covers the data generated with the ORCA quantum chemistry program ("the DATA"): the
+COSMO surfaces (.orcacosmo files) of the compound library (data/library in the repository,
+osnades/_library in the installed package) and of tests/fixtures. As a precaution it also covers
+values derived from them in this project: the solubility-tuned parameter set and the predictions
+in benchmarks/ and results/.
+
+The DATA are NOT covered by the MIT licence of the source code. Their use is subject to the
+conditions of the End User License Agreement (EULA) for the ORCA software, version June 2025, of
+the Max-Planck-Institut fuer Kohlenforschung and Studiengesellschaft Kohle mbH. The EULA is
+shown on registration at https://orcaforum.kofo.mpg.de and comes with ORCA as
+EULA_ORCA_2025.pdf.
+
+In short (the EULA is what counts):
+- The DATA may be used and shared for academic purposes and for private, non-commercial use
+  only, as the EULA defines them. Commercial use is not permitted, nor is use for or with
+  for-profit organisations.
+- Software that uses the DATA, including OS-NADES Simulator run with its bundled library, must
+  be used subject to the conditions of the EULA.
+- The DATA may not be used to build databases for commercial purposes, or be uploaded to
+  databases that do not prohibit commercial purposes.
+- The DATA may be used for machine learning for academic purposes only.
+- Whoever passes the DATA on must pass on this notice with them.
+
+Published work that uses the DATA should cite ORCA: F. Neese, Software Update: The ORCA Program
+System - Version 6.0, WIREs Comput. Mol. Sci. 2025, 15, e70019, doi:10.1002/wcms.70019.
+
+DISCLAIMER OF WARRANTY (clause 7 of the EULA, where SOFTWARE is ORCA)
+
+There is no warranty for SOFTWARE, to the extent permitted by applicable law. Except when
+otherwise stated in writing, the copyright holders and/or other parties provide SOFTWARE “as is”
+without warranty of any kind, either expressed or implied, including, but not limited to, the
+implied warranties of merchantability and fitness for a particular purpose. The entire risk as
+to the quality and performance of SOFTWARE is with LICENSEE. Should SOFTWARE prove defective,
+LICENSEE assumes the cost of all necessary servicing, repair or correction.
+
+The same disclaimer applies to the DATA.

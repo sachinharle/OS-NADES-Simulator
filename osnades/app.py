@@ -32,6 +32,9 @@ st.set_page_config(page_title="OS-NADES Simulator", page_icon="⚗️", layout="
 # and there is no ORCA to compute new molecules.
 DEMO = read_only()
 INSTALL = "https://github.com/sachinharle/OS-NADES-Simulator#quick-start"
+DATA_LICENSE = "https://github.com/sachinharle/OS-NADES-Simulator/blob/main/data/library/DATA_LICENSE.txt"
+DATA_NOTE = (f"The bundled molecule data were computed with ORCA: academic and private non-commercial use only "
+             f"([data licence]({DATA_LICENSE})).")
 DEMO_HELP = "Turned off in the online demo. Install the app to add molecules or change the library."
 
 
@@ -143,6 +146,7 @@ page = st.sidebar.radio("Navigate", list(NAV), captions=list(NAV.values()), key=
 if DEMO:
     st.sidebar.info(f"**Online demo.** Screening uses the bundled library of precomputed molecules; adding "
                     f"molecules needs ORCA and a [local install]({INSTALL}).", icon=":material/public:")
+st.sidebar.caption(DATA_NOTE)
 st.sidebar.selectbox(
     "Parameter set", list(PARAMETER_SETS), format_func=PARAMETER_SETS.get, key="par",
     help="openCOSMO-RS 24a is the published parameterisation. The solubility-tuned set has its combinatorial "

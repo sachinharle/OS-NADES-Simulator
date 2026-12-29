@@ -215,5 +215,11 @@ OS-NADES Simulator is written by [Sachin Harle](https://sachinharle.github.io) (
 
 ## License
 
-MIT, see [LICENSE](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE). ORCA, openCOSMO-RS and the other dependencies have their own licenses;
-ORCA is free for academic use only and must be obtained separately from FACCTs.
+- **Source code:** MIT, see [LICENSE](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/LICENSE).
+- **Bundled molecule data:** computed with ORCA, so **not** MIT. The `.orcacosmo` files and values derived from them are for
+  academic and private non-commercial use only, under the conditions of the ORCA licence. See
+  [DATA_LICENSE.txt](https://github.com/sachinharle/OS-NADES-Simulator/blob/main/data/library/DATA_LICENSE.txt). This
+  also applies to using the simulator with the bundled library, online demo included.
+- **ORCA** is not included. Everyone who computes new molecules downloads it with their own account and accepts its licence,
+  which allows academic and private non-commercial use. Commercial licences are available from FACCTs.
+- openCOSMO-RS, OPI and the other dependencies have their own licences.
