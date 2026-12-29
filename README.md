@@ -209,6 +209,11 @@ This DOI always points to the latest version; each release also has its own DOI 
 [10.5281/zenodo.25402595](https://doi.org/10.5281/zenodo.25402595)). GitHub's "Cite this repository"
 button gives BibTeX and APA formats.
 
+Please also cite ORCA, which computed the molecule data. Its licence requires this in scientific publications:
+
+> Neese, F. Software Update: The ORCA Program System—Version 6.0. *WIREs Comput. Mol. Sci.* **2025**, *15*, e70019.
+> https://doi.org/10.1002/wcms.70019
+
 ## Author
 
 OS-NADES Simulator is written by [Sachin Harle](https://sachinharle.github.io) (MIT World Peace University, Pune; ORCID [0000-0001-5572-4047](https://orcid.org/0000-0001-5572-4047)). More of my software, publications and contact details are on my website, [sachinharle.github.io](https://sachinharle.github.io).
